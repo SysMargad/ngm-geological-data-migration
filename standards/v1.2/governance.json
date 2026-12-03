@@ -1,0 +1,902 @@
+{
+  "master_version": "GDA_v1.2",
+  "present": true,
+  "source_sections": [
+    "02A",
+    "03A",
+    "10A",
+    "11A",
+    "12A",
+    "14"
+  ],
+  "principles": [
+    {
+      "principle_id": "Z1",
+      "name": "Single Source of Truth",
+      "requirement": "Өгөгдлийн төрөл бүр нэг албан ёсны байршилтай (нэг үндсэн хавтас, нэг лайфсайкл бүс). Үүнийг хавтасны баримтын өгөгдлийн каталог ба Interface Register-т заана.",
+      "implementation_rule": "Reject two editable authoritative locations; archive is historical, not active."
+    },
+    {
+      "principle_id": "Z2",
+      "name": "Эх өгөгдөл хөндөгдөхгүй",
+      "requirement": "RAW-д ирсэн файлыг засахгүй, нэр солихгүй, устгахгүй. Боловсруулалт хуулбар дээр. Bundle (GeoPackage + -wal/-shm, shapefile, QField багц, RPC/EPH) бүтнээр.",
+      "implementation_rule": "compare source name, bytes, package members; protect original; mutable operational"
+    },
+    {
+      "principle_id": "Z3",
+      "name": "Холбоосоор ашиглах",
+      "requirement": "Өөр хавтасны өгөгдлийг хуулж «шинэ эх» болгохгүй. LINK/SNAPSHOT/PROMOTE/REQUEST аргын аль нэгээр (4.6).",
+      "implementation_rule": "require a registered transfer method, exact source version and owner, no new master."
+    },
+    {
+      "principle_id": "Z4",
+      "name": "Шилжүүлэлт нь хаалгаар",
+      "requirement": "RAW → WORK → VALID шилжилт бүр нэртэй хаалга, шийдвэр, бүртгэлтэй.",
+      "implementation_rule": "each domain gate has criterion, reviewer, decision, evidence and next state."
+    },
+    {
+      "principle_id": "Z5",
+      "name": "Мөрдөгдөх чадвар",
+      "requirement": "VALID-ийн мөр бүр эх файл, боловсруулалтын алхам, гүйцэтгэгч рүү мөрдөгдөнө (SOURCE_MANIFEST, PROVENANCE, RELEASE_RECORD).",
+      "implementation_rule": "every release row resolves to source locator, processing run, actor, version."
+    },
+    {
+      "principle_id": "Z6",
+      "name": "Хувилбарын дүрэм",
+      "requirement": "Ажлын файл vNN, нийтэлсэн RNN; overwrite хийхгүй; хуучин хувилбар 99.-д.",
+      "implementation_rule": "vNN work, RNN approved release, superseded kept; no overwrite."
+    },
+    {
+      "principle_id": "Z7",
+      "name": "ID тогтвортой",
+      "requirement": "Албан ёсны ID (талбай, суваг, шурф, цооног, дээж, survey, session, submission) бүртгэгдсэний дараа өөрчлөгдөхгүй; alias нь crosswalk-оор.",
+      "implementation_rule": "alias crosswalk preserves official IDs including leading zeros; no inferred identity."
+    },
+    {
+      "principle_id": "Z8",
+      "name": "Үүргийн эрх",
+      "requirement": "Эрхийг үүрэгт олгоно. Үүсгэгч, эзэн, боловсруулагч, хянагч, баталгаажуулагч, хэрэглэгчийг ялгана. Боловсруулагч өөрийн ажилд PASS өгөхгүй.",
+      "implementation_rule": "creator/owner/processor/reviewer/approver/consumer recorded; processor cannot PASS own work."
+    },
+    {
+      "principle_id": "Z9",
+      "name": "Бүртгэл хавтсаас давуу",
+      "requirement": "Мөр, дээж, өдөр бүрт хавтас үүсгэхгүй. Хавтсыг зөвхөн бодит багц (package) эсвэл хандалтын ялгаа шаардсан үед.",
+      "implementation_rule": "full static skeleton within approved scope, no redundant per-row/day folders."
+    },
+    {
+      "principle_id": "Z10",
+      "name": "Таамаглахгүй",
+      "requirement": "Тодорхойгүй ID, огноо, байршил, багаж, ангиллыг зохиохгүй — HOLD/REVIEW болгож дутууг бүртгэнэ.",
+      "implementation_rule": "unknowns HOLD/REVIEW, no invented values, ID, date, approval, method or hash."
+    }
+  ],
+  "lifecycle_text": "RAW original received evidence and approved inputs; WORK all analysis and intermediate outputs; VALID only approved Gate D releases; ARCH historical evidence; CONTROL governance, EXTERNAL_REFERENCE links.",
+  "lifecycle_classes": [
+    "RAW",
+    "WORK",
+    "VALID",
+    "ARCH",
+    "CONTROL",
+    "EXTERNAL_REFERENCE"
+  ],
+  "hold_is_disposition": true,
+  "roles": [
+    {
+      "role_code": "PM",
+      "role": "Project Master",
+      "responsibility": "Бүтэц, эрх, эцсийн баталгаа",
+      "readme_role": "Project Master"
+    },
+    {
+      "role_code": "DGM",
+      "role": "AI QA/QC & Data Governance Manager",
+      "responsibility": "QA/QC стандарт, хаалга, бүртгэл, release",
+      "readme_role": "QA/QC Manager"
+    },
+    {
+      "role_code": "CG",
+      "role": "Ахлах геологич (талбайн баг)",
+      "responsibility": "Хээрийн өгөгдлийн бүрэн байдал, хээрийн хаалга",
+      "readme_role": "Field Geologist Team / General Geologist"
+    },
+    {
+      "role_code": "MG",
+      "role": "Зураглалын / хээрийн геологич",
+      "responsibility": "Зураглал, дээжлэлт",
+      "readme_role": "Field Geologist Team"
+    },
+    {
+      "role_code": "XO / FA",
+      "role": "XRF оператор, туслах ажилтан",
+      "responsibility": "Хэмжилт, зураг, дээжийн хадгалалт",
+      "readme_role": "Field Geologist Team"
+    },
+    {
+      "role_code": "GS",
+      "role": "Геодезич",
+      "responsibility": "Байрлал, as-built, цооногийн хэмжилт",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "UAV",
+      "role": "Дроны баг",
+      "responsibility": "Нислэг, нислэгийн эх өгөгдөл",
+      "readme_role": "UAV / Drone Team"
+    },
+    {
+      "role_code": "RSA",
+      "role": "Алсын зайн тандалтын шинжээч",
+      "responsibility": "Хиймэл дагуул, UAV-ийн боловсруулалт",
+      "readme_role": "Office Data Analyst"
+    },
+    {
+      "role_code": "GPL",
+      "role": "Геофизикийн ахлах",
+      "responsibility": "Геофизикийн хэмжилт, боловсруулалт",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "DA",
+      "role": "Оффисын өгөгдлийн шинжээч / GIS",
+      "responsibility": "Боловсруулалт, бүртгэл, GIS",
+      "readme_role": "Office Data Analyst"
+    },
+    {
+      "role_code": "GEOR",
+      "role": "Georeferencer",
+      "responsibility": "Түүхэн материалын georeference, digitize",
+      "readme_role": "Georeferencer"
+    },
+    {
+      "role_code": "AIW",
+      "role": "AI ажлын урсгал / скрипт",
+      "responsibility": "Зөвшөөрөгдсөн run-оор WORK-д бичих (service)",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "IG",
+      "role": "Тайлбарлагч геологич",
+      "responsibility": "Тайлал, нэгдсэн тайлбар",
+      "readme_role": "General Geologist"
+    },
+    {
+      "role_code": "LC",
+      "role": "Лабын зохицуулагч / дээжийн хариуцагч",
+      "responsibility": "Сонголт, захиалга, агуулах, ID хаалга",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "IA",
+      "role": "Багажийн шинжээч",
+      "responsibility": "OreXpress, микроскоп, SEM",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "DRS",
+      "role": "Өрөмдлөгийн хянагч",
+      "responsibility": "Өрмийн ээлжийн тайлан, цооногийн бүртгэл",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "HSE",
+      "role": "ХАБ / нөхөн сэргээлт",
+      "responsibility": "Аюулгүй ажиллагаа, нөхөн сэргээлтийн нотолгоо",
+      "readme_role": "(шинэ функц)"
+    },
+    {
+      "role_code": "USR",
+      "role": "Удирдлага, бусад хэрэглэгч",
+      "responsibility": "VALID-ийг ашиглах",
+      "readme_role": "—"
+    }
+  ],
+  "permission_codes": [
+    {
+      "code": "V",
+      "permission": "Харах, ашиглах",
+      "definition": "Нээх, татах, өөр ажилд ашиглах"
+    },
+    {
+      "code": "I",
+      "permission": "Шинэ өгөгдөл оруулах",
+      "definition": "Шинэ файл/багц нэмэх; байгааг засахгүй"
+    },
+    {
+      "code": "E",
+      "permission": "Боловсруулах, засварлах",
+      "definition": "Шинэ хувилбар, бүртгэлийн шинэчлэл"
+    },
+    {
+      "code": "R",
+      "permission": "Хянах",
+      "definition": "Үр дүнг шалгаж санал, QA issue бичих"
+    },
+    {
+      "code": "A",
+      "permission": "Баталгаажуулах",
+      "definition": "Хаалгын шийдвэр, гарын үсэг"
+    },
+    {
+      "code": "P",
+      "permission": "Нийтлэх",
+      "definition": "VALID руу оруулах, index шинэчлэх"
+    },
+    {
+      "code": "M",
+      "permission": "Хавтас, эрх удирдах",
+      "definition": "Бүтэц өөрчлөх (бүртгэлтэй), эрх олгох"
+    },
+    {
+      "code": "X",
+      "permission": "Архивлах, устгах",
+      "definition": "Архивт шилжүүлэх; устгах нь PM-ийн зөвшөөрөл + бүртгэл"
+    }
+  ],
+  "statuses": [
+    {
+      "status": "NOT_STARTED",
+      "meaning": "Төлөвлөгдсөн, ажил эхлээгүй"
+    },
+    {
+      "status": "NOT_APPLICABLE",
+      "meaning": "Тухайн сувагт хамаарахгүй (жишээ нь Neo 2-ийн зураггүй суваг) — дутуу биш"
+    },
+    {
+      "status": "REGISTERED",
+      "meaning": "P0-д бүртгэгдсэн, боловсруулалт эхлээгүй"
+    },
+    {
+      "status": "IN_PROCESS",
+      "meaning": "Боловсруулж байна"
+    },
+    {
+      "status": "PROPOSED_PASS",
+      "meaning": "Боловсруулагч дуусгасан, хянагчийг хүлээж байна (өөрөө PASS өгөхгүй)"
+    },
+    {
+      "status": "PASS",
+      "meaning": "Хаалгаар орсон"
+    },
+    {
+      "status": "CONDITIONAL",
+      "meaning": "Ашиглаж болно, нөхцөл мөр бүрт flag-аар бичигдсэн"
+    },
+    {
+      "status": "HOLD",
+      "meaning": "Зогссон; шалтгаан, дутуу нотолгоо, хариуцагч бичигдсэн"
+    },
+    {
+      "status": "FAIL / REDO",
+      "meaning": "Дахин хийх; шалтгаантай"
+    },
+    {
+      "status": "RELEASED",
+      "meaning": "VALID-д нийтлэгдсэн (RNN)"
+    },
+    {
+      "status": "SUPERSEDED",
+      "meaning": "Шинэ хувилбараар солигдсон, архивт"
+    },
+    {
+      "status": "EXCLUDED_BY_DECISION",
+      "meaning": "Шийдвэрээр хасагдсан (жишээ: R12 шалны зураг) — дутуу гэж тооцохгүй"
+    }
+  ],
+  "gates": [
+    {
+      "gate": "Хээрийн хаалга",
+      "meaning": "Хээрээс гарахаас (булах, буух, ээлж хүлээлгэх) өмнө сэргээх боломжгүй мэдээлэл бүрэн эсэх",
+      "defines": "Нэр (STOP/GO г.м.), шалгах жагсаалт"
+    },
+    {
+      "gate": "Gate A",
+      "meaning": "ID ба эх сурвалжийн тулгалт",
+      "defines": "Ямар ID-г юутай тулгах"
+    },
+    {
+      "gate": "Gate B",
+      "meaning": "Эх сурвалж бүрийн QA",
+      "defines": "Эх сурвалжийн жагсаалт, шалгуур"
+    },
+    {
+      "gate": "Gate C",
+      "meaning": "Нэгтгэл, тайлбарын QA",
+      "defines": "Нотолгоо, тайлбарын шалгуур"
+    },
+    {
+      "gate": "Gate D",
+      "meaning": "Release",
+      "defines": "Release-ийн бүрэлдэхүүн"
+    }
+  ],
+  "physical_state_separate": true,
+  "no_auto_approved_to_released": true,
+  "project_list_template": {
+    "projects": [
+      {
+        "enabled": true,
+        "project_name": null,
+        "project_key": null,
+        "project_abbr": null,
+        "source_url": null,
+        "license_id": null,
+        "root_type": "EXPLORATION_STAGE",
+        "campaigns": [],
+        "spatial_scope": "UNRESOLVED_SCOPE",
+        "whole_area_folder": "Whole Area",
+        "subareas": [],
+        "excluded_folder_urls": [],
+        "notes": null
+      }
+    ]
+  },
+  "spatial_scopes": [
+    "WHOLE_AREA",
+    "MULTI_AREA",
+    "UNRESOLVED_SCOPE"
+  ],
+  "transfer_methods": [
+    {
+      "method": "LINK",
+      "meaning": "Хуулахгүйгээр уншиж ашиглах",
+      "must_record": "Зам, Drive ID, SHA-256 (боломжтой бол), хувилбар"
+    },
+    {
+      "method": "SNAPSHOT",
+      "meaning": "Тогтмол унших хувь (засахгүй)",
+      "must_record": "Огноо, эх parent_id, хадгалах газар 99."
+    },
+    {
+      "method": "PROMOTE",
+      "meaning": "Албан ёсны эзэмшлийг өөр хавтсанд шилжүүлэх",
+      "must_record": "Хаалгын шийдвэр, эх талд холбоос"
+    },
+    {
+      "method": "REQUEST",
+      "meaning": "Өөр хавтаст ажил хийлгэх",
+      "must_record": "Хүсэлтийн жагсаалт, ID, шалтгаан; үр дүнг LINK"
+    }
+  ],
+  "interface_rules": [
+    {
+      "rule_id": "U1",
+      "rule": "Interface бүр хоёр талын баримтад ижил ID, объект, SSOT, аргаар бичигдэнэ (ЗААВАЛ). Нэг тал нь хараахан бичигдээгүй бол бүртгэлд consumer_doc_ref = PENDING гэж үлдээж, тэр баримтыг бичихэд заавал оруулна."
+    },
+    {
+      "rule_id": "U2",
+      "rule": "Нэг объект нэг SSOT-той. Хоёр баримт өөр SSOT заавал зөрчил — аль аль нь батлагдахгүй."
+    },
+    {
+      "rule_id": "U3",
+      "rule": "Өөр хавтасны эзэмшлийн өгөгдлийн дотоод бүтэц, аргачлалыг тайлбарлахгүй — зөвхөн interface-ийг. Дэлгэрэнгүйг тухайн хавтасны баримт руу иш татна."
+    },
+    {
+      "rule_id": "U4",
+      "rule": "ID, код, үүрэг, статус, хаалганы нэр 4-р бүлгийн хяналттай нэр томьёогоор."
+    },
+    {
+      "rule_id": "U5",
+      "rule": "Interface-ийн хариуцагч хоёулаа хянагчийн жагсаалтад орно (10.1)."
+    },
+    {
+      "rule_id": "U6",
+      "rule": "Interface өөрчлөгдвөл 7.3-ын журмаар; хоёр баримт нэгэн зэрэг шинэчлэгдтэл өөрчлөлт хүчингүй."
+    }
+  ],
+  "routing_text": "10A. EDMS TRANSFER CONTRACT (S14 §4.6/7, S15 §8) For LINK store URI/Drive ID, exact source version/hash if available, consumer and key IDs. SNAPSHOT is immutable, not an editable master; archive copies in 99, trace date/parent. PROMOTE requires accepted gate/decision, change owner, source link and release provenance; REQUEST records request ID, reason, sample/entity list and links result on completion. Composite LINK + REQUEST in source interface IF-02-07-01 means separate REQUEST and LINK operations under same interface ID, not a fifth method. Split distinct object roles in multi-object seeds; source planning analysis remains ES3, approved plan promoted to 7. Source document references may be PENDING; interface status PROPOSED until both approved. Trenching lab certificates/assays domain 4, special analysis domain 6, UAV source domain 2; report mosaic is WORK product; handmap digitization WORK; approved plan RAW Planning. Pitting and drilling use same role-based routing; no invented thresholds. Existing legacy working subfolders under RAW retain path compatibility only: no new WORK products there. Raw field pXRF logs are controlled source records, not derived analysis. No arbitrary target leaf: if current manifest cannot represent required role, HOLD and raise G26 change request. Proposed FDG-07 Year Registers / Daily Records & Rehabilitation remain pending path changes; do not silently activate. G03/G05/G15 link to G23/G24. ",
+  "archive_manifest_columns": [
+    "object_id",
+    "object_type",
+    "old_parent_id",
+    "old_name",
+    "old_relative_path",
+    "new_parent_id",
+    "new_relative_path",
+    "size_bytes",
+    "sha256",
+    "hash_status",
+    "bundle_id",
+    "native_flag",
+    "access_status",
+    "operator",
+    "approval_ref",
+    "executed_at",
+    "verification_status"
+  ],
+  "required_execution_artifacts": [
+    "SOURCE_FILE_INVENTORY.csv",
+    "SOURCE_FOLDER_INVENTORY.csv",
+    "EXCLUSION_REGISTER.csv",
+    "FOLDER_CREATE_PLAN.csv",
+    "FILE_MIGRATION_PLAN.csv",
+    "FILE_RENAME_PLAN.csv",
+    "FILE_BUNDLE_MANIFEST.csv",
+    "MIGRATION_ACTIONS.jsonl",
+    "ARCHIVE_PLAN.csv",
+    "PRE_ARCHIVE_MANIFEST.csv",
+    "POST_ARCHIVE_MANIFEST.csv",
+    "ARCHIVE_INTEGRITY_REPORT.txt",
+    "SOURCE_PRECONDITIONS.json",
+    "EXECUTION_POLICY.json",
+    "MIGRATION_PLAN_HASH.json",
+    "ROLLBACK_PLAN.csv",
+    "LINK_MIGRATION_PLAN.csv",
+    "APPROVAL_REGISTER.csv",
+    "MIGRATION_LOG.csv",
+    "POST_MIGRATION_MANIFEST.csv",
+    "QA_REPORT.txt"
+  ],
+  "action_fields": [
+    "action_id",
+    "operation",
+    "source_id",
+    "destination_parent/path",
+    "physical_name",
+    "dependencies",
+    "preconditions",
+    "idempotency_key",
+    "verification",
+    "rollback"
+  ],
+  "migration_text": "11A. DETERMINISTIC MIGRATION — ARCHIVE_AND_COPY (approved choice of method, execution NOT AUTHORIZED) Default PLAN_ONLY. Inventory source IDs, exact relative paths and names, parent IDs, empty folders, native object revisions, bundle membership, sizes and available hashes. Read-only classification by dataset role, content/metadata and registered owner; AI proposes rules only. Excluded subtree opaque: record root ID/name/parent and exclusion, do not inspect/copy descendants. Preserve it intact when archiving approved parent. Plan exact old/new IDs/paths, file names, bundle dependencies, source preconditions, permission capabilities, rollback and idempotency keys; dry-run and reconcile all rows. Project Master approves immutable plan SHA-256 and policy; no AI during execution. Archive 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/ within Exploration Stage. Relocate complete original top-level trees intact (including original GDA root), preserve names, internal parents, IDs, empty folders, duplicates and bytes; only outer archive parent changes. Root-level original files preserved too. Do not reconstruct archived GDA by default. Verify access and approved protection; no automatic permission changes. If intact move unavailable, HOLD, do not improvise. Archive manifest before/after: object_id,object_type,old_parent_id,old_name,old_relative_path, new_parent_id,new_relative_path,size_bytes,sha256,hash_status,bundle_id,native_flag, access_status,operator,approval_ref,executed_at,verification_status. Verify same original IDs and internal parent relationships except moved top roots. Opaque exclusions verified at root only; unavailable checksum NOT_COMPUTED; report verification coverage honestly. Require ARCHIVE_INTEGRITY=PASS for approved scope before active copy. Recreate active GDA skeleton and copy verified source to approved locations, never modify archived originals. Do not treat copied native object IDs as stable; map old/new IDs, linked formulas, QGIS relative paths and attachment dependencies. Active RAW copy retains source name exactly; unsafe names require separately approved adapter or WORK derivative, never silent rename. Dedup only on proven bytes AND role/provenance/bundle compatibility; secondary originals remain archived. Existing broken links recorded separately from migration-induced breaks; static dependency scan is not live openability. Verify actual account can move/create/copy. Required execution artifacts: SOURCE_FILE_INVENTORY.csv, SOURCE_FOLDER_INVENTORY.csv, EXCLUSION_REGISTER.csv, FOLDER_CREATE_PLAN.csv, FILE_MIGRATION_PLAN.csv, FILE_RENAME_PLAN.csv, FILE_BUNDLE_MANIFEST.csv, MIGRATION_ACTIONS.jsonl, ARCHIVE_PLAN.csv, PRE_ARCHIVE_MANIFEST.csv, POST_ARCHIVE_MANIFEST.csv, ARCHIVE_INTEGRITY_REPORT.txt, SOURCE_PRECONDITIONS.json, EXECUTION_POLICY.json, MIGRATION_PLAN_HASH.json, ROLLBACK_PLAN.csv, LINK_MIGRATION_PLAN.csv, APPROVAL_REGISTER.csv, MIGRATION_LOG.csv, POST_MIGRATION_MANIFEST.csv, QA_REPORT.txt. These are run snapshots, not extra editable master registers. Every action: action_id, operation, source_id, destination_parent/path, physical_name, dependencies, preconditions, idempotency_key, verification, rollback. Freeze exact manifest/policy/preconditions and hash; change invalidates approval. Verify readback, checkpoint/resume; stop on drift or failed gate, rollback by approved plan only. No deletion/overwrite. No production execution during standard revision. ",
+  "edms_tests": [
+    {
+      "test_id": "E01",
+      "text": "Z1–Z10 coverage and one active SSOT per logical role."
+    },
+    {
+      "test_id": "E02",
+      "text": "RAW original name/bytes, linked bundle and source ID preserved; logical naming independently checked."
+    },
+    {
+      "test_id": "E03",
+      "text": "WORK vNN; VALID RNN only Gate D evidence; no Final-name inference."
+    },
+    {
+      "test_id": "E04",
+      "text": "Interfaces G23 consistent with paired guide references and approved methods."
+    },
+    {
+      "test_id": "E05",
+      "text": "G05 row-level lineage and original ID crosswalk; no fabricated values."
+    },
+    {
+      "test_id": "E06",
+      "text": "Six roles and independent reviewer/approver; no processor self-PASS."
+    },
+    {
+      "test_id": "E07",
+      "text": "Archive exact relative tree, internal parent IDs, excluded opaque roots and empty dirs."
+    },
+    {
+      "test_id": "E08",
+      "text": "Check original and active copies distinct; no duplicate editable master."
+    },
+    {
+      "test_id": "E09",
+      "text": "Checksum/dedup and GIS dependency checks distinguish unavailable/pre-existing failures."
+    },
+    {
+      "test_id": "E10",
+      "text": "Whole Area without invented codes; multi-area and multi-year isolated."
+    },
+    {
+      "test_id": "E11",
+      "text": "Immutable approved plan hash, capabilities, drift check, dry-run and rollback."
+    },
+    {
+      "test_id": "E12",
+      "text": "No AI decisions during execution; no unapproved production mutation."
+    },
+    {
+      "test_id": "E13",
+      "text": "Folder guides follow S14 quality criteria; draft vs approved explicit."
+    },
+    {
+      "test_id": "E14",
+      "text": "Open conflicts HOLD affected actions; parser baseline path literals retained."
+    },
+    {
+      "test_id": "E15",
+      "text": "Tree, catalog, naming index and schema reconcile; no unknown executable tokens."
+    },
+    {
+      "test_id": "E16",
+      "text": "Structural, naming, EDMS, migration, scientific QA and approval separate."
+    }
+  ],
+  "interfaces": [
+    {
+      "interface_id": "IF-00-07-01",
+      "direction": "00 → 07",
+      "object": "Төсөл/талбайн код, ID дүрэм, нэршил, QA шалгуур",
+      "ssot": "0.2, 0.4, 0.5, 0.7",
+      "method": "LINK",
+      "owners": "DGM ↔ CG",
+      "producer_doc_ref": "FDG-00 (PENDING)",
+      "consumer_doc_ref": "FDG-07 §8.3",
+      "object_detail": "Төсөл/талбайн код, TR_ID ба дээжийн ID-ийн дүрэм, нэршил, QA шалгуур",
+      "trigger_gate": "Төсөл/талбай нээх; дүрэм өөрчлөгдөх",
+      "owner_pair": "DGM ↔ CG",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-00-01",
+      "direction": "07 → 00",
+      "object": "Dataset manifest, sample index, release index, migration бүртгэл",
+      "ssot": "0.3, 0.7, 0.10",
+      "method": "PROMOTE",
+      "owners": "DA/DGM ↔ PM",
+      "producer_doc_ref": "FDG-07 §8.3",
+      "consumer_doc_ref": "FDG-00 (PENDING)",
+      "object_detail": "Dataset manifest, дээжийн нэгдсэн индекс, release index, өөрчлөлт/migration-ийн бүртгэл",
+      "trigger_gate": "P0, P9, migration бүр",
+      "owner_pair": "DA/DGM ↔ PM",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-ES3-07-01",
+      "direction": "ES3 → 07",
+      "object": "Батлагдсан сувгийн хөтөлбөр",
+      "ssot": "ES3; 07/01 Planning",
+      "method": "PROMOTE",
+      "owners": "Төлөвлөгч ↔ CG",
+      "producer_doc_ref": "FDG-ES3 (PENDING)",
+      "consumer_doc_ref": "FDG-07",
+      "object_detail": "Батлагдсан сувгийн хөтөлбөр (байршил, урт, зорилго)",
+      "trigger_gate": "T1 батлагдах",
+      "owner_pair": "Төлөвлөлтийн геологич ↔ CG",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-02-07-01",
+      "direction": "02 → 07",
+      "object": "UAV L3 нислэг (өмнө/ухсан/булсан)",
+      "ssot": "02 UAV",
+      "method": "LINK + REQUEST",
+      "owners": "UAV ↔ DA",
+      "producer_doc_ref": "FDG-02 (PENDING)",
+      "consumer_doc_ref": "FDG-07",
+      "object_detail": "UAV L3 нислэг: ухахаас өмнө, ухсаны дараа, булсны дараа",
+      "trigger_gate": "T5; тайлангийн mosaic P6",
+      "owner_pair": "UAV ↔ DA",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-04-01",
+      "direction": "07 → 04",
+      "object": "Лабын дээжийн сонголт, ID, физик хадгалалт",
+      "ssot": "04 захиалга; 07 журнал",
+      "method": "REQUEST",
+      "owners": "LC ↔ DGM",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-04 (PENDING)",
+      "object_detail": "Лаб руу илгээх дээжийн сонголт (CALS), ID, физик хадгалалт",
+      "trigger_gate": "L1–L2; ID хаалга 100 %",
+      "owner_pair": "LC ↔ DGM",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-04-07-01",
+      "direction": "04 → 07",
+      "object": "Баталгаажсан assay",
+      "ssot": "04.2 Validated",
+      "method": "LINK",
+      "owners": "Geochem ↔ DA",
+      "producer_doc_ref": "FDG-04 (PENDING)",
+      "consumer_doc_ref": "FDG-07",
+      "object_detail": "Баталгаажсан assay (лабын QA PASS)",
+      "trigger_gate": "L3 PASS",
+      "owner_pair": "Geochem эзэн ↔ DA",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-04-02",
+      "direction": "07 → 04",
+      "object": "Хүлээн авсан хээрийн pXRF",
+      "ssot": "04.1 Validated pXRF",
+      "method": "PROMOTE",
+      "owners": "DGM ↔ Geochem",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-04 (PENDING)",
+      "object_detail": "Хүлээн авсан хээрийн pXRF элементийн үр дүн",
+      "trigger_gate": "Gate D",
+      "owner_pair": "DGM ↔ Geochem эзэн",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-06-01",
+      "direction": "07 → 06",
+      "object": "PT/SD дээжийн тусгай судалгааны хүсэлт",
+      "ssot": "06 session plan",
+      "method": "REQUEST",
+      "owners": "IG ↔ IA",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-06 (PENDING)",
+      "object_detail": "PT/SD дээжийн OreXpress, шлиф, аншлиф, SEM хүсэлт",
+      "trigger_gate": "M1",
+      "owner_pair": "IG ↔ IA",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-06-07-01",
+      "direction": "06 → 07",
+      "object": "Баталгаажсан хэмжилт, тайлал",
+      "ssot": "06 Validated",
+      "method": "LINK",
+      "owners": "IA ↔ DA",
+      "producer_doc_ref": "FDG-06 (PENDING)",
+      "consumer_doc_ref": "FDG-07",
+      "object_detail": "Баталгаажсан хэмжилт, тайлал (sample ID-аар)",
+      "trigger_gate": "M2 PASS",
+      "owner_pair": "IA ↔ DA",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-01-01",
+      "direction": "07 → 01",
+      "object": "Сувгийн release package",
+      "ssot": "07/03 VALID",
+      "method": "LINK",
+      "owners": "DGM ↔ GIS",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-01 (PENDING)",
+      "object_detail": "Сувгийн release package (байрлал, геологи)",
+      "trigger_gate": "Gate D",
+      "owner_pair": "DGM ↔ GIS",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-ES3-01",
+      "direction": "07 → ES3",
+      "object": "Баталгаажсан сувгийн геологи, нотолгоо",
+      "ssot": "07/03 VALID",
+      "method": "LINK",
+      "owners": "CG ↔ IG",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-ES3 (PENDING)",
+      "object_detail": "Баталгаажсан сувгийн геологи, дээж, нотолгоо — нэгдсэн тайлбар, дараагийн target (өрөмдлөг)",
+      "trigger_gate": "Gate D",
+      "owner_pair": "CG ↔ IG (ES3)",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-ES6-01",
+      "direction": "07 → ES6",
+      "object": "Release package, тайлангийн зураг",
+      "ssot": "07/03 VALID",
+      "method": "LINK",
+      "owners": "DGM ↔ тайлан",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-ES6 (PENDING)",
+      "object_detail": "Release package, тайлангийн зураг",
+      "trigger_gate": "Тайлан бичих үед",
+      "owner_pair": "DGM ↔ тайлангийн эзэн",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    },
+    {
+      "interface_id": "IF-07-ES7-01",
+      "direction": "07 → ES7",
+      "object": "Булалт, нөхөн сэргээлтийн нотолгоо",
+      "ssot": "07/01/07; ES7",
+      "method": "LINK",
+      "owners": "CG ↔ HSE",
+      "producer_doc_ref": "FDG-07",
+      "consumer_doc_ref": "FDG-ES7 (PENDING)",
+      "object_detail": "Булалт, нөхөн сэргээлтийн нотолгоо",
+      "trigger_gate": "T10",
+      "owner_pair": "CG ↔ HSE",
+      "status": "PROPOSED",
+      "source_ref": "GDA_v1.2 §14.2"
+    }
+  ],
+  "open_decisions": [
+    {
+      "decision_id": "SD-01",
+      "issue": "SD-01 = OD-01. Keep baseline Field Data Acquisition and annual WORK/VALID path until approved.",
+      "proposal": "Keep baseline Field Data Acquisition and annual WORK/VALID path until approved.",
+      "decider": "PM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3",
+      "alias_of": "OD-01"
+    },
+    {
+      "decision_id": "OD-01",
+      "issue": "RAW хэсгийн нэр: «01. Raw Data Collection» (одоо) уу, GDA Master v1.1-ийн «01. Field Data Acquisition» уу",
+      "proposal": "Одоогийн нэрийг хадгалах; стандарт бүх хавтсанд «01. Raw Data Collection»",
+      "decider": "PM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-02",
+      "issue": "WORK/VALID-д он түвшин нэмэх эсэх (Master v1.1-ийн санал)",
+      "proposal": "Нэмэхгүй — TR_ID он агуулдаг",
+      "decider": "PM + DGM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-03",
+      "issue": "CSV-ийн нэрэнд хананы код",
+      "proposal": "Нэг ханынх бол нэрэнд, олон ханынх бол баганад",
+      "decider": "DGM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-04",
+      "issue": "QA дээжийн нэршил: «дээрх дээж + -1» уу, blind дараалсан дугаар уу",
+      "proposal": "vNext-ийн шийдвэрээр",
+      "decider": "PM + лабын зохицуулагч",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-05",
+      "issue": "Лабын QA-ийн тоон шалгуур",
+      "proposal": "NGM-GC-SOP-01-д батлах",
+      "decider": "DGM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-06",
+      "issue": "Гар зураглалын хэрэгцээ (vNext pilot), L3 нислэгийг багцаар хийх (CR-004)",
+      "proposal": "Pilot-ийн дүнгээр",
+      "decider": "PM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-07",
+      "issue": "АМГТГ цахим зургийн нотолгоог хүлээн зөвшөөрөх эсэх",
+      "proposal": "Бичгээр баталгаажуулах",
+      "decider": "PM",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-08",
+      "issue": "RAW, WORK, VALID-ийн хадгалах хугацаа",
+      "proposal": "Компанийн бодлогоор",
+      "decider": "Удирдлага",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    },
+    {
+      "decision_id": "OD-09",
+      "issue": "Шинэ сувгийн байрлалын нарийвчлал (геодезийн GNSS байхгүй)",
+      "proposal": "Маркер + гар GPS; нарийвчлалын flag P2-т",
+      "decider": "PM + геодезич",
+      "status": "OPEN",
+      "source_ref": "GDA_v1.2 §14.3"
+    }
+  ],
+  "additional_pending": "Additional pending decisions: QA／QC vs QA-QC portability; Daily Records & Rehabilitation and Year Registers; path changes to legacy field-working branches. Owners PM/DGM. No approved path replacement until G26 and updated manifest/catalog approved.",
+  "guide_criteria": [
+    {
+      "criterion_id": "S1",
+      "criterion": "12 бүлэг, урд хэсэг, 4 хавсралт яг дугаар, нэр, дарааллаар",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "S2",
+      "criterion": "Баримтын код, хувилбар, төлөв, огноо нүүр, толгой, хөлд ижил",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "S3",
+      "criterion": "Агуулгын хуудас бодит хуудсын дугаартай",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C1",
+      "criterion": "Хадгалах ба хадгалахгүй өгөгдөл тодорхой; хадгалахгүй өгөгдлийн зөв байршил заагдсан",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C2",
+      "criterion": "Гол хавтас бүр 8 талбартай карттай",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C3",
+      "criterion": "Амьдралын мөчлөгийн үе шат бүр 7 баганатай; аргачлалд бодит SOP/багаж",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C4",
+      "criterion": "Хаалга бүрийн шалгах зүйл, шийдэгч",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C5",
+      "criterion": "Өгөгдлийн төрөл бүр SSOT-той",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C6",
+      "criterion": "Эзэмшлийн хүснэгт (6 үүрэг), хандалтын матриц, Drive-ийн харгалзаа",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C7",
+      "criterion": "ОДОО, САНАЛ, НЭЭЛТТЭЙ ялгаатай; НЭЭЛТТЭЙ бүр эзэнтэй",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C8",
+      "criterion": "Шилжилтийн ажил (M-xx) Drive-д автоматаар хийгдэхгүй, зөвшөөрөлтэй гэж заасан",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "C9",
+      "criterion": "Практик заавар: «хаана хийх вэ» хүснэгт, шалгах хуудас",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "U-1",
+      "criterion": "Бүх interface Interface Register-т байгаа ID-тай, утга нь ижил",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "U-2",
+      "criterion": "Холбогдох хавтасны баримт байгаа бол түүнтэй SSOT, арга, эзэн зөрөхгүй",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "U-3",
+      "criterion": "Код, үүрэг, эрх, төлөв, хаалга 4-р бүлгийн нэр томьёогоор",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "U-4",
+      "criterion": "Z1–Z10-тэй зөрчилдөх дүрэм байхгүй",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "U-5",
+      "criterion": "Хавтасны дугаар, нэр 2.2/2.3-тай нийцсэн",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "Q1",
+      "criterion": "Шинэ ажилтан өөр баримт нээхгүйгээр үндсэн ажлаа ойлгох боломжтой (туршилтын уншигчаар шалгах)",
+      "level": "ЗӨВЛӨМЖ"
+    },
+    {
+      "criterion_id": "Q2",
+      "criterion": "Тайлбар бүтэн өгүүлбэрээр; код зөвхөн нэмэлт",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "Q3",
+      "criterion": "Тоо, ID, огноо, SOP-ийн хувилбар эх сурвалжаар шалгагдсан",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "Q4",
+      "criterion": "Диаграмм уншигдахуйц, текст давхцаагүй",
+      "level": "ЗААВАЛ"
+    },
+    {
+      "criterion_id": "Q5",
+      "criterion": "Хэт нарийн, хэрэгжүүлэх боломжгүй дүрэм байхгүй (компанийн хэмжээ, баг, технологид тохирсон)",
+      "level": "ЗӨВЛӨМЖ"
+    }
+  ]
+}

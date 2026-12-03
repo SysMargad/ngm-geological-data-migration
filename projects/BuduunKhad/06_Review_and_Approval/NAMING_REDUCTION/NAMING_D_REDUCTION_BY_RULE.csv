@@ -1,0 +1,24 @@
+﻿naming_rule,D_before_72913705,D_current_plan,reduced_by,mechanism,transitions_of_former_D
+N028,282,24,258,NF-13 + evidence register EVR-PXRF-RC-SAMPLE-DAY (photo label -> Vanta reading table -> sample id + reading day),C:NF-13 258; D:NF-13 23; D:- 1
+N041,239,0,239,NF-12 IP line packages (observed line id; instrument from .bin headers TA-INST-IP-01),C:NF-12 239
+N030,77,77,0,,D:- 77
+N025,60,26,34,NF-05/NF-06 event equivalence (ZIP = unzipped folder = same-name+size re-delivery),C:NF-05 31; D:- 20; D:NF-06 6; C:NF-06 3
+N033,45,45,0,,D:- 45
+N014,34,3,31,NF-14 Kompsat-2 scene package; NF-15 sensor string in the vendor name (closed map),C:NF-14 23; C:NF-15 8; D:- 3
+N012,31,31,0,,D:- 31
+N039,23,23,0,,D:- 23
+N035,18,18,0,,D:- 18
+N040,18,18,0,,D:- 18
+N029,17,17,0,,D:- 17
+N065,17,17,0,,D:- 17
+N016,14,14,0,,D:- 14
+N084,14,14,0,,D:- 12; D:NF-08 2
+N024,11,11,0,,D:- 11
+N062,7,7,0,,D:- 7
+N036,6,6,0,,D:- 6
+N002,6,6,0,,D:- 6
+N038,4,4,0,,D:- 4
+N044,2,2,0,,D:- 2
+N031,2,2,0,,D:- 2
+N060,1,1,0,,D:- 1
+TOTAL,928,366,562,,

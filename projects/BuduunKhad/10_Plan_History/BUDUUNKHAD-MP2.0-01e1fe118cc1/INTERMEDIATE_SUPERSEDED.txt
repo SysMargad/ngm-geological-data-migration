@@ -1,0 +1,4 @@
+INTERMEDIATE PLAN (not released, never offered for approval)
+Generated 2026-12-03 during the GDA Master v1.2 engine upgrade and superseded the same day by BUDUUNKHAD-MP2.0-0c4f6ef8eff6
+(after the archive-target lifecycle fix and the v1.2 §02A/N031 reference-only path rule LR-07).
+Kept unchanged as history; the validated comparison baseline is BUDUUNKHAD-MP2.0-34162afafb0e.

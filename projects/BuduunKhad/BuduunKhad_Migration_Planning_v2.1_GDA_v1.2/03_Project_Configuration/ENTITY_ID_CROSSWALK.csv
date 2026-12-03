@@ -1,0 +1,38 @@
+﻿alias_id,entity_type,alias,canonical_candidate,status,evidence_ref,note
+ALS-05C2CE244B76363C,project_name,БҮДҮҮН ХАД,Buduun Khad (Бүдүүн хад),REVIEW,1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD,"official work plan, upper case"
+ALS-F63BFB973DEC7690,project_name,Бүдүүн хад,Buduun Khad (Бүдүүн хад),REVIEW,1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0,
+ALS-9DD417229E1E7B51,project_name,Бүдүүнхад,Buduun Khad (Бүдүүн хад),REVIEW,14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl,
+ALS-D3544BA575197FF8,project_name,Buduun_Khad,Buduun Khad (Бүдүүн хад),REVIEW,1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD,filename
+ALS-8DE7CC9CF5A57892,project_name,Buduunkhad,Buduun Khad (Бүдүүн хад),REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,filename
+ALS-EFE257C5119A6CCE,project_name,BuduunKhad,Buduun Khad (Бүдүүн хад),REVIEW,1MWj4vPFf3vJgu9RdQIVDz5TYl0lyaBYR,filename
+ALS-C292A403A1AE7608,project_name,BUDUUNKHAD,Buduun Khad (Бүдүүн хад),REVIEW,1_VWLoE9mrLhIN0GI6r76aTzj_48kH6_9,filename
+ALS-D270010C560FB5FF,project_name,Buduunhad,Buduun Khad (Бүдүүн хад),REVIEW,1_VWLoE9mrLhIN0GI6r76aTzj_48kH6_9,folder name
+ALS-1C59F19EE7F57B9D,project_name,Buduun had,Buduun Khad (Бүдүүн хад),REVIEW,1Q3mYqb-BOBZy3cns52nnzaEYJAZAT8dF,folder 'Buduun had SE area'
+ALS-5B1775E6EA9E17AF,license_id,XV023222,XV-023222,REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,filename prefix
+ALS-5DC6A8B2F918E394,license_id,ХV-023222,XV-023222,REVIEW,1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD,Cyrillic Х (OCR 'ХѴ-023222')
+ALS-C20DAED6938483B8,license_id,L23222,XV-023222,REVIEW,1MWj4vPFf3vJgu9RdQIVDz5TYl0lyaBYR,filename
+ALS-F998C88AFC3C39B1,project_code,BK,BK26 (needs confirmation),REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,project_code column
+ALS-B3B23CA1087DB091,project_code,BK26,BK26 (needs confirmation),REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,sample prefix
+ALS-DD37E69647FA2171,project_code,Bk26,BK26 (needs confirmation),REVIEW,1r9RSE3XIEKwBqufHWIe5onlpkjeidyok,folder
+ALS-81250159C4CE320B,project_code,Bk-26,BK26 (needs confirmation),REVIEW,1r9RSE3XIEKwBqufHWIe5onlpkjeidyok,folder/test label
+ALS-18EDD158A422391F,project_code,BKH,BK26 (needs confirmation),REVIEW,1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w,naming rule
+ALS-BCC3B70C3BBD97E8,project_code,BH,BK26 (needs confirmation),REVIEW,14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl,filename prefix
+ALS-21B4A2066DE1E53D,area_code,AJ0102,AJ-01+02,REVIEW,1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa,trench work list block
+ALS-807B60D5E3FADC6E,area_code,BKH-MAG-01,AJ-01+02,REVIEW,1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w,MagArrow name
+ALS-F040B8F2E6350FAC,area_code,AJ05 / BKH-MAG-02,AJ-05,REVIEW,1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w,
+ALS-6930A300738453A4,area_code,AJ06 / BKH-MAG-03,AJ-06,REVIEW,1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w,
+ALS-59EA0D615B88A1A0,area_code,BT1AB,BT-1A + BT-1B,REVIEW,14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl,filename 'BH_BT1AB_IP_*'
+ALS-DCB5BC8A04BAAD61,sample_id_scheme,BK26-###Ss / BK26-###S / BK26-###Sa,BK26-###SS,REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,soil suffix variants
+ALS-6708B0A5468A0FEE,sample_id_scheme,BK26-###-#Rc / Bk26-###-#RC,BK26-###-#RC,REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,rock chip suffix variants
+ALS-C301DCE5ADE8769D,sample_id_scheme,BKТ-27-1CR (Cyrillic Т),BKT-##-#CR,REVIEW,1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz,homoglyph
+ALS-19778EAA6BB7674D,instrument,VANTA XRF / vantaXRF / chemistry-840502-*,Vanta pXRF SN 840502,REVIEW,1r9RSE3XIEKwBqufHWIe5onlpkjeidyok,
+ALS-F425A5B952EE5676,operator_code,Sh,SH,REVIEW,1b-E-RmsQ7Aps6toUsFTOEV9JdludlhAK,case variant in 20260608Sh.zip
+ALS-7B210608CD362EEF,other,Oreos 502d / Oreos 600c,OREAS 502b/502d/600c,REVIEW,1fgLTwHP4_lb_-0S474SohmujL9ERr-Xv,misspelling in CRM QC workbook
+ALS-C0CE310F2D87F1E0,sample_id,BK26-001,BK26-001,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-2141F262CC584FD5,sample_id,Bk-26-001,BK26-001,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-8D66D16BA7A3510A,sample_id,Bk10RC,BK26-10RC,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-AAC177E1F5ABFB2A,sample_id,Bk26-10RC,BK26-10RC,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-E7141E47105D9E68,sample_id,Bk-11,BK26-11,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-02303CC632901F34,sample_id,Bk11,BK26-11,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-DEDAA924D9092F6F,sample_id,Bk-21RC,BK26-21RC,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced
+ALS-49AE8D9014C7C872,sample_id,Bk21RC,BK26-21RC,REVIEW,inventory name pattern,Spelling variant grouping only; original labels are never replaced

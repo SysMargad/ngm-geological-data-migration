@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "SQLite source_files == plan rows",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "plan rows == FILE_MIGRATION_PLAN.csv rows",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "plan rows == SQLite migration_actions",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "plan rows == workbook 06_File_Migration_Plan rows",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "source inventory CSV == SQLite",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "workbook 02_Source_Inventory == SQLite",
+      "left": 3726,
+      "right": 3726,
+      "status": "PASS"
+    },
+    {
+      "check": "MIGRATION_ACTIONS.jsonl == plan actions",
+      "left": 4349,
+      "right": 4349,
+      "status": "PASS"
+    },
+    {
+      "check": "SQLite plan_actions == plan actions",
+      "left": 4349,
+      "right": 4349,
+      "status": "PASS"
+    },
+    {
+      "check": "disposition counts CSV == plan",
+      "left": {
+        "ARCHIVE_ONLY": 255,
+        "COPY_BUNDLE": 1804,
+        "COPY_KEEP_ORIGINAL": 1599,
+        "COPY_RENAME": 17,
+        "NEEDS_REVIEW": 51
+      },
+      "right": {
+        "ARCHIVE_ONLY": 255,
+        "COPY_BUNDLE": 1804,
+        "COPY_KEEP_ORIGINAL": 1599,
+        "COPY_RENAME": 17,
+        "NEEDS_REVIEW": 51
+      },
+      "status": "PASS"
+    },
+    {
+      "check": "NEEDS_REVIEW CSV == workbook 10_Needs_Review",
+      "left": 51,
+      "right": 51,
+      "status": "PASS"
+    },
+    {
+      "check": "executable actions == 0 (unapproved)",
+      "left": 0,
+      "right": 0,
+      "status": "PASS"
+    }
+  ]
+}

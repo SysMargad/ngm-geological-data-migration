@@ -1,0 +1,275 @@
+{
+  "_comment": "BuduunKhad project configuration. Every identity value carries evidence_status (what the source shows) and approval_status (user decision). Only approval_status=APPROVED values make migration actions executable. Values here were NOT approved by the user; they are evidence-backed candidates.",
+  "config_version": "BK-CFG-0.2",
+  "master_version": "GDA_v1.1",
+  "naming_standard_version": "GDA_NAMES_v1.1",
+  "mode": "MIGRATION_PLAN",
+  "allow_production_write": false,
+  "project_key": {
+    "value": "BUDUUNKHAD",
+    "evidence_status": "PROPOSED_FROM_PROJECT_NAME",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F004"
+    ]
+  },
+  "project_name": {
+    "value": "Buduun Khad (Бүдүүн хад)",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F002"
+    ]
+  },
+  "project_abbr": {
+    "value": "BK",
+    "evidence_status": "STATED_IN_DOCUMENT_CONFLICTING_ALIASES_BKH_BH",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F014",
+      "ENTITY_EVIDENCE:F018",
+      "ENTITY_EVIDENCE:F019"
+    ]
+  },
+  "license_id": {
+    "value": "XV-023222",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F005",
+      "ENTITY_EVIDENCE:F006"
+    ]
+  },
+  "campaigns": [
+    {
+      "year": {
+        "value": 2026,
+        "evidence_status": "STATED_IN_DOCUMENT",
+        "approval_status": "NOT_APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F020"
+        ]
+      },
+      "project_code": {
+        "value": "BK26",
+        "evidence_status": "OBSERVED_AS_SAMPLE_PREFIX_AND_DATASET_LABEL_NOT_DECLARED_OFFICIAL",
+        "approval_status": "NOT_APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F015",
+          "ENTITY_EVIDENCE:F016",
+          "ENTITY_EVIDENCE:F017"
+        ]
+      },
+      "area_input_status": "NOT_APPLICABLE_WHOLE_AREA",
+      "areas": []
+    }
+  ],
+  "area_model": {
+    "_comment": "Reusable area model: WHOLE_AREA (no designated subareas) or MULTI_AREA (approved subarea register). Values below were stated and approved by the user in the project configuration correction of 2026-12-02.",
+    "area_mode": {
+      "value": "WHOLE_AREA",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "project_has_subareas": {
+      "value": false,
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_approved": true,
+    "whole_area_folder": {
+      "value": "Whole Area",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_code": {
+      "value": null,
+      "approval_status": "NOT_APPLICABLE",
+      "note": "No artificial area code (e.g. WA) is assigned; existing sample/trench/pit/drillhole IDs are preserved unchanged."
+    },
+    "subarea_register_status": "CONFIRMED_EMPTY"
+  },
+  "observed_spatial_labels": [
+    {
+      "label": "P1-P5",
+      "kind": "PROSPECTS",
+      "evidence_ref": "ENTITY_EVIDENCE:F022",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "AJ-01+02, AJ-05, AJ-06",
+      "kind": "BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F023",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "BT-1A, BT-1B",
+      "kind": "IP_TARGET_BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F025",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "MZ-01..MZ-15",
+      "kind": "ZONES",
+      "evidence_ref": "ENTITY_EVIDENCE:F028",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "A1",
+      "kind": "PIT_SEARCH_AREA",
+      "evidence_ref": "ENTITY_EVIDENCE:F029",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    }
+  ],
+  "naming_adapters": [
+    {
+      "adapter_id": "NA-WA-01",
+      "token": "AREA_CODE",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "OMIT_AREA_CODE",
+      "proposal": "Where a master filename/folder pattern requires [AREA_CODE] and the project has no subareas, omit the [AREA_CODE] segment together with its joining separator (e.g. [PROJECT_CODE]-[AREA_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx -> [PROJECT_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx). No WA or other artificial code is inserted.",
+      "affected_master_items": [
+        "TR-AR01",
+        "TR-AR02",
+        "TR-AR03",
+        "TR-AR04",
+        "TR-AR05",
+        "DR-D09",
+        "DR-D10"
+      ],
+      "approval_status": "PROPOSED",
+      "approved_by": null,
+      "approval_ref": null,
+      "source_ref": "User correction 2026-12-02; master §03 Whole Area area_scope"
+    },
+    {
+      "adapter_id": "NA-WA-02",
+      "token": "AREA_ID",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "AREA_ID_TO_PROJECT_CODE",
+      "proposal": "Master §03 defines AREA_ID = PROJECT_CODE-AREA_CODE. Without subareas, [AREA_ID] in project-wide names resolves to [PROJECT_CODE] only (e.g. [AREA_ID]_PROCESSING_DASHBOARD.xlsx -> [PROJECT_CODE]_PROCESSING_DASHBOARD.xlsx; [AREA_ID]_QField -> [PROJECT_CODE]_QField). Existing pit/line IDs are NOT rewritten.",
+      "affected_master_items": [
+        "PI-F12",
+        "8. Pitting/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/03. QField Returns/[AREA_ID]_QField",
+        "N007",
+        "N024",
+        "N025",
+        "N026",
+        "N060"
+      ],
+      "approval_status": "PROPOSED",
+      "approved_by": null,
+      "approval_ref": null,
+      "source_ref": "User correction 2026-12-02; master §03 AREA_ID definition"
+    }
+  ],
+  "timezone": null,
+  "crs_refs": [
+    {
+      "value": "EPSG:32647",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F056"
+      ]
+    }
+  ],
+  "vertical_datum": null,
+  "laboratories": [
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "lab_folder": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F041"
+      ]
+    },
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "HRRG",
+        "evidence_status": "OBSERVED_IN_FILENAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "lab_folder": null,
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F045"
+      ]
+    }
+  ],
+  "approved_instruments": [],
+  "instrument_candidates": [
+    {
+      "instrument": "Vanta pXRF",
+      "serial": "840502",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F046"
+      ]
+    }
+  ],
+  "historical_surveys": [],
+  "remote_surveys": [],
+  "field_returns": [],
+  "geophysics_surveys": [],
+  "instrument_sessions": [],
+  "submissions": [],
+  "trench_register": [],
+  "trench_register_input_status": "NOT_PROVIDED",
+  "pit_line_register": [],
+  "pit_register": [],
+  "pit_register_input_status": "NOT_PROVIDED",
+  "drillhole_register": [],
+  "drillhole_register_input_status": "NOT_PROVIDED",
+  "rig_register": [],
+  "crew_register": [],
+  "target_register": [],
+  "approved_id_aliases": [],
+  "approved_sop_refs": [],
+  "qa_thresholds": {},
+  "naming_policy": "PRESERVE_ORIGINALS",
+  "approved_source_profiles": [],
+  "approved_naming_exceptions": [],
+  "approved_product_codes": [],
+  "approved_name_overrides": [],
+  "validated_hole_routing": "DIRECT_HOLE",
+  "production_root": null,
+  "approved_by": null,
+  "approval_ref": null,
+  "source": {
+    "source_root_id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+    "source_root_name_observed": "1. Exploration Stage ",
+    "source_root_name_expected": "1. Exploration Stage",
+    "shared_drive_id": "0ALYXe0C8n2JOUk9PVA",
+    "gda_branch_name": "1. Geological Data Acquisition",
+    "gda_branch_id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+    "non_gda_branch_names": [
+      "2. Geological Data Management",
+      "3. Geological Interpretation & Modeling",
+      "4. Resource Definition",
+      "5. Metallurgy - Geotech - Hydro",
+      "6. Exploration Reporting",
+      "7. Project Management"
+    ]
+  }
+}

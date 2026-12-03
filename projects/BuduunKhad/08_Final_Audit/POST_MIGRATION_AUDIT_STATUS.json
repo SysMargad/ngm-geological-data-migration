@@ -1,0 +1,6 @@
+{
+  "status": "NOT_EXECUTED_NOTHING_TO_AUDIT",
+  "checkpoint_rows": 0,
+  "generated_at": "2026-12-02T09:32:45+00:00",
+  "note": "After approved execution: run `scan` against the live source with a new scan id, then `audit` compares copy_id_mapping, archive moves and counts."
+}

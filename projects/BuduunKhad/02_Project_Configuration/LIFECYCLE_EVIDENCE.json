@@ -1,0 +1,73 @@
+{
+  "register_id": "LCE-BUDUUNKHAD",
+  "register_version": "LCE-0.1",
+  "_comment": "Lifecycle evidence register (GDA Master v1.2 §02A Z5/Z10, §10A). Each package records what its OWN documents state, read read-only from the source on 2026-12-03 (Drive download_file_content). evidence_status OBSERVED = quoted from the source, not a decision. Routing consequences (authoritative home, transfer) are PROPOSED and need the owner decision listed in owner_decision_ref. Nothing here approves a plan or a scientific result.",
+  "recorded_at": "2026-12-03",
+  "packages": [
+    {
+      "package_id": "LCE-TRP-RUN06R",
+      "root_folder_id": "1B4xBiNFB6RTaqQGZ0AkSyQZxJqPr9F6A",
+      "root_relative_path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/BM 12/01 ",
+      "role": "CANDIDATE_TRENCH_PLANNING_ANALYSIS",
+      "observed_lifecycle": "WORK",
+      "lifecycle_basis": "AI/scientific planning-analysis package (Input = source manifests, SOP and parameter config; Processed = S01–S08 intermediate runs and scripts; Output = report, master Excel, atlas, QGIS/GPKG, registers, release record). Status SPR-C PROPOSED, IFC-E/FER HOLD: not an approved trench program and not excavation authorization.",
+      "approval_evidence_found": false,
+      "evidence": [
+        {"source_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0", "file": "README.md", "quote": "Статус: **SPR-C PROPOSED / IFC-E·FER HOLD** (малталтын зөвшөөрөл биш)"},
+        {"source_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0", "file": "README.md", "quote": "Энэ багц ШИНЖЛЭХ УХААНЫ ТӨЛӨВЛӨЛТ. Малталт эхлүүлэх зөвшөөрөл (IFC-E/FER) ОЛГОГДООГҮЙ."},
+        {"source_file_id": "1cfpiQYZg8wcKP6hltII4nG8c_RUAz3eY", "file": "Output/08_Release_Record/BKH_XV023222_Final_Acceptance_Checklist.csv", "quote": "SPR-C PROPOSED (37); IFC-E/FER HOLD — зөвшөөрөл олгогдоогүй"},
+        {"source_file_id": "1z66vB0Hgeiw_8eP82HzFUXc6XKcASRny", "file": "Output/08_Release_Record/BKH_XV023222_Outstanding_Issues.md", "quote": "AJ0102 OUTSTANDING 4 цэг ... дараагийн шатны шийдвэр хэрэгтэй"}
+      ],
+      "authoritative_home_proposed": "3. Geological Interpretation & Modeling",
+      "authoritative_home_basis": "GDA_v1.2 §10 adapter row 'Cross-domain integrated interpretation and candidate planning -> Exploration Stage/3. Geological Interpretation & Modeling'; §10A 'source planning analysis remains ES3, approved plan promoted to 7'",
+      "home_leaf_status": "LEAF_NOT_DEFINED_BY_GDA_MASTER — ES3 owner decides; no arbitrary target leaf (§10A)",
+      "transfer_method": "REQUEST (ES3 owner accepts package) then PROMOTE of an approved program to 7/01. Planning",
+      "interface_id": "IF-ES3-07-01",
+      "package_integrity": "KEEP_INTACT — QGIS .qgz uses relative paths to GPKG/raster in the same folder (README)",
+      "owner_decision_ref": "DEC-V12-LC-01",
+      "evidence_status": "OBSERVED"
+    },
+    {
+      "package_id": "LCE-TRP-V11-SPRC",
+      "root_folder_id": "1z3roDvFZKNi1klHbazU9Jm-0WhvhN97V",
+      "root_relative_path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/PE 11/30",
+      "role": "CANDIDATE_TRENCH_PLANNING_ANALYSIS",
+      "observed_lifecycle": "WORK",
+      "lifecycle_basis": "Trench planning v1.1 (SPR-C, Study Planning Release - Conditional) prepared by AI under the Trench Planning MASTER SOP v1.1: Input (source manifest with Drive links, SOP, PPB), Processed (SOP stage intermediates, GeoPackage, scripts), Output (report, Excel, work list, atlas, GIS, registers, release record). FER not issued, CP/QP not approved.",
+      "approval_evidence_found": false,
+      "evidence": [
+        {"source_file_id": "15oFD-R3R_puARjWOTzn_S6YwVI_wSefq", "file": "README.md", "quote": "Сувгийн төлөвлөлт v1.1 (SPR-C) · 2026-11-30 ... FER олгоогүй. CP/QP баталгаагүй."},
+        {"source_file_id": "1BcQC_8T_SrFcYvRGXYSrUwbcGfrfXmb4", "file": "Output/08_Release_Record/RELEASE_RECORD_v1.1.md", "quote": "Release | SPR-C — Study Planning Release (Conditional); FER | ОЛГООГҮЙ; CP/QP | Батлаагүй — AI бэлтгэсэн техникийн төлөвлөгөө"}
+      ],
+      "authoritative_home_proposed": "3. Geological Interpretation & Modeling",
+      "authoritative_home_basis": "GDA_v1.2 §10 adapter row 'Cross-domain integrated interpretation and candidate planning'; §10A",
+      "home_leaf_status": "LEAF_NOT_DEFINED_BY_GDA_MASTER — ES3 owner decides; no arbitrary target leaf (§10A)",
+      "transfer_method": "REQUEST (ES3 owner accepts package) then PROMOTE of an approved program to 7/01. Planning",
+      "interface_id": "IF-ES3-07-01",
+      "package_integrity": "KEEP_INTACT — QGIS project with relative paths (README: .qgs, gpkg and raster/ in one folder)",
+      "owner_decision_ref": "DEC-V12-LC-01",
+      "evidence_status": "OBSERVED"
+    },
+    {
+      "package_id": "LCE-TRP-HYBRID-V10",
+      "root_folder_id": "1TZApm7gEFKeX3CeO7FwtHirMMX2hwuf1",
+      "root_relative_path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/PE 11/30/Hybrid_Trench_Planning_v1.0",
+      "role": "CANDIDATE_TRENCH_PLANNING_ANALYSIS",
+      "observed_lifecycle": "WORK",
+      "lifecycle_basis": "Hybrid trench planning v1.0 (2026-12-02), AI processing under SOP v1.1: excavator zoning, evidence, 17,663 candidates, PLAN 01 practical and PLAN 02 ideal. The README states PLAN 02 is not an approved program and the package is not a CP/QP approval.",
+      "approval_evidence_found": false,
+      "evidence": [
+        {"source_file_id": "1CgyfjbwGCPh60Ip-LC7UEMTid3sugn28", "file": "README.md", "quote": "AI боловсруулалт (CP/QP баталгаа биш)"},
+        {"source_file_id": "1CgyfjbwGCPh60Ip-LC7UEMTid3sugn28", "file": "README.md", "quote": "05_PLAN02_Ideal — Ideal Geological Hybrid (батлагдсан хөтөлбөр биш)"}
+      ],
+      "authoritative_home_proposed": "3. Geological Interpretation & Modeling",
+      "authoritative_home_basis": "GDA_v1.2 §10 adapter row 'Cross-domain integrated interpretation and candidate planning'; §10A",
+      "home_leaf_status": "LEAF_NOT_DEFINED_BY_GDA_MASTER — ES3 owner decides; no arbitrary target leaf (§10A)",
+      "transfer_method": "REQUEST (ES3 owner accepts package) then PROMOTE of an approved program to 7/01. Planning",
+      "interface_id": "IF-ES3-07-01",
+      "package_integrity": "KEEP_INTACT — QGIS .qgs with relative paths and raster/ (README)",
+      "owner_decision_ref": "DEC-V12-LC-01",
+      "evidence_status": "OBSERVED"
+    }
+  ]
+}

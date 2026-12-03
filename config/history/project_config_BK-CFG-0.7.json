@@ -1,0 +1,2899 @@
+{
+  "_comment": "BuduunKhad project configuration. Every identity value carries evidence_status (what the source shows) and approval_status (user decision). Only approval_status=APPROVED values make migration actions executable. Only values marked APPROVED were decided by the user (see approval_ref); all others are evidence-backed candidates.",
+  "config_version": "BK-CFG-0.7",
+  "master_version": "GDA_v1.1",
+  "naming_standard_version": "GDA_NAMES_v1.1",
+  "mode": "MIGRATION_PLAN",
+  "allow_production_write": false,
+  "project_key": {
+    "value": "BUDUUNKHAD",
+    "evidence_status": "PROPOSED_FROM_PROJECT_NAME",
+    "approval_status": "APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F004"
+    ],
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "decision_id": "DEC-ID-01"
+  },
+  "project_name": {
+    "value": "Buduun Khad (Бүдүүн хад)",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F002"
+    ],
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "decision_id": "DEC-ID-01"
+  },
+  "project_abbr": {
+    "value": "BK",
+    "evidence_status": "STATED_IN_DOCUMENT_CONFLICTING_ALIASES_BKH_BH",
+    "approval_status": "APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F014",
+      "ENTITY_EVIDENCE:F018",
+      "ENTITY_EVIDENCE:F019"
+    ],
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "decision_id": "DEC-ID-01",
+    "historical_aliases": [
+      "BKH",
+      "BH"
+    ],
+    "alias_treatment": "BKH/BH observed in source documents are recorded as historical aliases only; source names are not changed."
+  },
+  "license_id": {
+    "value": "XV-023222",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F005",
+      "ENTITY_EVIDENCE:F006"
+    ],
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "decision_id": "DEC-ID-01"
+  },
+  "campaigns": [
+    {
+      "year": {
+        "value": 2026,
+        "evidence_status": "STATED_IN_DOCUMENT",
+        "approval_status": "APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F020"
+        ],
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "BK26-APR-20261203-002",
+        "approved_on": "2026-12-03",
+        "decision_id": "DEC-ID-01"
+      },
+      "project_code": {
+        "value": "BK26",
+        "evidence_status": "OBSERVED_AS_SAMPLE_PREFIX_AND_DATASET_LABEL_NOT_DECLARED_OFFICIAL",
+        "approval_status": "APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F015",
+          "ENTITY_EVIDENCE:F016",
+          "ENTITY_EVIDENCE:F017"
+        ],
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "USER_DECISION_2026-12-02"
+      },
+      "area_input_status": "NOT_APPLICABLE_WHOLE_AREA",
+      "areas": []
+    }
+  ],
+  "area_model": {
+    "_comment": "Reusable area model: WHOLE_AREA (no designated subareas) or MULTI_AREA (approved subarea register). Values below were stated and approved by the user in the project configuration correction of 2026-12-02.",
+    "area_mode": {
+      "value": "WHOLE_AREA",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "project_has_subareas": {
+      "value": false,
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_approved": true,
+    "whole_area_folder": {
+      "value": "Whole Area",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_code": {
+      "value": null,
+      "approval_status": "NOT_APPLICABLE",
+      "note": "No artificial area code (e.g. WA) is assigned; existing sample/trench/pit/drillhole IDs are preserved unchanged."
+    },
+    "subarea_register_status": "CONFIRMED_EMPTY"
+  },
+  "observed_spatial_labels": [
+    {
+      "label": "P1-P5",
+      "kind": "PROSPECTS",
+      "evidence_ref": "ENTITY_EVIDENCE:F022",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "AJ-01+02, AJ-05, AJ-06",
+      "kind": "BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F023",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "BT-1A, BT-1B",
+      "kind": "IP_TARGET_BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F025",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "MZ-01..MZ-15",
+      "kind": "ZONES",
+      "evidence_ref": "ENTITY_EVIDENCE:F028",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "A1",
+      "kind": "PIT_SEARCH_AREA",
+      "evidence_ref": "ENTITY_EVIDENCE:F029",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    }
+  ],
+  "naming_adapters": [
+    {
+      "adapter_id": "NA-WA-01",
+      "token": "AREA_CODE",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "OMIT_AREA_CODE",
+      "proposal": "Where a master filename/folder pattern requires [AREA_CODE] and the project has no subareas, omit the [AREA_CODE] segment together with its joining separator (e.g. [PROJECT_CODE]-[AREA_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx -> [PROJECT_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx). No WA or other artificial code is inserted.",
+      "affected_master_items": [
+        "TR-AR01",
+        "TR-AR02",
+        "TR-AR03",
+        "TR-AR04",
+        "TR-AR05",
+        "DR-D09",
+        "DR-D10"
+      ],
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02",
+      "source_ref": "User correction 2026-12-02; master §03 Whole Area area_scope"
+    },
+    {
+      "adapter_id": "NA-WA-02",
+      "token": "AREA_ID",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "AREA_ID_TO_PROJECT_CODE",
+      "proposal": "Master §03 defines AREA_ID = PROJECT_CODE-AREA_CODE. Without subareas, [AREA_ID] in project-wide names resolves to [PROJECT_CODE] only (e.g. [AREA_ID]_PROCESSING_DASHBOARD.xlsx -> [PROJECT_CODE]_PROCESSING_DASHBOARD.xlsx; [AREA_ID]_QField -> [PROJECT_CODE]_QField). Existing pit/line IDs are NOT rewritten.",
+      "affected_master_items": [
+        "PI-F12",
+        "8. Pitting/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/03. QField Returns/[AREA_ID]_QField",
+        "N007",
+        "N024",
+        "N025",
+        "N026",
+        "N060"
+      ],
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02",
+      "source_ref": "User correction 2026-12-02; master §03 AREA_ID definition"
+    }
+  ],
+  "timezone": {
+    "value": "Asia/Ulaanbaatar",
+    "evidence_status": "USER_STATED",
+    "approval_status": "APPROVED",
+    "approval_ref": "USER_DECISION_2026-12-02"
+  },
+  "crs_refs": [
+    {
+      "value": "EPSG:32647",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F056"
+      ]
+    }
+  ],
+  "vertical_datum": null,
+  "laboratories": [
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "APPROVED",
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "BK26-APR-20261203-002",
+        "approved_on": "2026-12-03",
+        "decision_id": "DEC-LAB-01"
+      },
+      "lab_folder": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "APPROVED",
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "BK26-APR-20261203-002",
+        "approved_on": "2026-12-03",
+        "decision_id": "DEC-LAB-01"
+      },
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F041"
+      ]
+    },
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "HRRG",
+        "evidence_status": "OBSERVED_IN_FILENAME",
+        "approval_status": "APPROVED",
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "BK26-APR-20261203-002",
+        "approved_on": "2026-12-03",
+        "decision_id": "DEC-LAB-01"
+      },
+      "lab_folder": null,
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F045"
+      ]
+    }
+  ],
+  "approved_instruments": [],
+  "instrument_candidates": [
+    {
+      "instrument": "Vanta pXRF",
+      "serial": "840502",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F046"
+      ]
+    }
+  ],
+  "historical_surveys": [],
+  "remote_surveys": [],
+  "field_returns": [],
+  "geophysics_surveys": [],
+  "instrument_sessions": [],
+  "submissions": [],
+  "trench_register": [],
+  "trench_register_input_status": "NOT_PROVIDED",
+  "pit_line_register": [],
+  "pit_register": [],
+  "pit_register_input_status": "NOT_PROVIDED",
+  "drillhole_register": [],
+  "drillhole_register_input_status": "NOT_PROVIDED",
+  "rig_register": [],
+  "crew_register": [],
+  "target_register": [],
+  "approved_id_aliases": [],
+  "approved_sop_refs": [],
+  "qa_thresholds": {},
+  "naming_policy": "PRESERVE_ORIGINALS",
+  "approved_source_profiles": [],
+  "approved_naming_exceptions": [],
+  "approved_product_codes": [],
+  "approved_name_overrides": [],
+  "validated_hole_routing": "DIRECT_HOLE",
+  "production_root": null,
+  "approved_by": null,
+  "approval_ref": null,
+  "source": {
+    "source_root_id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+    "source_root_name_observed": "1. Exploration Stage ",
+    "source_root_name_expected": "1. Exploration Stage",
+    "shared_drive_id": "0ALYXe0C8n2JOUk9PVA",
+    "gda_branch_name": "1. Geological Data Acquisition",
+    "gda_branch_id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+    "non_gda_branch_names": [
+      "2. Geological Data Management",
+      "3. Geological Interpretation & Modeling",
+      "4. Resource Definition",
+      "5. Metallurgy - Geotech - Hydro",
+      "6. Exploration Reporting",
+      "7. Project Management"
+    ]
+  },
+  "archive_decisions": {
+    "D-ARCH-02": {
+      "value": "ARCHIVE_INTACT",
+      "allowed_values": [
+        "ARCHIVE_INTACT",
+        "RETAIN_IN_PLACE"
+      ],
+      "scope": "Exploration Stage domains 2-7 and root files (outside 1. Geological Data Acquisition)",
+      "effect": "Originals of domains 2-7 and root files relocated intact (IDs, names, hierarchy preserved) into 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/.",
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02",
+      "evidence": {
+        "question_asked": "2026-12-02T09:43:53Z: \"2–7-р домэйн болон root дахь файлуудыг архивлах уу, байранд нь үлдээх үү?\"",
+        "user_answer": "2026-12-02T10:04:42Z: \". D-ARCH-02: 2–7-р домэйн болон root дахь файлуудыг архивла.\"",
+        "scope_of_approval": "Archiving the originals is approved. Whether an ACTIVE copy of domains 2-7 remains was never asked and never approved; the earlier effect text 'no active copy is made' was an unapproved assumption and was removed (QA/QC 2026-12-03). The active-structure question is decision D-ARCH-03."
+      }
+    },
+    "D-ARCH-03": {
+      "value": "RECREATE_ACTIVE_STRUCTURE",
+      "allowed_values": [
+        "RECREATE_ACTIVE_STRUCTURE",
+        "ARCHIVE_ONLY_NO_ACTIVE"
+      ],
+      "scope": "Exploration Stage domains 2-7 and root files after D-ARCH-02 archived the originals",
+      "effect": "RECREATE_ACTIVE_STRUCTURE: active copies at the identical relative path under the Exploration Stage root (original names, folder structure incl. empty folders re-created); ARCHIVE_ONLY_NO_ACTIVE: domains 2-7 exist only in the dated archive.",
+      "basis": "Original migration requirement: 'Preserve the purpose and existing organizational structure of Exploration Stage domains 2-7'. Archive-only was never explicitly approved (see D-ARCH-02.evidence).",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-ARC-03"
+    }
+  },
+  "config_history": [
+    {
+      "version": "BK-CFG-0.2",
+      "copy": "config/history/project_config_BK-CFG-0.2.json",
+      "replaced_on": "2026-12-02",
+      "change": "User approved project_code BK26, NA-WA-01, NA-WA-02, D-ARCH-02=ARCHIVE_INTACT, timezone Asia/Ulaanbaatar"
+    },
+    {
+      "version": "BK-CFG-0.3",
+      "copy": "config/history/project_config_BK-CFG-0.3.json",
+      "replaced_on": "2026-12-02",
+      "change": "Added PROPOSED token_assignments and path_component_aliases from content review of NEEDS_REVIEW files (not approved)."
+    },
+    {
+      "version": "BK-CFG-0.4",
+      "copy": "config/history/project_config_BK-CFG-0.4.json",
+      "replaced_on": "2026-12-03",
+      "change": "QA/QC naming correction: added PROPOSED naming_families NF-01..NF-11, naming_allocation_policy, duplicate_resolution DR-01, D-ARCH-03 (PROPOSED), TA-INST-IP-01 (PROPOSED); D-ARCH-02 effect text narrowed to what was approved (evidence quoted); 17 daily-report name_overrides SUPERSEDED by NF-11. Nothing approved."
+    },
+    {
+      "version": "BK-CFG-0.5",
+      "copy": "config/history/project_config_BK-CFG-0.5.json",
+      "replaced_on": "2026-12-03",
+      "change": "Final pre-migration correction: PROPOSED evidence register EVR-PXRF-RC-SAMPLE-DAY, naming families NF-12 (IP lines), NF-13 (RC photos), NF-14/NF-15 (satellite scenes), NF-05/06 event equivalence, DR-01 checksum register. Nothing approved."
+    },
+    {
+      "version": "BK-CFG-0.6",
+      "copy": "config/history/project_config_BK-CFG-0.6.json",
+      "replaced_on": "2026-12-03",
+      "change": "Owner decision group 2 (BK26-APR-20261203-002) recorded with conditions: identity, token assignments, labs, naming families (13), allocation policy, DR-01 (checksum-verified only), source exception SX-SUB-UB123388-01; INSTRUMENT_FOLDER held."
+    },
+    {
+      "version": "BK-CFG-0.7 (step 1)",
+      "copy": "config/history/project_config_BK-CFG-0.7_pre-token-sources.json",
+      "replaced_on": "2026-12-03",
+      "change": "BK26-APR-20261203-002: token derivation sources of the 13 approved naming families marked APPROVED with their family (33 token sources); NF-07/NF-11 untouched."
+    }
+  ],
+  "token_assignments": [
+    {
+      "assignment_id": "TA-DATE-001",
+      "token": "DATE",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/(\\d{4})[. ](\\d{2})[. ](\\d{2})(/|$)"
+      },
+      "evidence": "Return day folders are named by field date (YYYY.MM.DD or 'YYYY MM DD'); value copied verbatim from the folder name, no date inferred from modified time.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value_template": "{1}-{2}-{3}",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-DATE",
+      "approval_condition": "Хугацааны интервалтай QField багцын эхлэх огноог багцын таних огноо болгон ашиглаж болно. Гэхдээ үүнийг хэмжилт, дээжлэлт, ажиглалт бүрийн бодит огноо гэж үзэхгүй. Анхны хугацааны интервалыг бүрэн хадгална.",
+      "date_semantics": "PACKAGE_IDENTIFICATION_DATE (not the date of each measurement/sample/observation); the original date-range folder is preserved verbatim"
+    },
+    {
+      "assignment_id": "TA-DATE-002",
+      "token": "DATE",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/BK26_Qfield_Raw_data/(\\d{4})(\\d{2})(\\d{2})_"
+      },
+      "evidence": "BK26_Qfield_Raw_data folders are named by a field date range (e.g. 20260606_07). DATE = stated range start; the full range folder is preserved below the DATE folder.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value_template": "{1}-{2}-{3}",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-DATE",
+      "approval_condition": "Хугацааны интервалтай QField багцын эхлэх огноог багцын таних огноо болгон ашиглаж болно. Гэхдээ үүнийг хэмжилт, дээжлэлт, ажиглалт бүрийн бодит огноо гэж үзэхгүй. Анхны хугацааны интервалыг бүрэн хадгална.",
+      "date_semantics": "PACKAGE_IDENTIFICATION_DATE (not the date of each measurement/sample/observation); the original date-range folder is preserved verbatim"
+    },
+    {
+      "assignment_id": "TA-SUB-UB122895",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB122895\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB122895 (CERT_ID) lists client reference 381519; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381519",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123223",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123223\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123223 (CERT_ID) lists client reference 381619; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123224",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123224\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123224 (CERT_ID) lists client reference 381619-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619-1",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123225",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123225\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123225 (CERT_ID) lists client reference 381619-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619-2",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123240",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123240\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123240 (CERT_ID) lists client reference 260613; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123241",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123241\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123241 (CERT_ID) lists client reference 260613-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-1",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123242",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123242\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123242 (CERT_ID) lists client reference 260613-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-2",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123243",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123243\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123243 (CERT_ID) lists client reference 260613-3; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-3",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123381",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123381\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123381 (CERT_ID) lists client reference 260617; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123382",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123382\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123382 (CERT_ID) lists client reference 260617-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-1",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123383",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123383\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123383 (CERT_ID) lists client reference 260617-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-2",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123384",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123384\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123384 (CERT_ID) lists client reference 260617-3; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-3",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SUBMISSION_ID"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123388",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123388\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123388 (CERT_ID) lists client reference 260717-4; SUBMISSION_ID = client reference, CERT_ID kept as file name. Client reference reads 260717-4 although received 17-Jun-26 (possible typo for 260617-4); kept verbatim.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260717-4",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-SUB-01",
+      "value_treatment": "VERBATIM_AS_PRINTED",
+      "approval_condition": "260717-4 дугаарыг сертификат дээр хэвлэгдсэнээр нь хадгална. Болзошгүй алдааг Source Exception Register-д бүртгэнэ."
+    },
+    {
+      "assignment_id": "TA-SID-ASTER-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/(0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9\\.1 Aster raw data/[^/]*00409052005043503|0\\.1\\. Processed data/ASTER_Project/)"
+      },
+      "evidence": "ASTER L1B granule 00409052005043503 (acquired 2005-09-05) named in the raw HDF file names; ASTER_Project processing derives from this granule.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "AST_L1B_00409052005043503",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-S2-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9\\.[12] [^/]+/[^/]*T46TGS"
+      },
+      "evidence": "Sentinel-2 product name of the .SAFE.zip (tile T46TGS, 2025-05-28); the T46TGS raster filed under 9.1 Aster is the same tile/date.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-K2-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/(0\\. Raw Data|0\\.1\\. Processed data)/09_Remote_Sensing_and_Satellite_Imagery/9\\.4\\.? Kompsat2/"
+      },
+      "evidence": "KOMPSAT-2 MSC scene id MSC_111127030410_28454 in every raw bundle file name; processed 9.4 rasters derive from this scene (data-room KOMPSAT2 register).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "MSC_111127030410_28454",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-GOOGLE-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/9\\.3 Google Maps Imagery/[^/]*GoogleMaps_BasemapImagery_RGB_2p4m"
+      },
+      "evidence": "No provider scene id exists for Google basemap tiles; label copied from the file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "GoogleMaps_RGB_2p4m",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-GOOGLE-02",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/9\\.3 Google Maps Imagery/[^/]*GoogleMaps_EPSG3857_0p15m"
+      },
+      "evidence": "No provider scene id exists for Google basemap tiles; label copied from the file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "GoogleMaps_RGB_0p15m",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-GDEM-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/ASTER-GDEM-v3_N45E096_"
+      },
+      "evidence": "ASTER GDEM v3 tile N45E096 (official granule naming ASTGTMV003_N45E096); sensor confirmed by data-room DEM register.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "ASTGTMV003_N45E096",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-ALOS-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/[^/]*ALOS-PALSAR_"
+      },
+      "evidence": "ALOS PALSAR 12.5 m DEM and its hillshade/slope derivatives; no granule id in file names -> label copied from file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "ALOS-PALSAR_DEM_12p5m",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-IP-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/2\\. Geophysics/(0\\. Planning/IP planning/|1\\. Raw_Data/IP/|2\\. Processed_Data/|3\\. Deliverables/IP_3D_viewer)"
+      },
+      "evidence": "IP plan documents and GIS are named BH_BT1AB_IP_*; raw line folders BT-1A-01..05 / BT-1B-01..07 match the 200 m plan line count (5+7).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BH_BT1AB_IP",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-SID-MAG-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/0. Planning/magarrow planning/"
+        ]
+      },
+      "evidence": "MagArrow planning files are named XV023222_BKH-MAG_*; rationale v05 defines flight areas BKH-MAG-01..03.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BKH-MAG",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-HIST-4186",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/(1987_MN_L47-XIX_|2013_MN_L47-XIX_GoldOccurrenceDescriptions_[^/]*4186)"
+      },
+      "evidence": "1987 V/O Technoexport L-47-XIX 1:200 000 survey; report number 4186 printed on the legend sheet and in the gold-occurrence file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "REPORT-4186",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-HIST_SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-HIST-7255",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/(2013_MN_Namalzakh_|2011_MN_Namalzakh_|XV023222_Buduunkhad_Report7255_)"
+      },
+      "evidence": "2013 Namalzakh L-47-74-A 1:50 000 survey; report number 7255 printed on maps/registers; 2011 field notebook belongs to the same survey.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "REPORT-7255",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-HIST_SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-HIST-AMS2017",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/Regional_MetallogenicMap_"
+      },
+      "evidence": "National 1:500 000 metallogenic map sheet L-47-B (Talshand), AMS-2017 project (2020 map, 2021 explanatory books).",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "AMS-2017",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-HIST_SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-HIST-MUGZ500",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/MUGZ500_Geomed2013_"
+      },
+      "evidence": "MUGZ-500 explanatory text pages (Geomed 2013), per file names.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "MUGZ500-GEOMED2013",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-HIST_SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-HIST-TUM2017",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/[^/]*Tumurtogoo_2017"
+      },
+      "evidence": "Tectonic subdivision map of Mongolia (Tumurtogoo 2017), per file name.",
+      "evidence_ref": "",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "TUMURTOGOO-2017",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-HIST_SURVEY_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1zRrMPvF",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1zRrMPvFgOi2rSf_gdGnBriCMFOl4zQRJ"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-01 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1zRrMPvFgOi2rSf_gdGnBriCMFOl4zQRJ",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-01",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-10A0BCMd",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "10A0BCMdx_giyrChI7W7vCVrMXT_ZNUPR"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-02 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "10A0BCMdx_giyrChI7W7vCVrMXT_ZNUPR",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-02",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1-Dyayfj",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1-DyayfjiJV-Km_Cf-r7DTkQSSLYHqVDZ"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-03 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1-DyayfjiJV-Km_Cf-r7DTkQSSLYHqVDZ",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-03",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1RLSGu4G",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1RLSGu4GVq3bwXjX79Dg3L12UKICn_pk7"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L5 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1RLSGu4GVq3bwXjX79Dg3L12UKICn_pk7",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L5",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1zpNEzLA",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1zpNEzLAmYv3ozpMD7_0eAxrwdZHe8Bqu"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L5 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1zpNEzLAmYv3ozpMD7_0eAxrwdZHe8Bqu",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L5",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1DiAdVbU",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1DiAdVbUGQw_jdRTAzOcmSE-FTBPzO3kF"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L6 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1DiAdVbUGQw_jdRTAzOcmSE-FTBPzO3kF",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L6",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-LINE-1Kgl0l9e",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1Kgl0l9eHiETtYgixHoK-lrBdZbl50snP"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L7 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1Kgl0l9eHiETtYgixHoK-lrBdZbl50snP",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L7",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-TA-LINE_ID"
+    },
+    {
+      "assignment_id": "TA-INST-IP-01",
+      "token": "INSTRUMENT_FOLDER",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/2\\. Geophysics/(1\\. Raw_Data/IP/|0\\. Planning/IP planning/|2\\. Processed_Data/|3\\. Deliverables/IP_3D)"
+      },
+      "value": "Elrec Pro",
+      "evidence": "Binary headers of 6 of 26 IP .bin files read on 2026-12-03 all state 'Elrec Pro at <MM/DD/2026 time>' (BT-1A-02, BT-1A-04-cleared, BT-1A-05, BT-1B-01, BT-1B-04, BT-1B-07; recorded 2026-11-13..11-24). Survey plans state only generic Tx/Rx specs; MagArrow II is magnetics only. Master requires INSTRUMENT_FOLDER from an approved source registry -> owner confirmation required.",
+      "evidence_ref": "IP_BIN_HEADER_CHECK_2026-12-03",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-INS-01",
+      "hold": {
+        "status": "HOLD_PENDING_GEOPHYSICIST_CONFIRMATION",
+        "ref": "BK26-APR-20261203-002",
+        "condition": "Elrec Pro багажийг геофизикчээр баталгаажуулах хүртэл PROPOSED/HOLD төлөвт үлдээнэ. Холбогдох файлуудын эх хувийг архивт бүрэн хадгална."
+      }
+    }
+  ],
+  "path_component_aliases": [
+    {
+      "alias_id": "PA-001",
+      "source": "BM 12/01 ",
+      "target": "BM 12-01",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Trench planning run folder: '/' is not portable and trailing space is unsafe. Date label kept, separator '-'."
+    },
+    {
+      "alias_id": "PA-002",
+      "source": "PE 11/30",
+      "target": "PE 11-30",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Trench planning run folder: '/' is not portable. Label kept, separator '-'."
+    }
+  ],
+  "name_overrides": [
+    {
+      "override_id": "NO-1iM78yFC",
+      "file_id": "1iM78yFCrHcijHVt2Rs6pUWSMkj0NOLVy",
+      "original_name": "2026/05/27 Field_Team_Daily_Report.docx",
+      "name": "2026-05-27_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1bnHwR0L",
+      "file_id": "1bnHwR0LnZm-Mq0DjEBbWElnyWjsOr91W",
+      "original_name": "2026/05/28 Field_Team_Daily_Report.docx",
+      "name": "2026-05-28_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1tCKPCJx",
+      "file_id": "1tCKPCJxxYUYn3BSZKYdlM5GERCuPKHZD",
+      "original_name": "2026/05/29 Field_Team_Daily_Report.docx",
+      "name": "2026-05-29_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1R2Nx_md",
+      "file_id": "1R2Nx_mdWctpYsZQ0z90-mP6VJ7a7PzVk",
+      "original_name": "2026/05/30 Field_Team_Daily_Report.docx",
+      "name": "2026-05-30_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1vgyTnp-",
+      "file_id": "1vgyTnp-Xun8rhpLqStJZu-weOHpePv8y",
+      "original_name": "2026/05/31 Field_Team_Daily_Report.docx",
+      "name": "2026-05-31_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1CJcg89y",
+      "file_id": "1CJcg89yJ5k0ewiMBF49rJQ_dKgqGWS_-",
+      "original_name": "2026/06/01 Field_Team_Daily_Report.docx",
+      "name": "2026-06-01_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1j0_9WeV",
+      "file_id": "1j0_9WeVhys_bNF5XMgI3dhhiCXKpfBmP",
+      "original_name": "2026/06/02 Field_Team_Daily_Report.docx",
+      "name": "2026-06-02_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1pEZNFL9",
+      "file_id": "1pEZNFL9XEW164ULdELdwLz1Y6K-gv91Y",
+      "original_name": "2026/06/03 Field_Team_Daily_Report.docx",
+      "name": "2026-06-03_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1tD60stn",
+      "file_id": "1tD60stnxpXLQbSe7GYHvlkvJgZ1EJVLl",
+      "original_name": "2026/06/04 Field_Team_Daily_Report.docx",
+      "name": "2026-06-04_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1zVDVgcN",
+      "file_id": "1zVDVgcNMAfbwf3chxWlsFyz9kGbuLbrJ",
+      "original_name": "2026/06/05 Field_Team_Daily_Report.docx",
+      "name": "2026-06-05_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1jTdNGWr",
+      "file_id": "1jTdNGWrt83H5Y5WYuKm-KZTOCsn64XUw",
+      "original_name": "2026/06/06 Field_Team_Daily_Report.docx",
+      "name": "2026-06-06_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1VpSRmgm",
+      "file_id": "1VpSRmgm1yCZF-5hRAcFVOQNUmdz0W_0d",
+      "original_name": "2026/06/07 Field_Team_Daily_Report.docx",
+      "name": "2026-06-07_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1MEFkCBv",
+      "file_id": "1MEFkCBvVdr9KsVw-QSNPkJkiXBMOi1OX",
+      "original_name": "2026/06/08 Field_Team_Daily_Report.docx",
+      "name": "2026-06-08_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-11RgK-M9",
+      "file_id": "11RgK-M97HXhOQaW2ixtY-JfElRp_qGpf",
+      "original_name": "2026/06/09 Field_Team_Daily_Report.docx",
+      "name": "2026-06-09_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1MulsPau",
+      "file_id": "1MulsPauwtLTQwUVAwhV7_gtUdk-UmtwV",
+      "original_name": "2026/06/10 Field_Team_Daily_Report.docx",
+      "name": "2026-06-10_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1S6pbr0K",
+      "file_id": "1S6pbr0KJQeKeY9AxvlP7AGZvyax3AFtg",
+      "original_name": "2026/06/11 Field_Team_Daily_Report.docx",
+      "name": "2026-06-11_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    },
+    {
+      "override_id": "NO-1bsIaNs_",
+      "file_id": "1bsIaNs_mTaitOi4bOG8lcEco0E5s5_CN",
+      "original_name": "2026/06/12 Field_Team_Daily_Report.docx",
+      "name": "2026-06-12_Field_Team_Daily_Report.docx",
+      "approval_status": "SUPERSEDED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept.",
+      "superseded_by": "NF-11",
+      "superseded_on": "2026-12-03"
+    }
+  ],
+  "naming_families": [
+    {
+      "family_id": "NF-01",
+      "title": "QField return packages GEO-001..003 of 2026-05-25 (unzipped QGIS/QField package folders)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/2026\\.05\\.25/GEO-\\d{3}/"
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "Linked QField/QGIS package: .qgs/.gpkg/attachments resolve by relative path; members are never renamed individually (04A.1-6, P02).",
+      "evidence": "Folder Return/2026.05.25/GEO-00N contains BH_QGIS_package_brief_qfield.qgs + *_attachments.zip + GeoPackages.",
+      "logical_rule": "N084",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-02",
+      "package_root_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/2026\\.05\\.25/(?P<pkg>GEO-\\d{3})/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N084",
+          "pattern": "[SCOPE_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "SCOPE_ID": {
+              "value": "BK26",
+              "status": "APPROVED",
+              "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+            },
+            "PRODUCT_CODE": {
+              "value": "SOURCE-PACKAGE",
+              "status": "APPROVED",
+              "evidence": "N084 controlled product vocabulary (ARCHIVE / SOURCE-PACKAGE / BACKUP)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "path",
+              "regex": "/(\\d{4})\\.(\\d{2})\\.(\\d{2})/(GEO-\\d{3})/",
+              "template": "{1}{2}{3}-{4}",
+              "status": "APPROVED",
+              "evidence": "dated return folder + source package folder name GEO-00N",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-02",
+      "title": "Shared pit QField archive structure (20260607 shurfs)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/20260607 shurfs/XV023222_Buduunkhad_QField_FieldData_Archive_Structure_20260608/"
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "Pit/area shared QField source kept as one whole package (N060: whole bundle P02, no per-pit copy).",
+      "evidence": "Folder holds the shurf QField zips, .qgs and package GeoPackages for the 2026-06-06/07 pit campaign.",
+      "logical_rule": "N060",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-02",
+      "package_root_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/20260607 shurfs/(?P<pkg>XV023222_Buduunkhad_QField_FieldData_Archive_Structure_20260608)/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N060",
+          "pattern": "[AREA_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "PRODUCT_CODE": {
+              "value": "QFIELD-RETURN",
+              "status": "APPROVED",
+              "evidence": "N060 controlled product vocabulary (PIT-PLAN / QFIELD-RETURN)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "package_name",
+              "regex": "^.+$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "source package folder name preserved verbatim (portable form)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-03",
+      "title": "Pit QField return ZIPs (20260607 shurfs top level)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/20260607 shurfs/[^/]+\\.zip$"
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "QField return container; ZIP is the source package (members untouched).",
+      "evidence": "ZIPs named <date><operator> shurf/shurp.",
+      "logical_rule": "N060",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-02",
+      "logical_pattern": "[AREA_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+      "token_sources": {
+        "PRODUCT_CODE": {
+          "value": "QFIELD-RETURN",
+          "status": "APPROVED",
+          "evidence": "N060 controlled product vocabulary (PIT-PLAN / QFIELD-RETURN)",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "BATCH_ID": {
+          "from": "stem",
+          "regex": "^.+$",
+          "portable": true,
+          "status": "APPROVED",
+          "evidence": "source package name preserved verbatim (portable form) as the event identifier",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-04",
+      "title": "QField complete-outputs master package 20260610",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/2026\\.06\\.09/XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_20260610/"
+      },
+      "category": "C",
+      "profile": "P08",
+      "justification": "Self-describing package: MANIFEST_File_List.csv and MANIFEST_File_Checksum_SHA256.csv reference every member by exact relative name; renaming a member would invalidate the package's own manifest (04A.1-6).",
+      "evidence": "Inventory: MANIFEST_File_List.csv, MANIFEST_File_Checksum_SHA256.csv, INPUT_RAW_ZIP_MANIFEST.csv, OUTPUT_COMPLETENESS_QAQC.csv in the package root.",
+      "logical_rule": "N084",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-03",
+      "package_root_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/2026\\.06\\.09/(?P<pkg>XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_20260610)/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N084",
+          "pattern": "[SCOPE_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "SCOPE_ID": {
+              "value": "BK26",
+              "status": "APPROVED",
+              "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+            },
+            "PRODUCT_CODE": {
+              "value": "SOURCE-PACKAGE",
+              "status": "APPROVED",
+              "evidence": "N084 controlled product vocabulary (ARCHIVE / SOURCE-PACKAGE / BACKUP)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "package_name",
+              "regex": "^.+$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "source package folder name preserved verbatim (portable form)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-05",
+      "title": "Unzipped daily QField return folder (Return/<date>/<YYYYMMDD><op>/)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/\\d{4}\\.\\d{2}\\.\\d{2}/\\d{8}[A-Za-z]{2}/"
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "Linked QField package folder (.qgs + .gpkg + attachments).",
+      "evidence": "Return/2026.05.26/20260526DU contains BH_QGIS_qfield26.05.26.qgs + 20260526.gpkg.",
+      "logical_rule": "N025",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-01",
+      "package_root_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/\\d{4}\\.\\d{2}\\.\\d{2}/(?P<pkg>\\d{8}[A-Za-z]{2})/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N025",
+          "pattern": "[AREA_ID]_QFIELD-RETURN_[DAY]_[GEOLOGIST_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "DAY": {
+              "from": "stem",
+              "regex": "^(\\d{4})\\.?(\\d{2})\\.?(\\d{2})",
+              "template": "{1}{2}{3}",
+              "calendar": "DAY",
+              "check_folder_date": true,
+              "status": "APPROVED",
+              "evidence": "leading calendar date of the package name; must agree with the dated source folder",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "GEOLOGIST_CODE": {
+              "from": "stem",
+              "regex": "(?<=[\\d_.\\-])([A-Za-z]{2})$",
+              "template": "{1}",
+              "upper": true,
+              "map": {
+                "DU": "DU",
+                "AZ": "AZ",
+                "OB": "OB",
+                "SH": "SH"
+              },
+              "status": "APPROVED",
+              "evidence": "two-letter operator suffix used consistently on QField return packages (DU/AZ/OB/SH); identity of each code is not in a crew register -> owner confirmation required; any other suffix (e.g. SS) is not mapped",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "stem",
+              "regex": "^.+$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "source package name preserved verbatim (portable form) as the event identifier",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        },
+        {
+          "rule_id": "N084",
+          "pattern": "[SCOPE_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "SCOPE_ID": {
+              "value": "BK26",
+              "status": "APPROVED",
+              "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+            },
+            "PRODUCT_CODE": {
+              "value": "SOURCE-PACKAGE",
+              "status": "APPROVED",
+              "evidence": "N084 controlled product vocabulary (ARCHIVE / SOURCE-PACKAGE / BACKUP)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "package_name",
+              "regex": "^.+$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "source package folder name preserved verbatim (portable form)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "equivalence_group": "QFIELD-RETURN",
+      "equivalence_key": "{AREA_ID}|{DAY}|{GEOLOGIST_CODE}|{BATCH_ID}",
+      "equivalence_note": "N025 labels the field-return EVENT (area, day, operator, batch): the delivered ZIP, its unzipped folder and same-name+size re-deliveries are one logical dataset (proposed 2026-12-03, DEC-NAM-01).",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-06",
+      "title": "Daily QField return ZIPs (Return/<date>/*.zip and BK26_Qfield_Raw_data/<range>/*.zip)",
+      "match": {
+        "path_regex": "(^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/(?!20260607 shurfs/)[^/]+/[^/]+\\.zip$|^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/BK26_Qfield_Raw_data/[^/]+/[^/]+\\.zip$)"
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "QField return container ZIP = one source package per field event (N025 logical label; members untouched).",
+      "evidence": "Names <YYYYMMDD|YYYY.MM.DD>[_range][-n]<operator>.zip inside dated folders.",
+      "logical_rule": "N025",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-01",
+      "logical_pattern": "[AREA_ID]_QFIELD-RETURN_[DAY]_[GEOLOGIST_CODE]_[BATCH_ID]",
+      "token_sources": {
+        "DAY": {
+          "from": "stem",
+          "regex": "^(\\d{4})\\.?(\\d{2})\\.?(\\d{2})",
+          "template": "{1}{2}{3}",
+          "calendar": "DAY",
+          "check_folder_date": true,
+          "status": "APPROVED",
+          "evidence": "leading calendar date of the package name; must agree with the dated source folder",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "GEOLOGIST_CODE": {
+          "from": "stem",
+          "regex": "(?<=[\\d_.\\-])([A-Za-z]{2})$",
+          "template": "{1}",
+          "upper": true,
+          "map": {
+            "DU": "DU",
+            "AZ": "AZ",
+            "OB": "OB",
+            "SH": "SH"
+          },
+          "status": "APPROVED",
+          "evidence": "two-letter operator suffix used consistently on QField return packages (DU/AZ/OB/SH); identity of each code is not in a crew register -> owner confirmation required; any other suffix (e.g. SS) is not mapped",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "BATCH_ID": {
+          "from": "stem",
+          "regex": "^.+$",
+          "portable": true,
+          "status": "APPROVED",
+          "evidence": "source package name preserved verbatim (portable form) as the event identifier",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "equivalence_group": "QFIELD-RETURN",
+      "equivalence_key": "{AREA_ID}|{DAY}|{GEOLOGIST_CODE}|{BATCH_ID}",
+      "equivalence_note": "N025 labels the field-return EVENT (area, day, operator, batch): the delivered ZIP, its unzipped folder and same-name+size re-deliveries are one logical dataset (proposed 2026-12-03, DEC-NAM-01).",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-07",
+      "title": "Trench planning run packages (BM 12/01 , PE 11/30)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/9\\. Trenching/1\\. Raw data collection/2026/Whole area/1\\. Planning/(BM 12/01 |PE 11/30)/"
+      },
+      "category": "C",
+      "profile": "P08",
+      "justification": "Processing-run package with its own lineage and manifests (Source_Manifest_RUN06R.csv, Processing_Lineage_RUN01_RUN06R.csv, FILE_MANIFEST_SHA256.txt, SOURCE_MANIFEST.csv) that reference members by exact name; members are not renamed individually.",
+      "evidence": "Inventory of Input/Processed/Output + README.md of each run.",
+      "logical_rule": "N084",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-03",
+      "package_root_regex": "^1\\. Geological Data Acquisition/9\\. Trenching/1\\. Raw data collection/2026/Whole area/1\\. Planning/(?P<pkg>BM 12/01 |PE 11/30)/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N084",
+          "pattern": "[SCOPE_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "SCOPE_ID": {
+              "value": "BK26",
+              "status": "APPROVED",
+              "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+            },
+            "PRODUCT_CODE": {
+              "value": "SOURCE-PACKAGE",
+              "status": "PROPOSED",
+              "evidence": "N084 controlled product vocabulary (ARCHIVE / SOURCE-PACKAGE / BACKUP)"
+            },
+            "BATCH_ID": {
+              "from": "package_name",
+              "regex": "^.+$",
+              "portable": true,
+              "status": "PROPOSED",
+              "evidence": "source package folder name preserved verbatim (portable form)"
+            }
+          }
+        }
+      ],
+      "deferred_to": "Owner decision group 3 (depends on HOLD decisions E13/E14)"
+    },
+    {
+      "family_id": "NF-08",
+      "title": "Other QGIS/QField project packages (bundle type QGIS_QFIELD_PROJECT)",
+      "match": {
+        "bundle_type_in": [
+          "QGIS_QFIELD_PROJECT"
+        ]
+      },
+      "category": "C",
+      "profile": "P02",
+      "justification": "Detected QGIS/QField project bundle (.qgs/.qgz with relative layer paths); whole-package logical wrapper only. Applies only when the package folder carries its own name (generic lifecycle folders such as '2. Processed_Data' are not an event identifier -> D).",
+      "evidence": "Bundle detector: QGIS_QFIELD_PROJECT (project file + referenced layers in the same folder tree).",
+      "logical_rule": "N084",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-02",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N084",
+          "pattern": "[SCOPE_ID]_[PRODUCT_CODE]_[BATCH_ID]",
+          "token_sources": {
+            "SCOPE_ID": {
+              "value": "BK26",
+              "status": "APPROVED",
+              "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+            },
+            "PRODUCT_CODE": {
+              "value": "SOURCE-PACKAGE",
+              "status": "APPROVED",
+              "evidence": "N084 controlled product vocabulary (ARCHIVE / SOURCE-PACKAGE / BACKUP)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "BATCH_ID": {
+              "from": "package_name",
+              "regex": "^(?!\\d+\\. ?(Raw_Data|Processed_Data|Processed data|Deliverables|Planning)$).+$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "source package folder name preserved verbatim (portable form); generic lifecycle folder names are not accepted as BATCH_ID",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-09",
+      "title": "SGS laboratory certificates and result exports (UBnnnnnn.PDF / .CSV)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/",
+        "name_regex": "^UB\\d{5,}\\.(?i:pdf|csv)$"
+      },
+      "category": "C",
+      "profile": "P05",
+      "justification": "Signed laboratory original (P05): physical name = exact vendor certificate ID; logical label per N037.",
+      "evidence": "Certificate headers read in the content review (REVIEW_RESOLUTION_EVIDENCE.csv).",
+      "logical_rule": "N037",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-04",
+      "logical_pattern": "[SUBMISSION_ID]_[LAB_CODE]_[CERT_ID]_[PRODUCT_CODE]",
+      "token_sources": {
+        "LAB_CODE": {
+          "value": "SGS",
+          "status": "APPROVED",
+          "evidence": "source folder SGS_Lab_result + SGS certificate header; laboratory register entry NOT_APPROVED",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "PRODUCT_CODE": {
+          "from": "name",
+          "regex": "\\.([A-Za-z]+)$",
+          "template": "{1}",
+          "upper": true,
+          "map": {
+            "PDF": "CERTIFICATE",
+            "CSV": "RESULT-EXPORT"
+          },
+          "status": "APPROVED",
+          "evidence": "N037 logical roles CERTIFICATE (signed PDF) / RESULT-EXPORT (CSV)",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-10",
+      "title": "Vanta pXRF per-reading exports chemistry-<serial>-<date>-<time>.csv",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/pXRF_FieldReadings/",
+        "name_regex": "^chemistry-\\d+-\\d{4}-\\d{2}-\\d{2}-\\d{2}-\\d{2}-\\d{2}\\.csv$"
+      },
+      "category": "C",
+      "profile": "P04",
+      "justification": "Instrument export original (P04): vendor filename retained; logical label per N032.",
+      "evidence": "Vendor export naming chemistry-<instrument serial>-<YYYY-MM-DD-HH-MM-SS>.csv; instrument candidate Vanta pXRF serial 840502 (NOT_APPROVED).",
+      "logical_rule": "N032",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-05",
+      "logical_pattern": "[SCOPE_ID]_PXRF_[INSTRUMENT_CODE]_[SESSION_ID]_[SEQ].ext",
+      "token_sources": {
+        "SCOPE_ID": {
+          "value": "BK26",
+          "status": "APPROVED",
+          "evidence": "SCOPE_ID = approved campaign project_code BK26 (USER_DECISION_2026-12-02); 04A.2 lists project_code as a valid SCOPE_ID"
+        },
+        "INSTRUMENT_CODE": {
+          "from": "name",
+          "regex": "^chemistry-(\\d+)-",
+          "template": "VANTA-{1}",
+          "status": "APPROVED",
+          "evidence": "instrument serial in the vendor export name; code VANTA-<serial> needs approval",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "SESSION_ID": {
+          "from": "name",
+          "regex": "-(\\d{4})-(\\d{2})-(\\d{2})-\\d{2}-\\d{2}-\\d{2}\\.csv$",
+          "template": "{1}{2}{3}",
+          "calendar": "DAY",
+          "status": "APPROVED",
+          "evidence": "measurement day from the vendor timestamp (session = instrument-day)",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "SEQ": {
+          "from": "name",
+          "regex": "-(\\d{2})-(\\d{2})-(\\d{2})\\.csv$",
+          "template": "{1}{2}{3}",
+          "status": "APPROVED",
+          "evidence": "vendor timestamp HHMMSS used verbatim as the stable reading sequence (not allocated)",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-11",
+      "title": "Field team daily reports 'YYYY/MM/DD Field_Team_Daily_Report.docx'",
+      "match": {
+        "name_regex": "^(\\d{4})/(\\d{2})/(\\d{2}) Field_Team_Daily_Report\\.docx$"
+      },
+      "category": "B",
+      "profile": "",
+      "justification": "Standalone authored operational document (no source profile): standardized physical copy per N029; original unportable name (contains '/') kept as metadata and preserved in the archive.",
+      "evidence": "17 reports in Daily_Weekly_Field_Reports/2026; date stated in the original title.",
+      "logical_rule": "N029",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+      "decision_id": "DEC-NAM-06",
+      "logical_pattern": "[PROJECT_CODE]_[PRODUCT_CODE]_[DATE]_v[NN].ext",
+      "token_sources": {
+        "PRODUCT_CODE": {
+          "value": "DAILY-FIELD-REPORT",
+          "status": "PROPOSED",
+          "evidence": "N029 controlled product vocabulary"
+        },
+        "DATE": {
+          "from": "name",
+          "regex": "^(\\d{4})/(\\d{2})/(\\d{2}) ",
+          "template": "{1}-{2}-{3}",
+          "calendar": "DATE",
+          "status": "PROPOSED",
+          "evidence": "date stated in the original title"
+        }
+      },
+      "deferred_to": "Owner decision group 3 (depends on HOLD decisions E13/E14)"
+    },
+    {
+      "family_id": "NF-12",
+      "title": "IP raw line packages BT-1A-nn / BT-1B-nn (one folder per measured line)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/2\\. Geophysics/1\\. Raw_Data/IP/BT-1[AB]/BT-1[AB]-\\d{2}/"
+      },
+      "category": "C",
+      "profile": "P04",
+      "justification": "One folder per measured IP line: raw .bin, cleared .bin/.Dat, inversion .INV, XYZ/topo tables, point shapefile and section images, all named <LINE>_<product>. The inversion file references the .Dat by name and the shapefile is a linked set, so members keep their physical names; one logical label per line package (N041).",
+      "evidence": "Inventory: 20 line folders, every member stem starts with the folder's line id; 6 of 26 .bin headers read 'Elrec Pro' (TA-INST-IP-01); SURVEY_ID candidate TA-SID-IP-01.",
+      "logical_rule": "N041",
+      "decision_id": "DEC-NAM-08",
+      "package_root_regex": "^1\\. Geological Data Acquisition/2\\. Geophysics/1\\. Raw_Data/IP/BT-1[AB]/(?P<pkg>BT-1[AB]-\\d{2})/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N041",
+          "pattern": "[SURVEY_ID]_[INSTRUMENT_CODE]_[PRODUCT_CODE]_[SEQ]",
+          "token_sources": {
+            "INSTRUMENT_CODE": {
+              "value": "ELREC-PRO",
+              "status": "APPROVED",
+              "evidence": "TA-INST-IP-01 'Elrec Pro' (6/26 .bin headers); code spelling ELREC-PRO needs approval",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "PRODUCT_CODE": {
+              "value": "IP-LINE",
+              "status": "APPROVED",
+              "evidence": "N041 product: per-line IP source measurement package (raw + cleared + inversion inputs)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "SEQ": {
+              "from": "package_name",
+              "regex": "^BT-1[AB]-\\d{2}$",
+              "portable": true,
+              "status": "APPROVED",
+              "evidence": "observed line identifier of the package folder used as the line discriminator (not a generated sequence)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "FINAL_PRECHECK_2026-12-03",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-13",
+      "title": "pXRF RC sample photos <label>RC.jpg (pXRF_FieldReadings .../Photo, .../RC_Photo)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/pXRF_FieldReadings/.*/(Photo|RC_Photo)/",
+        "name_regex": "(?i)^bk.*rc\\.(jpe?g|png)$"
+      },
+      "category": "C",
+      "profile": "P06",
+      "justification": "Camera originals of RC samples (P06, physical name kept); logical N028 label from the sample label in the file name joined to the Vanta reading tables (sample -> reading day).",
+      "evidence": "EVR-PXRF-RC-SAMPLE-DAY: 162 sample keys from 5 Vanta reading tables, 0 ambiguous; 128 photos exist as same name+size+modifiedTime copies in RC_Vanta_scanned/Photo and Daily_Vanta_data/RC_Photo (one logical dataset each).",
+      "logical_rule": "N028",
+      "decision_id": "DEC-NAM-09",
+      "logical_identity": "NAME_SIZE_MTIME",
+      "logical_pattern": "[SAMPLE_ID]_[VIEW_CODE]_[DAY]_[SEQ].ext",
+      "token_sources": {
+        "SAMPLE_ID": {
+          "from": "stem",
+          "regex": "^.+$",
+          "register": "EVR-PXRF-RC-SAMPLE-DAY",
+          "register_field": "sample_id",
+          "status": "APPROVED",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "DAY": {
+          "from": "stem",
+          "regex": "^.+$",
+          "register": "EVR-PXRF-RC-SAMPLE-DAY",
+          "register_field": "day",
+          "status": "APPROVED",
+          "approved_with_family": "BK26-APR-20261203-002"
+        },
+        "VIEW_CODE": {
+          "value": "SAMPLE",
+          "status": "APPROVED",
+          "evidence": "master view code SAMPLE: photo of the RC sample, file named after the sample label + RC in an RC photo folder",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "FINAL_PRECHECK_2026-12-03",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-14",
+      "title": "Kompsat-2 MSC vendor scene (9.4 Kompsat2: bands x tif/rpc/eph/txt + browse)",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9\\.4 Kompsat2/",
+        "name_regex": "^MSC_111127030410_28454_"
+      },
+      "category": "C",
+      "profile": "P01",
+      "justification": "Vendor scene delivery (P01): band files + RPC + ephemeris + metadata are linked by the vendor's names; one logical scene label (N014).",
+      "evidence": "All 23 members carry the product id MSC_111127030410_28454 (TA-SID-K2-01); MSC = KOMPSAT-2 Multi-Spectral Camera.",
+      "logical_rule": "N014",
+      "decision_id": "DEC-NAM-10",
+      "package_root_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/(?P<pkg>9\\.4 Kompsat2)/",
+      "package_logical_patterns": [
+        {
+          "rule_id": "N014",
+          "pattern": "[SURVEY_ID]_[SENSOR_CODE]_SCENE_[SEQ]",
+          "token_sources": {
+            "SURVEY_ID": {
+              "value": "MSC_111127030410_28454",
+              "status": "APPROVED",
+              "evidence": "TA-SID-K2-01 (vendor product id in every member name)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "SENSOR_CODE": {
+              "value": "KOMPSAT2-MSC",
+              "status": "APPROVED",
+              "evidence": "MSC prefix of the vendor product id + folder '9.4 Kompsat2'",
+              "approved_with_family": "BK26-APR-20261203-002"
+            },
+            "SEQ": {
+              "value": "001",
+              "status": "APPROVED",
+              "evidence": "single scene in the delivery (allocation)",
+              "approved_with_family": "BK26-APR-20261203-002"
+            }
+          }
+        }
+      ],
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "FINAL_PRECHECK_2026-12-03",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    },
+    {
+      "family_id": "NF-15",
+      "title": "Single-scene raw imagery / DEM with the sensor named in the file name",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/(09_Remote_Sensing_and_Satellite_Imagery|10_DEM_Topography_and_Terrain)/",
+        "name_regex": "(_ASTER-L1B_|^S2B_MSIL2A_.*\\.SAFE\\.zip$|_GoogleMaps_|_ALOS-PALSAR_DEM_)"
+      },
+      "category": "C",
+      "profile": "P01",
+      "justification": "Vendor/received raw scene (P01): physical name kept; SENSOR_CODE read from the sensor string in the source name through a closed map.",
+      "evidence": "Names contain ASTER-L1B / S2B_MSIL2A / GoogleMaps / ALOS-PALSAR_DEM; SURVEY_ID candidates from the remote-survey token assignments.",
+      "logical_rule": "N014",
+      "decision_id": "DEC-NAM-10",
+      "logical_pattern": "[SURVEY_ID]_[SENSOR_CODE]_SCENE_[SEQ]",
+      "token_sources": {
+        "SENSOR_CODE": {
+          "from": "name",
+          "regex": "(ASTER-L1B|S2B_MSIL2A|GoogleMaps|ALOS-PALSAR_DEM)",
+          "template": "{1}",
+          "map": {
+            "ASTER-L1B": "ASTER",
+            "S2B_MSIL2A": "S2B-MSI",
+            "GoogleMaps": "GOOGLEMAPS-RGB",
+            "ALOS-PALSAR_DEM": "ALOS-PALSAR"
+          },
+          "status": "APPROVED",
+          "evidence": "sensor string in the source file name (closed map)",
+          "approved_with_family": "BK26-APR-20261203-002"
+        }
+      },
+      "excluded_note": "GDEM (DEM + NumObservations share one SURVEY_ID), the T46TGS raster in the ASTER folder and N016 derivatives are not matched and stay D.",
+      "approval_status": "APPROVED",
+      "proposed_on": "2026-12-03",
+      "proposal_ref": "FINAL_PRECHECK_2026-12-03",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03"
+    }
+  ],
+  "naming_allocation_policy": {
+    "_comment": "Initial version/sequence allocation for NEW controlled copies only (04A.2: 'Version allocation recorded before file generation'). Never applied to source revision strings (v1.0, R3, FINAL are not translated).",
+    "VERSION": {
+      "value": "v01",
+      "evidence": "initial working version of a new controlled copy (allocation, not observed)"
+    },
+    "SEQ": {
+      "value": "001",
+      "evidence": "initial sequence for a single-member new controlled copy (allocation, not observed)"
+    },
+    "approval_status": "APPROVED",
+    "proposed_on": "2026-12-03",
+    "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+    "decision_id": "DEC-NAM-07",
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "approval_condition": "v01 болон SEQ 001 нь migration-аар шинээр олгосон хяналттай логик нэршил болохоос эх өгөгдлийн түүхэн хувилбар биш. RAW файлын физик нэрийг өөрчлөхгүй.",
+    "semantics": "MIGRATION_ASSIGNED_CONTROLLED_LOGICAL_NAME (not a historical source version); RAW physical names never changed"
+  },
+  "duplicate_resolution": {
+    "rule_id": "DR-01",
+    "rule": "Same name + same size + same source parent folder (Drive re-uploads) AND equal measured checksum of every member: the earliest created (then file id) is the copy primary; the other members are not copied but preserved intact in the dated archive. A group whose checksum is missing, unverified or different is NOT treated as a duplicate (each member follows its own plan row). Different names/sizes/folders are never merged.",
+    "approval_status": "APPROVED",
+    "proposed_on": "2026-12-03",
+    "proposal_ref": "QAQC_NAMING_CORRECTION_2026-12-03",
+    "decision_id": "DEC-DUP-01",
+    "checksum_register": "projects/BuduunKhad/02_Project_Configuration/DUPLICATE_CHECKSUM_VERIFICATION.csv",
+    "checksum_note": "2026-12-03: md5+sha256 measured for 97/104 members (read-only download). 20 groups identical, 1 group (Plan_test.gpkg, GEO-001) CONTENT_DIFFERS -> not merged (review), 3 groups >10 MB not verified -> DUPLICATE_CHECKSUM_UNVERIFIED blocker.",
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-002",
+    "approved_on": "2026-12-03",
+    "approval_condition": "Ижил checksum-аар баталгаажсан файлуудын хамгийн эрт үүссэн хувийг идэвхтэй бүтцэд хуулна. Checksum байхгүй, баталгаажаагүй эсвэл зөрүүтэй бол автоматаар давхардсан гэж үзэхгүй. Бүх эх хувь архивт хэвээр үлдэнэ.",
+    "require_verified_checksum": true
+  },
+  "evidence_registers": [
+    {
+      "register_id": "EVR-PXRF-RC-SAMPLE-DAY",
+      "key_regex": "^bk[-_ ]?(?:26[-_ ]?)?0*(\\d+)((?:-\\d+)*)([A-Z]?)[-_ ]?(?:rc)?$",
+      "key_template": "{1}{2}{3}",
+      "key_int_groups": [
+        1
+      ],
+      "entries": {
+        "10": {
+          "sample_id": "BK-010",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 4: date stated in the source file name (no Date column)"
+        },
+        "10-1": {
+          "sample_id": "BK-010-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 5: date stated in the source file name (no Date column)"
+        },
+        "10-2": {
+          "sample_id": "BK-010-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 6: date stated in the source file name (no Date column)"
+        },
+        "100-1": {
+          "sample_id": "BK26-100-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 62: date stated in the source file name (no Date column)"
+        },
+        "100A": {
+          "sample_id": "BK26-100A",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 63: date stated in the source file name (no Date column)"
+        },
+        "101-1": {
+          "sample_id": "BK26-101-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 64: date stated in the source file name (no Date column)"
+        },
+        "101-2": {
+          "sample_id": "BK26-101-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 65: date stated in the source file name (no Date column)"
+        },
+        "102-1": {
+          "sample_id": "BK26-102-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 66: date stated in the source file name (no Date column)"
+        },
+        "103-1": {
+          "sample_id": "BK26-103-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 67: date stated in the source file name (no Date column)"
+        },
+        "103-2": {
+          "sample_id": "BK26-103-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 68: date stated in the source file name (no Date column)"
+        },
+        "11": {
+          "sample_id": "BK-011",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 7: date stated in the source file name (no Date column)"
+        },
+        "111-2": {
+          "sample_id": "BK26-111-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 70: date stated in the source file name (no Date column); 135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 71: date stated in the source file name (no Date column)"
+        },
+        "112-1": {
+          "sample_id": "BK26-112-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 72: date stated in the source file name (no Date column)"
+        },
+        "112-2": {
+          "sample_id": "BK26-112-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 73: date stated in the source file name (no Date column)"
+        },
+        "113-1": {
+          "sample_id": "BK26-113-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 74: date stated in the source file name (no Date column)"
+        },
+        "114-1": {
+          "sample_id": "BK26-114-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 75: date stated in the source file name (no Date column)"
+        },
+        "12": {
+          "sample_id": "BK-012",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 8: date stated in the source file name (no Date column)"
+        },
+        "12-2": {
+          "sample_id": "BK-012-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 9: date stated in the source file name (no Date column)"
+        },
+        "122-1": {
+          "sample_id": "BK26-122-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 76: date stated in the source file name (no Date column)"
+        },
+        "122-2": {
+          "sample_id": "BK26-122-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 77: date stated in the source file name (no Date column)"
+        },
+        "123-1": {
+          "sample_id": "BK26-123-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 78: date stated in the source file name (no Date column)"
+        },
+        "123-2": {
+          "sample_id": "BK26-123-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 79: date stated in the source file name (no Date column)"
+        },
+        "123-3": {
+          "sample_id": "BK26-123-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 80: date stated in the source file name (no Date column)"
+        },
+        "123-4": {
+          "sample_id": "BK26-123-4",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 81: date stated in the source file name (no Date column)"
+        },
+        "127": {
+          "sample_id": "BK26-127",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 82: date stated in the source file name (no Date column)"
+        },
+        "128": {
+          "sample_id": "BK26-128",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 145: date stated in the source file name (no Date column)"
+        },
+        "128-1": {
+          "sample_id": "BK26-128-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 83: date stated in the source file name (no Date column)"
+        },
+        "128-2": {
+          "sample_id": "BK26-128-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 84: date stated in the source file name (no Date column)"
+        },
+        "133": {
+          "sample_id": "BK26-133",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 88: date stated in the source file name (no Date column)"
+        },
+        "134-1": {
+          "sample_id": "BK26-134-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 85: date stated in the source file name (no Date column)"
+        },
+        "135": {
+          "sample_id": "BK26-135",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 86: date stated in the source file name (no Date column)"
+        },
+        "136-1": {
+          "sample_id": "BK26-136-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 89: date stated in the source file name (no Date column)"
+        },
+        "138": {
+          "sample_id": "BK26-138",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 87: date stated in the source file name (no Date column)"
+        },
+        "143-1": {
+          "sample_id": "BK26-143-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 91: date stated in the source file name (no Date column)"
+        },
+        "143-3": {
+          "sample_id": "BK26-143-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 92: date stated in the source file name (no Date column)"
+        },
+        "144-2": {
+          "sample_id": "BK26-144-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 93: date stated in the source file name (no Date column)"
+        },
+        "144-4": {
+          "sample_id": "BK26-144-4",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 94: date stated in the source file name (no Date column)"
+        },
+        "145-1": {
+          "sample_id": "BK26-145-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 95: date stated in the source file name (no Date column)"
+        },
+        "145-2": {
+          "sample_id": "BK26-145-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 96: date stated in the source file name (no Date column)"
+        },
+        "146-1": {
+          "sample_id": "BK26-146-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 97: date stated in the source file name (no Date column)"
+        },
+        "151-1": {
+          "sample_id": "BK26-151-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 98: date stated in the source file name (no Date column)"
+        },
+        "151-2": {
+          "sample_id": "BK26-151-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 99: date stated in the source file name (no Date column)"
+        },
+        "156-1": {
+          "sample_id": "BK26-156-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 100: date stated in the source file name (no Date column)"
+        },
+        "165": {
+          "sample_id": "BK26-165",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 101: date stated in the source file name (no Date column)"
+        },
+        "165-1": {
+          "sample_id": "BK26-165-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 102: date stated in the source file name (no Date column)"
+        },
+        "168": {
+          "sample_id": "BK26-168",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 103: date stated in the source file name (no Date column)"
+        },
+        "17": {
+          "sample_id": "BK-017",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 10: date stated in the source file name (no Date column)"
+        },
+        "170-1": {
+          "sample_id": "BK26-170-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 104: date stated in the source file name (no Date column)"
+        },
+        "170-2": {
+          "sample_id": "BK26-170-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 105: date stated in the source file name (no Date column)"
+        },
+        "170-3": {
+          "sample_id": "BK26-170-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 106: date stated in the source file name (no Date column)"
+        },
+        "171-1": {
+          "sample_id": "BK26-171-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 107: date stated in the source file name (no Date column)"
+        },
+        "171-2": {
+          "sample_id": "BK26-171-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 108: date stated in the source file name (no Date column)"
+        },
+        "175": {
+          "sample_id": "BK26-175",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 109: date stated in the source file name (no Date column); 135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 110: date stated in the source file name (no Date column)"
+        },
+        "176-1": {
+          "sample_id": "BK26-176-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 111: date stated in the source file name (no Date column)"
+        },
+        "178": {
+          "sample_id": "BK-26-178",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 113: date stated in the source file name (no Date column)"
+        },
+        "179-2": {
+          "sample_id": "BK-26-179-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 114: date stated in the source file name (no Date column)"
+        },
+        "18": {
+          "sample_id": "BK-018",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 11: date stated in the source file name (no Date column)"
+        },
+        "180": {
+          "sample_id": "BK-26-180",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 115: date stated in the source file name (no Date column); 135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 116: date stated in the source file name (no Date column)"
+        },
+        "184-1": {
+          "sample_id": "BK-26-184-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 117: date stated in the source file name (no Date column)"
+        },
+        "184-3": {
+          "sample_id": "BK-26-184-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 118: date stated in the source file name (no Date column)"
+        },
+        "184-4": {
+          "sample_id": "BK-26-184-4",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 119: date stated in the source file name (no Date column)"
+        },
+        "185-1": {
+          "sample_id": "BK-26-185-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 120: date stated in the source file name (no Date column)"
+        },
+        "185-2": {
+          "sample_id": "BK-26-185-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 121: date stated in the source file name (no Date column)"
+        },
+        "186-1": {
+          "sample_id": "BK-26-186-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 122: date stated in the source file name (no Date column)"
+        },
+        "187-2": {
+          "sample_id": "BK-26-187-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 123: date stated in the source file name (no Date column)"
+        },
+        "189-1": {
+          "sample_id": "BK-26-189-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 124: date stated in the source file name (no Date column)"
+        },
+        "19": {
+          "sample_id": "BK-019",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 12: date stated in the source file name (no Date column)"
+        },
+        "192-1": {
+          "sample_id": "BK-26-192-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 125: date stated in the source file name (no Date column)"
+        },
+        "194": {
+          "sample_id": "BK-26-194",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 126: date stated in the source file name (no Date column)"
+        },
+        "195-1": {
+          "sample_id": "BK-26-195-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 127: date stated in the source file name (no Date column)"
+        },
+        "198-1": {
+          "sample_id": "BK-26-198-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 128: date stated in the source file name (no Date column)"
+        },
+        "2": {
+          "sample_id": "BK26-2RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 10: Vanta 'Date' column"
+        },
+        "20": {
+          "sample_id": "BK-020",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 13: date stated in the source file name (no Date column)"
+        },
+        "201-1": {
+          "sample_id": "BK-26-201-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 129: date stated in the source file name (no Date column)"
+        },
+        "205": {
+          "sample_id": "BK-26-205",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 130: date stated in the source file name (no Date column)"
+        },
+        "206": {
+          "sample_id": "BK-26-206",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 131: date stated in the source file name (no Date column)"
+        },
+        "206-1": {
+          "sample_id": "BK26-206-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 133: date stated in the source file name (no Date column)"
+        },
+        "208": {
+          "sample_id": "BK26-208",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 134: date stated in the source file name (no Date column)"
+        },
+        "21": {
+          "sample_id": "BK-021",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 14: date stated in the source file name (no Date column)"
+        },
+        "212-1": {
+          "sample_id": "BK26-212-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 135: date stated in the source file name (no Date column)"
+        },
+        "212-2": {
+          "sample_id": "BK26-212-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 136: date stated in the source file name (no Date column)"
+        },
+        "212-3": {
+          "sample_id": "BK26-212-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 137: date stated in the source file name (no Date column)"
+        },
+        "212-4": {
+          "sample_id": "BK26-212-4",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 138: date stated in the source file name (no Date column)"
+        },
+        "212-5": {
+          "sample_id": "BK26-212-5",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 139: date stated in the source file name (no Date column)"
+        },
+        "212-6": {
+          "sample_id": "BK26-212-6",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 140: date stated in the source file name (no Date column)"
+        },
+        "213-2": {
+          "sample_id": "BK26-213-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 141: date stated in the source file name (no Date column)"
+        },
+        "22": {
+          "sample_id": "BK-022",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 15: date stated in the source file name (no Date column)"
+        },
+        "220-1": {
+          "sample_id": "BK26-220-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 142: date stated in the source file name (no Date column)"
+        },
+        "220-2": {
+          "sample_id": "BK26-220-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 143: date stated in the source file name (no Date column)"
+        },
+        "221-1": {
+          "sample_id": "BK26-221-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 144: date stated in the source file name (no Date column)"
+        },
+        "23": {
+          "sample_id": "BK-023",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 16: date stated in the source file name (no Date column)"
+        },
+        "23-1": {
+          "sample_id": "BK26-023-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 17: date stated in the source file name (no Date column)"
+        },
+        "235-2": {
+          "sample_id": "BK26-235-2RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 9: Vanta 'Date' column"
+        },
+        "238-1": {
+          "sample_id": "BK26-238-1RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 5: Vanta 'Date' column"
+        },
+        "249-1": {
+          "sample_id": "BK26-249-1RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 6: Vanta 'Date' column"
+        },
+        "253-1": {
+          "sample_id": "BK26-253-1RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 12: Vanta 'Date' column"
+        },
+        "26": {
+          "sample_id": "BK26-26RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 11: Vanta 'Date' column"
+        },
+        "260-1": {
+          "sample_id": "BK26-260-1RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 7: Vanta 'Date' column"
+        },
+        "265-1": {
+          "sample_id": "BK26-265-1RC",
+          "day": "20260608",
+          "basis": "1tOm2fv0g7jJx7TkRTFFWexDFmOcVs793 sheet 'Sheet1' row 8: Vanta 'Date' column"
+        },
+        "273-1": {
+          "sample_id": "BK26-273-1RC",
+          "day": "20260609",
+          "basis": "1bWAXEe2NLnm35QIa4_ExnEHF5QvUdRlu sheet 'Sheet1' row 3: Vanta 'Date' column"
+        },
+        "285-1": {
+          "sample_id": "BK26-285-1RC",
+          "day": "20260609",
+          "basis": "1bWAXEe2NLnm35QIa4_ExnEHF5QvUdRlu sheet 'Sheet1' row 4: Vanta 'Date' column"
+        },
+        "285-2": {
+          "sample_id": "BK26-285-2RC",
+          "day": "20260609",
+          "basis": "1bWAXEe2NLnm35QIa4_ExnEHF5QvUdRlu sheet 'Sheet1' row 5: Vanta 'Date' column"
+        },
+        "293-1": {
+          "sample_id": "BK26-293-1RC",
+          "day": "20260609",
+          "basis": "1bWAXEe2NLnm35QIa4_ExnEHF5QvUdRlu sheet 'Sheet1' row 6: Vanta 'Date' column"
+        },
+        "306-1": {
+          "sample_id": "BK26-306-1RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 6: Vanta 'Date' column"
+        },
+        "318-1": {
+          "sample_id": "BK26-318-1RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 7: Vanta 'Date' column"
+        },
+        "318-2": {
+          "sample_id": "BK26-318-2RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 8: Vanta 'Date' column"
+        },
+        "32": {
+          "sample_id": "BK26-032",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 18: date stated in the source file name (no Date column)"
+        },
+        "32-1": {
+          "sample_id": "BK26-032-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 19: date stated in the source file name (no Date column)"
+        },
+        "325": {
+          "sample_id": "BK26-325RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 9: Vanta 'Date' column"
+        },
+        "326": {
+          "sample_id": "BK26-326RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 10: Vanta 'Date' column"
+        },
+        "329-1": {
+          "sample_id": "BK26-329-1RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 11: Vanta 'Date' column"
+        },
+        "331-1": {
+          "sample_id": "BK26-331-1RC",
+          "day": "20260610",
+          "basis": "188Fdk7_sDOgme8yE7fb8d3Jepk39dLcC sheet 'Sheet1' row 12: Vanta 'Date' column"
+        },
+        "338-1": {
+          "sample_id": "BK26-338-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 5: Vanta 'Date' column"
+        },
+        "339-1": {
+          "sample_id": "BK26-339-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 6: Vanta 'Date' column"
+        },
+        "34": {
+          "sample_id": "BK26-034",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 20: date stated in the source file name (no Date column)"
+        },
+        "341-1": {
+          "sample_id": "BK26-341-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 7: Vanta 'Date' column"
+        },
+        "348-1": {
+          "sample_id": "BK26-348-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 8: Vanta 'Date' column"
+        },
+        "349-1": {
+          "sample_id": "BK26-349-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 9: Vanta 'Date' column"
+        },
+        "349-2": {
+          "sample_id": "BK26-349-2RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 10: Vanta 'Date' column"
+        },
+        "349-4": {
+          "sample_id": "BK26-349-4RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 11: Vanta 'Date' column"
+        },
+        "352-1": {
+          "sample_id": "BK26-352-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 12: Vanta 'Date' column"
+        },
+        "352-2": {
+          "sample_id": "BK26-352-2RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 13: Vanta 'Date' column"
+        },
+        "357-1": {
+          "sample_id": "BK26-357-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 14: Vanta 'Date' column"
+        },
+        "36": {
+          "sample_id": "BK26-036",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 21: date stated in the source file name (no Date column)"
+        },
+        "360-1": {
+          "sample_id": "BK26-360-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 15: Vanta 'Date' column"
+        },
+        "362-1": {
+          "sample_id": "BK26-362-1RC",
+          "day": "20260611",
+          "basis": "1zIXAxJzbyqwVHjM0YYG_v2CDnl4nKSkH sheet 'Sheet1' row 16: Vanta 'Date' column"
+        },
+        "39-1": {
+          "sample_id": "BK26-039-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 22: date stated in the source file name (no Date column)"
+        },
+        "40-1": {
+          "sample_id": "BK26-040-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 23: date stated in the source file name (no Date column)"
+        },
+        "43-2": {
+          "sample_id": "BK26-43-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 25: date stated in the source file name (no Date column)"
+        },
+        "43-3": {
+          "sample_id": "BK26-43-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 26: date stated in the source file name (no Date column)"
+        },
+        "44-1": {
+          "sample_id": "BK26-44-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 27: date stated in the source file name (no Date column)"
+        },
+        "44-1A": {
+          "sample_id": "BK26-44-1A",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 28: date stated in the source file name (no Date column)"
+        },
+        "44B": {
+          "sample_id": "BK26-44B",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 29: date stated in the source file name (no Date column)"
+        },
+        "45-1": {
+          "sample_id": "BK26-45-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 30: date stated in the source file name (no Date column)"
+        },
+        "45A": {
+          "sample_id": "BK26-45A",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 31: date stated in the source file name (no Date column)"
+        },
+        "50-1": {
+          "sample_id": "BK26-50-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 32: date stated in the source file name (no Date column)"
+        },
+        "51-1": {
+          "sample_id": "BK26-51-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 33: date stated in the source file name (no Date column)"
+        },
+        "56": {
+          "sample_id": "BK26-056",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 34: date stated in the source file name (no Date column)"
+        },
+        "58": {
+          "sample_id": "BK26-058",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 35: date stated in the source file name (no Date column)"
+        },
+        "62": {
+          "sample_id": "BK26-062",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 37: date stated in the source file name (no Date column)"
+        },
+        "62-1": {
+          "sample_id": "BK26-062-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 36: date stated in the source file name (no Date column)"
+        },
+        "62-2": {
+          "sample_id": "BK26-062-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 38: date stated in the source file name (no Date column)"
+        },
+        "63": {
+          "sample_id": "BK26-063",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 39: date stated in the source file name (no Date column)"
+        },
+        "64-1": {
+          "sample_id": "BK26-064-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 40: date stated in the source file name (no Date column)"
+        },
+        "67-1": {
+          "sample_id": "BK26-067-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 41: date stated in the source file name (no Date column)"
+        },
+        "67-2": {
+          "sample_id": "BK26-067-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 42: date stated in the source file name (no Date column)"
+        },
+        "69-1": {
+          "sample_id": "BK26-069-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 43: date stated in the source file name (no Date column); 135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 44: date stated in the source file name (no Date column)"
+        },
+        "70-1": {
+          "sample_id": "BK26-070-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 45: date stated in the source file name (no Date column)"
+        },
+        "71-1": {
+          "sample_id": "BK26-071-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 46: date stated in the source file name (no Date column)"
+        },
+        "71-2": {
+          "sample_id": "BK26-71-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 49: date stated in the source file name (no Date column)"
+        },
+        "72-1": {
+          "sample_id": "BK26-72-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 50: date stated in the source file name (no Date column)"
+        },
+        "72-2": {
+          "sample_id": "BK26-72-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 51: date stated in the source file name (no Date column)"
+        },
+        "81-1": {
+          "sample_id": "BK26-81-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 52: date stated in the source file name (no Date column)"
+        },
+        "81-2": {
+          "sample_id": "BK26-81-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 53: date stated in the source file name (no Date column)"
+        },
+        "81-3": {
+          "sample_id": "BK26-81-3",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 54: date stated in the source file name (no Date column)"
+        },
+        "83-1": {
+          "sample_id": "BK26-83-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 55: date stated in the source file name (no Date column)"
+        },
+        "86-1": {
+          "sample_id": "BK26-86-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 56: date stated in the source file name (no Date column)"
+        },
+        "86-2": {
+          "sample_id": "BK26-86-2",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 57: date stated in the source file name (no Date column)"
+        },
+        "88-1": {
+          "sample_id": "BK26-88-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 58: date stated in the source file name (no Date column)"
+        },
+        "89-1": {
+          "sample_id": "BK26-89-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 59: date stated in the source file name (no Date column)"
+        },
+        "90-1": {
+          "sample_id": "BK26-90-1",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 60: date stated in the source file name (no Date column)"
+        },
+        "95": {
+          "sample_id": "BK26-95",
+          "day": "20260606",
+          "basis": "135SlwjDdQz8prNPAcPU8z1BI4AzxG264 sheet 'RC_Vanta_Raw_data_20260606_info' row 61: date stated in the source file name (no Date column)"
+        }
+      },
+      "status": "PROPOSED",
+      "register_file": "projects/BuduunKhad/02_Project_Configuration/EVIDENCE_REGISTER_PXRF_RC_SAMPLE_DAY.csv",
+      "evidence": "sample labels and reading dates read from instrument reading tables (connector download, read-only)",
+      "sources": [
+        "20260608_RC_vanta_Raw.xlsx",
+        "20260609_RC_vanta_Raw.xlsx",
+        "20260610_RC_vanta_Raw.xlsx",
+        "20260611_RC_vanta_Raw.xlsx",
+        "RC_Vanta_Raw_data_20260606 with coordinate.xlsx"
+      ],
+      "decision_id": "DEC-NAM-09"
+    }
+  ],
+  "source_exception_entries": [
+    {
+      "exception_id": "SX-SUB-UB123388-01",
+      "decision_id": "DEC-SUB-01",
+      "match_filename_regex": "^UB123388\\.(PDF|CSV)$",
+      "exception_type": "POSSIBLE_SOURCE_TYPO_PRESERVED_VERBATIM",
+      "field": "SUBMISSION_ID",
+      "value_as_printed": "260717-4",
+      "possible_intended_value": "260617-4",
+      "basis": "Certificate UB123388 client reference reads 260717-4 although received 17-Jun-26.",
+      "treatment": "Kept verbatim as printed on the certificate; to be checked with the laboratory; source record never altered.",
+      "status": "OPEN_LAB_CONFIRMATION",
+      "approval_ref": "BK26-APR-20261203-002"
+    }
+  ],
+  "owner_decisions_log": [
+    {
+      "group": 2,
+      "approval_ref": "BK26-APR-20261203-002",
+      "date": "2026-12-03",
+      "user_answer": "Бүлэг 2: 2A БҮГДИЙГ ДООРХ НӨХЦӨЛТЭЙ БАТЛАВ — DEC-ID-01 БАТЛАВ (abbr=BK) — DEC-INS-01 HOLD — DEC-SUB-01 эх хэвээр — DEC-NAM-07 БАТЛАВ — DEC-DUP-01 НӨХЦӨЛТЭЙ БАТЛАВ — approval_ref: BK26-APR-20261203-002.",
+      "conditions": {
+        "DATE": "Хугацааны интервалтай QField багцын эхлэх огноог багцын таних огноо болгон ашиглаж болно. Гэхдээ үүнийг хэмжилт, дээжлэлт, ажиглалт бүрийн бодит огноо гэж үзэхгүй. Анхны хугацааны интервалыг бүрэн хадгална.",
+        "INS": "Elrec Pro багажийг геофизикчээр баталгаажуулах хүртэл PROPOSED/HOLD төлөвт үлдээнэ. Холбогдох файлуудын эх хувийг архивт бүрэн хадгална.",
+        "SUB": "260717-4 дугаарыг сертификат дээр хэвлэгдсэнээр нь хадгална. Болзошгүй алдааг Source Exception Register-д бүртгэнэ.",
+        "NAM07": "v01 болон SEQ 001 нь migration-аар шинээр олгосон хяналттай логик нэршил болохоос эх өгөгдлийн түүхэн хувилбар биш. RAW файлын физик нэрийг өөрчлөхгүй.",
+        "DUP": "Ижил checksum-аар баталгаажсан файлуудын хамгийн эрт үүссэн хувийг идэвхтэй бүтцэд хуулна. Checksum байхгүй, баталгаажаагүй эсвэл зөрүүтэй бол автоматаар давхардсан гэж үзэхгүй. Бүх эх хувь архивт хэвээр үлдэнэ.",
+        "RULE": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй."
+      },
+      "approved": [
+        "DEC-ID-01 (abbr=BK)",
+        "DEC-TA-DATE",
+        "DEC-TA-HIST_SURVEY_ID",
+        "DEC-TA-LINE_ID",
+        "DEC-TA-SUBMISSION_ID",
+        "DEC-TA-SURVEY_ID",
+        "DEC-LAB-01",
+        "DEC-NAM-01",
+        "DEC-NAM-02",
+        "DEC-NAM-03 (NF-04 only)",
+        "DEC-NAM-04",
+        "DEC-NAM-05",
+        "DEC-NAM-08",
+        "DEC-NAM-09",
+        "DEC-NAM-10",
+        "DEC-RULE-01 (BK26 pilot scope only)",
+        "DEC-SUB-01 (verbatim)",
+        "DEC-NAM-07",
+        "DEC-DUP-01 (checksum-verified groups only)"
+      ],
+      "held": [
+        "DEC-INS-01"
+      ],
+      "deferred_to_group_3": [
+        "DEC-PA-01",
+        "DEC-NAM-03 (NF-07)",
+        "DEC-NAM-06 (NF-11)"
+      ]
+    }
+  ]
+}

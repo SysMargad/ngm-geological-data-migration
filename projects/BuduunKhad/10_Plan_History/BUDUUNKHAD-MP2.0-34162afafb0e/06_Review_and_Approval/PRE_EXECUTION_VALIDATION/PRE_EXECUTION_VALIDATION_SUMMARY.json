@@ -1,0 +1,182 @@
+{
+ "plan_version": "BUDUUNKHAD-MP2.0-34162afafb0e",
+ "plan_hash": "34162afafb0eab11eb03f8d8d70a1f11724ec20833352a3109536766280b35b4",
+ "checked_at": "2026-12-03",
+ "production_mutations": 0,
+ "drive_calls": "read-only only (search, get_file_metadata, download_file_content, get_file_permissions)",
+ "1_capabilities": {
+  "status": "FAIL",
+  "detail": "The executing identity is not configured; the connector identity reports canMoveItemWithinDrive=false and canEdit=false on the source root and GDA branch, so it could not perform the archive moves. Capabilities stay UNVERIFIED.",
+  "file": "CAPABILITY_CHECK.json"
+ },
+ "2_dr01_checksums": {
+  "groups": 24,
+  "by_status": {
+   "VERIFIED_IDENTICAL": 20,
+   "CONTENT_DIFFERS": 1,
+   "NOT_VERIFIED": 3
+  },
+  "members": 104,
+  "members_hashed": 97,
+  "effect": "VERIFIED_IDENTICAL groups: secondaries archive-only; CONTENT_DIFFERS: not merged (held); NOT_VERIFIED (>10 MB): primary carries DUPLICATE_CHECKSUM_UNVERIFIED, executor re-verifies md5 or HOLDs",
+  "file": "DUPLICATE_CHECKSUM_VERIFICATION.csv"
+ },
+ "3_qgis_qfield": {
+  "projects": 100,
+  "links_after_migration": {
+   "PRESERVED": 2022,
+   "ALREADY_MACHINE_DEPENDENT": 35,
+   "NOT_A_DRIVE_FILE": 40,
+   "ALREADY_BROKEN_IN_SOURCE": 270,
+   "PROJECT_NOT_COPIED(ARCHIVE_ONLY)": 216,
+   "PROJECT_NOT_COPIED(NEEDS_REVIEW)": 112
+  },
+  "projects_by_migration_effect": {
+   "NO_LINK_BROKEN_BY_MIGRATION": 88,
+   "PROJECT_NOT_COPIED": 12
+  },
+  "live_tests": 6,
+  "live_by_result": {
+   "OPENED_WITH_INVALID_LAYERS": 4,
+   "OPENABLE_ALL_LAYERS_VALID": 2
+  },
+  "personal_paths": "user-profile path components replaced by <USER>",
+  "files": [
+   "QGIS_DEPENDENCY_CHECK.csv",
+   "QGIS_PROJECT_STATUS.csv",
+   "QGIS_OPENABILITY_TEST.csv",
+   "QGIS_CHECK_SUMMARY.json"
+  ]
+ },
+ "4_inventory_refresh": {
+  "scan_id": "SCAN-BUDUUNKHAD-20261203-INC01",
+  "changed": 5,
+  "by_change": {
+   "MODIFIED:size_bytes+modified_time": 1,
+   "MODIFIED:modified_time": 4
+  },
+  "limitation": "deletions/moves out of the tree are not detectable incrementally; full re-scan before snapshot approval",
+  "file": "SOURCE_CHANGE_REGISTER.csv"
+ },
+ "5_permissions_pre_archive": {
+  "objects": 10,
+  "identical_to_root": 10,
+  "principals_per_object": [
+   31
+  ],
+  "roles": {
+   "fileOrganizer": 7,
+   "organizer": 2,
+   "reader": 1,
+   "writer": 21
+  },
+  "note": "10/10 observed objects (source root + 9 top-level objects to be archived) show exactly the source-root principal set (31 principals {'fileOrganizer': 7, 'organizer': 2, 'reader': 1, 'writer': 21}); no item-level extra principal observed. The connector does not return the inherited flag, so direct vs inherited grants are UNVERIFIED at planning; the executor re-captures permissions with permissionDetails at PRE_ARCHIVE_SNAPSHOT and compares after relocation.",
+  "file": "PERMISSION_BASELINE_PRE_ARCHIVE.csv",
+  "captured_at": "2026-12-03"
+ },
+ "6_archive_preservation": {
+  "policy": "STRICT_LEGACY_ARCHIVE_PRESERVATION",
+  "scope": "ROOT_CHILDREN_INTACT",
+  "baseline_sha256": "2bb851fee4c073f85a06b3878207ed14d774d66992370b413bab485e1850e9d0",
+  "baseline_objects": 4258,
+  "ARCHIVE_INTEGRITY": "NOT_EVALUATED_PRE_EXECUTION",
+  "requirement": "ARCHIVE_INTEGRITY = PASS is required before any active-structure folder creation, register creation or copy; any other result stops execution (on_fail = STOP_EXECUTION).",
+  "baseline": {
+   "objects": 4258,
+   "by_kind": {
+    "EXCLUDED_FOLDER_OPAQUE": 1,
+    "FILE": 3719,
+    "FOLDER": 531,
+    "NATIVE_GOOGLE_OBJECT": 6,
+    "SHORTCUT": 1
+   },
+   "empty_folders": 122,
+   "duplicate_groups": 24,
+   "duplicate_members": 104,
+   "checksum_md5_known_at_planning": 97,
+   "checksum_note": "Inventory came through the connector (no md5). The executor records Drive API md5 for every binary file in the live PRE_ARCHIVE_MANIFEST at S0 and compares it after the move."
+  },
+  "gated_by_archive_integrity": {
+   "S4_FOLDER_CREATE": 820,
+   "S5_REGISTER_CREATE": 87,
+   "S6_COPY": 3420,
+   "S7_POST_VERIFY": 1
+  },
+  "dry_run_mock": {
+   "ARCHIVE_INTEGRITY": "PASS",
+   "checks": {
+    "OBJECT_ID_SET": {
+     "status": "PASS",
+     "compared": 4258,
+     "mismatches": 0
+    },
+    "NAME": {
+     "status": "PASS",
+     "compared": 4258,
+     "mismatches": 0
+    },
+    "PARENT_CHILD": {
+     "status": "PASS",
+     "compared": 4258,
+     "mismatches": 0
+    },
+    "RELATIVE_PATH": {
+     "status": "PASS",
+     "compared": 4258,
+     "mismatches": 0
+    },
+    "KIND_MIME": {
+     "status": "PASS",
+     "compared": 4258,
+     "mismatches": 0
+    },
+    "SIZE": {
+     "status": "PASS",
+     "compared": 3725,
+     "mismatches": 0
+    },
+    "CHECKSUM": {
+     "status": "PASS",
+     "compared": 0,
+     "mismatches": 0
+    },
+    "EMPTY_FOLDERS": {
+     "status": "PASS",
+     "compared": 122,
+     "mismatches": 0
+    },
+    "CHILD_COUNTS": {
+     "status": "PASS",
+     "compared": 531,
+     "mismatches": 0
+    },
+    "DUPLICATES_PRESERVED": {
+     "status": "PASS",
+     "compared": 104,
+     "mismatches": 0
+    },
+    "NATIVE_AND_SHORTCUT_OBJECTS": {
+     "status": "PASS",
+     "compared": 7,
+     "mismatches": 0
+    },
+    "EXCLUDED_FOLDER_OPAQUE": {
+     "status": "PASS",
+     "compared": 1,
+     "mismatches": 0
+    },
+    "SOURCE_ROOT_CLEARED": {
+     "status": "PASS",
+     "compared": 9,
+     "mismatches": 0
+    },
+    "PERMISSIONS": {
+     "status": "PASS",
+     "compared": 9,
+     "mismatches": 0
+    }
+   },
+   "note": "Mock Drive built from inventoried metadata (no md5 in the inventory: CHECKSUM compared only where DR-01 md5 exists). Proves the comparison logic and the stop rule; it is not production evidence."
+  }
+ }
+}

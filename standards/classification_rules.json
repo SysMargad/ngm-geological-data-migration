@@ -1,0 +1,238 @@
+{
+  "rules_version": "GENERIC-1.0",
+  "scope": "generic (all projects)",
+  "precedence_tiers": {
+    "1": "Exclusion and safety rules",
+    "2": "Protected bundle and source profiles",
+    "3": "Exact approved catalog matches",
+    "4": "Verified entity-specific rules",
+    "5": "Verified domain and lifecycle rules",
+    "6": "Approved general product naming rules",
+    "7": "AI-assisted review (approved decisions only)",
+    "8": "Human review"
+  },
+  "rules": [
+    {
+      "rule_id": "G-SAFE-001",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 10,
+      "domain": "*",
+      "description": "Shortcut objects are recorded, never followed (exclusion-bypass protection).",
+      "conditions": {
+        "is_shortcut": true
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": null,
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Shortcut target not followed/verified; decide reference handling.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Prompt §02.3/§10; master §04A.3"
+    },
+    {
+      "rule_id": "G-SAFE-002",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 20,
+      "domain": "*",
+      "description": "Legacy deletion/staging markers require a human decision.",
+      "conditions": {
+        "path_regex": "(?i)(^|/)(delete|deletw)(/|$)"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": null,
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Item is inside a legacy folder marked delete/deletw.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Prompt §06 no automatic deletion"
+    },
+    {
+      "rule_id": "G-SAFE-003",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 21,
+      "domain": "*",
+      "description": "Filename carries a legacy delete marker.",
+      "conditions": {
+        "name_regex": "(?i)(\\bdelete\\b|\\.zip delete$)"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": null,
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Filename contains a delete marker.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Prompt §06"
+    },
+    {
+      "rule_id": "G-SAFE-004",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 30,
+      "domain": "*",
+      "description": "Compiled/executable binaries are preserved in the archive only.",
+      "conditions": {
+        "ext_in": [
+          "pyc",
+          "dex",
+          "exe",
+          "dll",
+          "bat",
+          "cmd",
+          "ps1",
+          "so"
+        ],
+        "mime_in_any": [
+          "application/x-coff",
+          "application/x-android-dex",
+          "application/x-bytecode.python"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Executable/compiled artefact; never copied to the active geological structure.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Master §04A.3, §11"
+    },
+    {
+      "rule_id": "G-SAFE-005",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 31,
+      "domain": "*",
+      "description": "Source scripts are registered as evidence and preserved in the archive (not executed, not copied).",
+      "conditions": {
+        "ext_in": [
+          "py",
+          "ipynb",
+          "r",
+          "sh",
+          "js",
+          "vbs"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Pre-existing script retained as source evidence only (master §04A.3); owner may request separate review.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Master §04A.3, §10"
+    },
+    {
+      "rule_id": "G-SAFE-006",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 32,
+      "domain": "*",
+      "description": "Office/application lock files.",
+      "conditions": {
+        "name_regex": "^(~\\$|\\.~lock)"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Temporary lock file; preserved in archive only.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "G-FALLBACK",
+      "version": "1.0",
+      "tier": 8,
+      "priority": 999,
+      "domain": "*",
+      "description": "No deterministic rule matched.",
+      "conditions": {},
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": null,
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "No deterministic rule matched; AI-assisted/human review required.",
+      "approval_status": "PROPOSED",
+      "source_reference": "Prompt §12 precedence 7–8"
+    }
+  ]
+}

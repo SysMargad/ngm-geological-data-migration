@@ -1,0 +1,82 @@
+MIGRATION PLAN QA REPORT
+========================================================================
+Plan version : BUDUUNKHAD-MP2.0-44ec05cc5194
+Plan hash    : 44ec05cc5194f4019a2dce98aca8ad3c6f67b89d513f60ab9b0770eb4aacb477
+Validated at : 2026-12-02T14:29:30+00:00
+Result       : PLAN_VALID (FAIL=0, WARN=1)
+Approval     : NOT_APPROVED  |  PRODUCTION_EXECUTION = NOT_AUTHORIZED
+
+Checks:
+  [PASS          ] V01 Complete accessible inventory coverage
+                   scan coverage=COMPLETE; connector folders without complete listing=0
+  [PASS          ] V02 Exactly one primary disposition per included source
+                   rows=3726 sources=3726 duplicates=0 missing=0 extra=0 invalid=0
+  [PASS          ] V03 Exclusion integrity (opaque subtree, no descendants inventoried)
+                   excluded_roots=1 leaked_files=0 leaked_folders=0 inspected=0
+  [PASS          ] V04 Source and target scope consistency
+                   copy targets outside GDA=0; REFERENCE_ONLY inside GDA=0
+  [PASS          ] V05 Target folder existence in planned manifest
+                   templates not in master manifest=0; copies without planned folder=0
+  [PASS          ] V06 Filename compliance (executable names safe; generated names canonical)
+                   unsafe copy names=0; non-canonical planned registers=0
+  [PASS          ] V07 Applicable master naming/classification rule for every copy
+                   copies without valid rule=0
+  [PASS          ] V08 Required entity relationships resolved for copies
+                   copies with unresolved tokens=0
+  [PASS          ] V09 No unresolved placeholders in executable actions
+                   executable with placeholder=0; blocked placeholder actions=1 (all ARCHIVE_DATE_NOT_SET=True)
+  [PASS          ] V10 No destination collisions (NFC+casefold)
+                   colliding action destinations=0; folder key duplicates=0
+  [PASS          ] V11 No unauthorized overwrite/delete operations
+                   forbidden ops=0; overwrite/delete flags=0
+  [PASS          ] V12 No broken required bundle members (bundles copied whole or not at all)
+                   split bundles=0
+  [PASS          ] V13 Valid dependencies
+                   dangling dependencies=0
+  [PASS          ] V14 Valid action ordering (acyclic, stage order, copy after archive gate)
+                   dependency after dependant=0; stage inversions=0; copies not gated=0
+  [PASS          ] V15 Unique idempotency keys
+                   action key duplicates=0; row key duplicates=0
+  [PASS          ] V16 Source metadata consistency (preconditions = inventory)
+                   mismatches=0
+  [WARN          ] V17 Sufficient copy and archive capabilities
+                   actions blocked by unverified capability=3124 (connector identity reports canMove/canEdit=false; verify with executing identity)
+  [PASS          ] V18 Storage estimates present
+                   rows=16; new copy GiB=13.818
+  [PASS          ] V19 Complete traceability (action -> plan row -> source; review reasons)
+                   untraced copy actions=0; review rows without reason=0
+  [PASS          ] V20 Correct reconciliation totals
+                   dispositions=3726 files=3726; GDA files=3667 archived-subtree files=3667; non-GDA files=59 (archived=59, retained=0); mixed non-GDA decision=False
+  [PASS          ] V21 Archive self-recursion prevention
+                   archive under moved branch=0; pre-existing archive folders in source=0; copies sourced from archive outputs=0
+  [PASS          ] V22 Plan hash verification
+                   recorded=44ec05cc5194f401… recomputed=44ec05cc5194f401…
+  [PASS          ] V23 No action executable without approval
+                   executable actions=0 (expected 0 before approval)
+  [PASS          ] V24 JSON-Schema conformance (plan rows + actions)
+                   3726 rows, 3945 actions, 0 schema errors
+
+Counts:
+{
+  "files": 3726,
+  "folders": 531,
+  "excluded_roots": 1,
+  "actions": 3945,
+  "executable_actions": 0,
+  "dispositions": {
+    "COPY_KEEP_ORIGINAL": 1393,
+    "ARCHIVE_ONLY": 238,
+    "COPY_BUNDLE": 1711,
+    "NEEDS_REVIEW": 384
+  },
+  "review_status": {
+    "PENDING_INPUT_APPROVAL": 3104,
+    "PENDING_PLAN_APPROVAL": 238,
+    "NEEDS_REVIEW": 384
+  },
+  "target_folders": 730,
+  "skeleton_unresolved_templates": 484
+}
+
+Executable actions are 0 by design: every action carries PLAN_NOT_APPROVED plus input/rule/naming/capability blockers.
+APPROVED_FOR_EXECUTION can only be reached by a user-recorded approval of an immutable snapshot (see README).

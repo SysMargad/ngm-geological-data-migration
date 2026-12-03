@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/project_config.schema.json",
+  "title": "PROJECT_CONFIG.json",
+  "type": "object",
+  "required": [
+    "config_version",
+    "master_version",
+    "mode",
+    "allow_production_write",
+    "project_key",
+    "campaigns",
+    "source"
+  ],
+  "properties": {
+    "config_version": {
+      "type": "string"
+    },
+    "master_version": {
+      "const": "GDA_v1.1"
+    },
+    "mode": {
+      "enum": [
+        "MIGRATION_PLAN",
+        "PLAN_ONLY",
+        "AUDIT_ONLY",
+        "DRY_RUN"
+      ]
+    },
+    "allow_production_write": {
+      "const": false
+    },
+    "project_key": {
+      "$ref": "#/$defs/vo"
+    },
+    "project_name": {
+      "$ref": "#/$defs/vo"
+    },
+    "project_abbr": {
+      "$ref": "#/$defs/vo"
+    },
+    "license_id": {
+      "$ref": "#/$defs/vo"
+    },
+    "campaigns": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "year": {
+            "$ref": "#/$defs/vo"
+          },
+          "project_code": {
+            "$ref": "#/$defs/vo"
+          },
+          "areas": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "area_model": {
+      "type": "object",
+      "properties": {
+        "area_mode": {
+          "$ref": "#/$defs/vo"
+        },
+        "subareas": {
+          "type": "array"
+        },
+        "subarea_register_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "naming_adapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "adapter_id",
+          "token",
+          "approval_status"
+        ]
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "source_root_id"
+      ],
+      "properties": {
+        "source_root_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "gda_branch_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vo": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "value": {},
+        "evidence_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "approval_status": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "evidence_ref": {
+          "type": [
+            "array",
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

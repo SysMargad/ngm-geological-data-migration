@@ -1,0 +1,143 @@
+{
+  "plan_version": "BUDUUNKHAD-MP2.0-44b19a29ce81",
+  "plan_hash": "44b19a29ce8152e57fbd30bbf494c5d9a760903396097ca9658f1eebb2144869",
+  "policy": "STRICT_LEGACY_ARCHIVE_PRESERVATION",
+  "scope": "ROOT_CHILDREN_INTACT",
+  "baseline_sha256": "2bb851fee4c073f85a06b3878207ed14d774d66992370b413bab485e1850e9d0",
+  "baseline_objects": 4258,
+  "ARCHIVE_INTEGRITY": "NOT_EVALUATED_PRE_EXECUTION",
+  "requirement": "ARCHIVE_INTEGRITY = PASS is required before any active-structure folder creation, register creation or copy; any other result stops execution (on_fail = STOP_EXECUTION).",
+  "top_level_moves": [
+    {
+      "object_id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+      "name": "1. Geological Data Acquisition",
+      "kind": "FOLDER",
+      "scope": "GDA_LEGACY",
+      "files_in_subtree": 3667,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/1. Geological Data Acquisition"
+    },
+    {
+      "object_id": "1z84PJq6n94O_Dz1D91Q7CiOeC3lLE_Nn",
+      "name": "2. Geological Data Management",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 0,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/2. Geological Data Management"
+    },
+    {
+      "object_id": "1eVBEI1-7sbnUgPKwvmu7Qxs38-BLrS1o",
+      "name": "3. Geological Interpretation & Modeling",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 55,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/3. Geological Interpretation & Modeling"
+    },
+    {
+      "object_id": "1rmVxWfCeodJddZxp5Xg4Zu7PJC7BgRp2",
+      "name": "4. Resource Definition",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 0,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/4. Resource Definition"
+    },
+    {
+      "object_id": "1SjTh6ItBNRhJHigCJrTkuwPyHK-R5V3u",
+      "name": "5. Metallurgy - Geotech - Hydro",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 0,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/5. Metallurgy - Geotech - Hydro"
+    },
+    {
+      "object_id": "1AJ7T1OrF1ufpQusd1zGAeEWnC1B1Phei",
+      "name": "6. Exploration Reporting",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 0,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/6. Exploration Reporting"
+    },
+    {
+      "object_id": "1l7wvXV2_wua2DxUzonEu8UEWOp2ut3GP",
+      "name": "7. Project Management",
+      "kind": "FOLDER",
+      "scope": "NON_GDA",
+      "files_in_subtree": 2,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/7. Project Management"
+    },
+    {
+      "object_id": "1FPNHtJwDjF445WoXIbGhDdbmi64mys_5bsxQ4uG64r8",
+      "name": "Folder Structure",
+      "kind": "FILE",
+      "scope": "NON_GDA",
+      "files_in_subtree": 1,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/Folder Structure"
+    },
+    {
+      "object_id": "188DcvHe6SEhj-2IwskFeVqNma-8fxAHn",
+      "name": "Folder Structure (3).docx",
+      "kind": "FILE",
+      "scope": "NON_GDA",
+      "files_in_subtree": 1,
+      "archive_target_path": "1. Exploration Stage/99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/Folder Structure (3).docx"
+    }
+  ],
+  "carried_intact": [
+    {
+      "object_id": "1lKI9SxFot2kQdnULCtXoP2uQ2WHq2krX",
+      "name": "0. BuduunKhad_Exploration_Work_Flow",
+      "action": "CARRIED_INTACT_IN_PARENT_MOVE_OPAQUE"
+    }
+  ],
+  "baseline": {
+    "objects": 4258,
+    "by_kind": {
+      "EXCLUDED_FOLDER_OPAQUE": 1,
+      "FILE": 3719,
+      "FOLDER": 531,
+      "NATIVE_GOOGLE_OBJECT": 6,
+      "SHORTCUT": 1
+    },
+    "empty_folders": 122,
+    "duplicate_groups": 24,
+    "duplicate_members": 104,
+    "checksum_md5_known_at_planning": 97,
+    "checksum_note": "Inventory came through the connector (no md5). The executor records Drive API md5 for every binary file in the live PRE_ARCHIVE_MANIFEST at S0 and compares it after the move."
+  },
+  "gated_by_archive_integrity": {
+    "S4_FOLDER_CREATE": 748,
+    "S5_REGISTER_CREATE": 92,
+    "S6_COPY": 2907,
+    "S7_POST_VERIFY": 1
+  },
+  "checks": [
+    "OBJECT_ID_SET",
+    "NAME",
+    "PARENT_CHILD",
+    "RELATIVE_PATH",
+    "KIND_MIME",
+    "SIZE",
+    "CHECKSUM",
+    "EMPTY_FOLDERS",
+    "CHILD_COUNTS",
+    "DUPLICATES_PRESERVED",
+    "NATIVE_AND_SHORTCUT_OBJECTS",
+    "EXCLUDED_FOLDER_OPAQUE",
+    "SOURCE_ROOT_CLEARED",
+    "PERMISSIONS"
+  ],
+  "permission_baseline_planning": {
+    "objects": 10,
+    "identical_to_root": 10,
+    "principals_per_object": [
+      31
+    ],
+    "roles": {
+      "fileOrganizer": 7,
+      "organizer": 2,
+      "reader": 1,
+      "writer": 21
+    },
+    "note": "10/10 observed objects (source root + 9 top-level objects to be archived) show exactly the source-root principal set (31 principals {'fileOrganizer': 7, 'organizer': 2, 'reader': 1, 'writer': 21}); no item-level extra principal observed. The connector does not return the inherited flag, so direct vs inherited grants are UNVERIFIED at planning; the executor re-captures permissions with permissionDetails at PRE_ARCHIVE_SNAPSHOT and compares after relocation."
+  },
+  "production_execution": "NOT_AUTHORIZED"
+}

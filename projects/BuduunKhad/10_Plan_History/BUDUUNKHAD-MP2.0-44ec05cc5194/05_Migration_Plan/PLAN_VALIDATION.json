@@ -1,0 +1,178 @@
+{
+  "validation_status": "PLAN_VALID",
+  "checks": [
+    {
+      "check_id": "V01",
+      "check": "Complete accessible inventory coverage",
+      "status": "PASS",
+      "count": null,
+      "detail": "scan coverage=COMPLETE; connector folders without complete listing=0"
+    },
+    {
+      "check_id": "V02",
+      "check": "Exactly one primary disposition per included source",
+      "status": "PASS",
+      "count": 3726,
+      "detail": "rows=3726 sources=3726 duplicates=0 missing=0 extra=0 invalid=0"
+    },
+    {
+      "check_id": "V03",
+      "check": "Exclusion integrity (opaque subtree, no descendants inventoried)",
+      "status": "PASS",
+      "count": 1,
+      "detail": "excluded_roots=1 leaked_files=0 leaked_folders=0 inspected=0"
+    },
+    {
+      "check_id": "V04",
+      "check": "Source and target scope consistency",
+      "status": "PASS",
+      "count": null,
+      "detail": "copy targets outside GDA=0; REFERENCE_ONLY inside GDA=0"
+    },
+    {
+      "check_id": "V05",
+      "check": "Target folder existence in planned manifest",
+      "status": "PASS",
+      "count": 3104,
+      "detail": "templates not in master manifest=0; copies without planned folder=0"
+    },
+    {
+      "check_id": "V06",
+      "check": "Filename compliance (executable names safe; generated names canonical)",
+      "status": "PASS",
+      "count": null,
+      "detail": "unsafe copy names=0; non-canonical planned registers=0"
+    },
+    {
+      "check_id": "V07",
+      "check": "Applicable master naming/classification rule for every copy",
+      "status": "PASS",
+      "count": 3104,
+      "detail": "copies without valid rule=0"
+    },
+    {
+      "check_id": "V08",
+      "check": "Required entity relationships resolved for copies",
+      "status": "PASS",
+      "count": null,
+      "detail": "copies with unresolved tokens=0"
+    },
+    {
+      "check_id": "V09",
+      "check": "No unresolved placeholders in executable actions",
+      "status": "PASS",
+      "count": null,
+      "detail": "executable with placeholder=0; blocked placeholder actions=1 (all ARCHIVE_DATE_NOT_SET=True)"
+    },
+    {
+      "check_id": "V10",
+      "check": "No destination collisions (NFC+casefold)",
+      "status": "PASS",
+      "count": null,
+      "detail": "colliding action destinations=0; folder key duplicates=0"
+    },
+    {
+      "check_id": "V11",
+      "check": "No unauthorized overwrite/delete operations",
+      "status": "PASS",
+      "count": null,
+      "detail": "forbidden ops=0; overwrite/delete flags=0"
+    },
+    {
+      "check_id": "V12",
+      "check": "No broken required bundle members (bundles copied whole or not at all)",
+      "status": "PASS",
+      "count": 167,
+      "detail": "split bundles=0"
+    },
+    {
+      "check_id": "V13",
+      "check": "Valid dependencies",
+      "status": "PASS",
+      "count": null,
+      "detail": "dangling dependencies=0"
+    },
+    {
+      "check_id": "V14",
+      "check": "Valid action ordering (acyclic, stage order, copy after archive gate)",
+      "status": "PASS",
+      "count": null,
+      "detail": "dependency after dependant=0; stage inversions=0; copies not gated=0"
+    },
+    {
+      "check_id": "V15",
+      "check": "Unique idempotency keys",
+      "status": "PASS",
+      "count": null,
+      "detail": "action key duplicates=0; row key duplicates=0"
+    },
+    {
+      "check_id": "V16",
+      "check": "Source metadata consistency (preconditions = inventory)",
+      "status": "PASS",
+      "count": 3125,
+      "detail": "mismatches=0"
+    },
+    {
+      "check_id": "V17",
+      "check": "Sufficient copy and archive capabilities",
+      "status": "WARN",
+      "count": 3124,
+      "detail": "actions blocked by unverified capability=3124 (connector identity reports canMove/canEdit=false; verify with executing identity)"
+    },
+    {
+      "check_id": "V18",
+      "check": "Storage estimates present",
+      "status": "PASS",
+      "count": null,
+      "detail": "rows=16; new copy GiB=13.818"
+    },
+    {
+      "check_id": "V19",
+      "check": "Complete traceability (action -> plan row -> source; review reasons)",
+      "status": "PASS",
+      "count": null,
+      "detail": "untraced copy actions=0; review rows without reason=0"
+    },
+    {
+      "check_id": "V20",
+      "check": "Correct reconciliation totals",
+      "status": "PASS",
+      "count": null,
+      "detail": "dispositions=3726 files=3726; GDA files=3667 archived-subtree files=3667; non-GDA files=59 (archived=59, retained=0); mixed non-GDA decision=False"
+    },
+    {
+      "check_id": "V21",
+      "check": "Archive self-recursion prevention",
+      "status": "PASS",
+      "count": null,
+      "detail": "archive under moved branch=0; pre-existing archive folders in source=0; copies sourced from archive outputs=0"
+    },
+    {
+      "check_id": "V22",
+      "check": "Plan hash verification",
+      "status": "PASS",
+      "count": null,
+      "detail": "recorded=44ec05cc5194f401… recomputed=44ec05cc5194f401…"
+    },
+    {
+      "check_id": "V23",
+      "check": "No action executable without approval",
+      "status": "PASS",
+      "count": null,
+      "detail": "executable actions=0 (expected 0 before approval)"
+    },
+    {
+      "check_id": "V24",
+      "check": "JSON-Schema conformance (plan rows + actions)",
+      "status": "PASS",
+      "detail": "3726 rows, 3945 actions, 0 schema errors"
+    }
+  ],
+  "fail_count": 0,
+  "warn_count": 1,
+  "validated_at": "2026-12-02T14:29:30+00:00",
+  "plan_version": "BUDUUNKHAD-MP2.0-44ec05cc5194",
+  "plan_hash": "44ec05cc5194f4019a2dce98aca8ad3c6f67b89d513f60ab9b0770eb4aacb477",
+  "approval_state": "NOT_APPROVED"
+}

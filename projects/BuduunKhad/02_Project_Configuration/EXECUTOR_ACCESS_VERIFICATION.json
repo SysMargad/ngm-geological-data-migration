@@ -1,0 +1,236 @@
+{
+  "checked_at": "2026-12-03T08:38:55+00:00",
+  "auth_method": "OAUTH_DESKTOP_APP",
+  "identity": {
+    "identity_match": true,
+    "account_sha256": "19a92ca4f7922344215318325f076c5829e7356e1c16dbf7ba365f8ef6e7c6a1",
+    "account_domain": "netgroup.mn"
+  },
+  "shared_drive": {
+    "id": "0ALYXe0C8n2JOUk9PVA",
+    "error": "HTTP 404: <HttpError 404 when requesting https://www.googleapis.com/drive/v3/drives/0ALYXe0C8n2JOUk9PVA?fields=id%2Cname%2Ccapabilities%2Crestrictions&alt=json returned \"Shared drive not found: 0ALYXe"
+  },
+  "checks": [
+    {
+      "object": "source_root",
+      "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "source_root",
+      "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "source_root",
+      "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+      "capability": "canAddChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "source_root",
+      "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+      "capability": "canMoveChildrenWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1z84PJq6n94O_Dz1D91Q7CiOeC3lLE_Nn",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1z84PJq6n94O_Dz1D91Q7CiOeC3lLE_Nn",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1z84PJq6n94O_Dz1D91Q7CiOeC3lLE_Nn",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1eVBEI1-7sbnUgPKwvmu7Qxs38-BLrS1o",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1eVBEI1-7sbnUgPKwvmu7Qxs38-BLrS1o",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1eVBEI1-7sbnUgPKwvmu7Qxs38-BLrS1o",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1rmVxWfCeodJddZxp5Xg4Zu7PJC7BgRp2",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1rmVxWfCeodJddZxp5Xg4Zu7PJC7BgRp2",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1rmVxWfCeodJddZxp5Xg4Zu7PJC7BgRp2",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1SjTh6ItBNRhJHigCJrTkuwPyHK-R5V3u",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1SjTh6ItBNRhJHigCJrTkuwPyHK-R5V3u",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1SjTh6ItBNRhJHigCJrTkuwPyHK-R5V3u",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1AJ7T1OrF1ufpQusd1zGAeEWnC1B1Phei",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1AJ7T1OrF1ufpQusd1zGAeEWnC1B1Phei",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1AJ7T1OrF1ufpQusd1zGAeEWnC1B1Phei",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1l7wvXV2_wua2DxUzonEu8UEWOp2ut3GP",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1l7wvXV2_wua2DxUzonEu8UEWOp2ut3GP",
+      "capability": "canListChildren",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_folder",
+      "id": "1l7wvXV2_wua2DxUzonEu8UEWOp2ut3GP",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "1FPNHtJwDjF445WoXIbGhDdbmi64mys_5bsxQ4uG64r8",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "1FPNHtJwDjF445WoXIbGhDdbmi64mys_5bsxQ4uG64r8",
+      "capability": "canCopy",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "1FPNHtJwDjF445WoXIbGhDdbmi64mys_5bsxQ4uG64r8",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "188DcvHe6SEhj-2IwskFeVqNma-8fxAHn",
+      "capability": "driveId",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "188DcvHe6SEhj-2IwskFeVqNma-8fxAHn",
+      "capability": "canCopy",
+      "value": true,
+      "status": "PASS"
+    },
+    {
+      "object": "archive_file",
+      "id": "188DcvHe6SEhj-2IwskFeVqNma-8fxAHn",
+      "capability": "canMoveItemWithinDrive",
+      "value": true,
+      "status": "PASS"
+    }
+  ],
+  "archive_objects": 9,
+  "overall": "PASS",
+  "token_scope": "drive.readonly",
+  "note": "Capabilities read under the read-only token; the write-scoped token is re-checked by the same preflight immediately before execution. A role claim (e.g. Content manager) is never treated as PASS."
+}

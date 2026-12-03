@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-02T09:32:45+00:00",
+  "project_list_sha256": "a2900881a749c86c2184d0d8a504d64e8cfaa6349258df353cc06d6dfcef0348",
+  "projects": [
+    {
+      "record_index": 0,
+      "project_key": "EXAMPLEWA",
+      "enabled": false,
+      "status": "SKIPPED_DISABLED",
+      "source_root_id": null,
+      "spatial_scope": null,
+      "config_version": null,
+      "config_sha256": null
+    },
+    {
+      "record_index": 1,
+      "project_key": "EXAMPLEMA",
+      "enabled": false,
+      "status": "SKIPPED_DISABLED",
+      "source_root_id": null,
+      "spatial_scope": null,
+      "config_version": null,
+      "config_sha256": null
+    }
+  ]
+}

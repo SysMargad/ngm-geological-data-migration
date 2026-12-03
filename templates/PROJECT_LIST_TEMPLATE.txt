@@ -1,0 +1,46 @@
+{
+  "schema_version": "PROJECT_LIST-1.0",
+  "_comment": "UTF-8 JSON. One record per exploration project. Keys starting with '_' are comments. null = unresolved / not provided (never inferred). Disabled records are never scanned, planned or migrated. The two records below are illustrative examples ONLY (enabled=false); copy one, replace every value with your real project data and set enabled=true.",
+  "projects": [
+    {
+      "_comment": "EXAMPLE 1 - WHOLE_AREA project (no designated subareas). [AREA_FOLDER] resolves to whole_area_folder only where the master requires it. subareas [] = confirmed absence of subareas.",
+      "enabled": false,
+      "project_name": "Example Whole-Area Project (Жишээ төсөл)",
+      "project_key": "EXAMPLEWA",
+      "project_abbr": "EW",
+      "campaigns": [
+        {"year": 2025, "project_code": "EW25", "status": "COMPLETED"},
+        {"year": 2026, "project_code": "EW26", "status": "ACTIVE"}
+      ],
+      "source_url": "https://drive.google.com/drive/folders/REPLACE_WITH_REAL_FOLDER_ID",
+      "root_type": "EXPLORATION_STAGE",
+      "license_id": null,
+      "spatial_scope": "WHOLE_AREA",
+      "whole_area_folder": "Whole Area",
+      "subareas": [],
+      "excluded_folder_urls": ["https://drive.google.com/drive/folders/REPLACE_WITH_EXCLUDED_FOLDER_ID"],
+      "notes": "Illustrative example only."
+    },
+    {
+      "_comment": "EXAMPLE 2 - MULTI_AREA project. Use the project's own approved subarea names, codes and folder names. Never reuse another project's subareas.",
+      "enabled": false,
+      "project_name": "Example Multi-Area Project",
+      "project_key": "EXAMPLEMA",
+      "project_abbr": "EM",
+      "campaigns": [
+        {"year": 2026, "project_code": "EM26", "status": "PLANNED"}
+      ],
+      "source_url": "https://drive.google.com/drive/folders/REPLACE_WITH_REAL_FOLDER_ID",
+      "root_type": "EXPLORATION_STAGE",
+      "license_id": null,
+      "spatial_scope": "MULTI_AREA",
+      "whole_area_folder": null,
+      "subareas": [
+        {"area_name": "Example North Area", "area_code": "N1", "area_folder": "01. Example North Area"},
+        {"area_name": "Example South Area", "area_code": "S1", "area_folder": "02. Example South Area"}
+      ],
+      "excluded_folder_urls": [],
+      "notes": "Illustrative example only."
+    }
+  ]
+}

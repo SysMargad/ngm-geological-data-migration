@@ -1,0 +1,17 @@
+﻿test_id,master_text,result,evidence
+E01,Z1–Z10 coverage and one active SSOT per logical role.,PASS,"Z results {'Z1': 'PASS', 'Z2': 'PASS', 'Z3': 'PASS', 'Z4': 'PASS', 'Z5': 'PASS', 'Z6': 'PASS', 'Z7': 'PASS', 'Z8': 'PASS_STRUCTURAL', 'Z9': 'PASS', 'Z10': 'PASS'}"
+E02,"RAW original name/bytes, linked bundle and source ID preserved; logical naming independently checked.",PASS,RAW copies=2151 all source name preserved; bundles whole
+E03,WORK vNN; VALID RNN only Gate D evidence; no Final-name inference.,PASS,no VALID content inferred from Final/Output names (LR-02/LR-03)
+E04,Interfaces G23 consistent with paired guide references and approved methods.,PASS,"13 seed interfaces, methods valid, all PROPOSED; paired guides PENDING"
+E05,G05 row-level lineage and original ID crosswalk; no fabricated values.,NOT_RUN,Row-level lineage (G05) of scientific datasets is not produced by a migration plan
+E06,Six roles and independent reviewer/approver; no processor self-PASS.,NOT_RUN,Six-role mapping (G25) not provided by the owner; engine records no approval (Z8 structural PASS)
+E07,"Archive exact relative tree, internal parent IDs, excluded opaque roots and empty dirs.",PASS,"archive preservation (exact tree, parent IDs, opaque excluded root, empty folders): 4258 baseline objects; 0 problems"
+E08,Check original and active copies distinct; no duplicate editable master.,PASS,"originals archived, active copies distinct; one copy per source"
+E09,Checksum/dedup and GIS dependency checks distinguish unavailable/pre-existing failures.,PASS,DR-01 checksum register + QGIS dependency check distinguish pre-existing (270) from migration breaks (0) — carried from the previous plan
+E10,Whole Area without invented codes; multi-area and multi-year isolated.,PASS,Whole Area kept as folder scope; no invented AREA_CODE (area model unchanged; tokens unresolved -> HOLD)
+E11,"Immutable approved plan hash, capabilities, drift check, dry-run and rollback.",PASS,plan hash recomputed; drift/dry-run/rollback in the plan package
+E12,No AI decisions during execution; no unapproved production mutation.,PASS,executor contains no AI call; production execution NOT_AUTHORIZED; executable actions = 0
+E13,Folder guides follow S14 quality criteria; draft vs approved explicit.,NOT_RUN,Folder guides are outside the migration engine (no guide generated)
+E14,Open conflicts HOLD affected actions; parser baseline path literals retained.,PASS,8 open conflicts; affected actions held; parser baseline literals unchanged (882 paths)
+E15,"Tree, catalog, naming index and schema reconcile; no unknown executable tokens.",PASS,"catalog 314 = CAT rules 314; folders 882; parse issues {'INFO': 20, 'ACKNOWLEDGED_DEFECT': 1}"
+E16,"Structural, naming, EDMS, migration, scientific QA and approval separate.",PASS,structural / naming / EDMS / migration gates reported separately; scientific QA and approval NOT claimed

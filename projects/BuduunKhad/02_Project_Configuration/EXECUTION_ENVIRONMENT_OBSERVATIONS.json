@@ -1,0 +1,123 @@
+{
+  "_comment": "Read-only connector observations (Google Drive metadata) recorded during the QA/QC correction. These describe the CONNECTOR identity only; they are NOT the capabilities of the future executing identity.",
+  "observed_at": "2026-12-03 (re-checked in the final pre-migration correction)",
+  "observed_via": "Google Drive connector get_file_metadata (read-only)",
+  "identity_kind": "CONNECTOR_IDENTITY_NOT_EXECUTOR",
+  "executor_identity_configured": true,
+  "executor_identity_note": "OAUTH_DESKTOP_APP executing identity verified by about.get (sha256 match); capability checks PASS at 2026-12-03T08:38:55+00:00 (EXECUTOR_ACCESS_VERIFICATION.json)",
+  "capabilities": [
+    {
+      "object": "source_root",
+      "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+      "title": "1. Exploration Stage ",
+      "canAddChildren": true,
+      "canEdit": false,
+      "canMoveItemWithinDrive": false,
+      "canTrash": false,
+      "canCopy": "NOT_REPORTED"
+    },
+    {
+      "object": "gda_branch",
+      "id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+      "title": "1. Geological Data Acquisition",
+      "canAddChildren": true,
+      "canEdit": false,
+      "canMoveItemWithinDrive": false,
+      "canTrash": false,
+      "canCopy": "NOT_REPORTED"
+    }
+  ],
+  "source_drift": {
+    "scan_id": "SCAN-BUDUUNKHAD-20261203-OA01",
+    "previous_scan_id": "SCAN-BUDUUNKHAD-20261203-INC01",
+    "method": "full read-only Drive API scan (OAuth drive.readonly, executing identity)",
+    "note": "Full refresh 2026-12-03: 3,727 files / 531 folders, coverage COMPLETE, excluded root opaque. Versus the previous inventory: 1 file trashed in Drive by a user (not by this system) -> NOT_SEEN, excluded from the plan; 2 files added (same flight-plan folder); 0 content changes (modifiedTime), 0 renames, 0 moves within the tree.",
+    "trashed": [
+      "11xcOU0hRnWdj7s4NSbcKshrgy9ZRJ3wN"
+    ],
+    "added": [
+      "1F-B05jJejEqs_GejEeYe7X_MH7KwVs08",
+      "1lZx6CK4MbfjaaNA0l-qxvlrnuNGpOq9B"
+    ],
+    "modified": 0
+  },
+  "drive_path": {
+    "shared_drive_id": "0ALYXe0C8n2JOUk9PVA",
+    "shared_drive_name": null,
+    "shared_drive_name_note": "get_shared_drive_metadata returned 'not found' for the connector identity; the name length is added as an unknown term in Drive-for-desktop path estimates.",
+    "ancestors_top_down": [
+      "4. NGM",
+      "2. Projects",
+      "Govi-altai",
+      "Khaliun & Esunbulag",
+      "Buduun khad",
+      "1. Exploration Stage "
+    ],
+    "drive_desktop_prefix_template": "G:\\Shared drives\\<SHARED_DRIVE_NAME>\\4. NGM\\2. Projects\\Govi-altai\\Khaliun & Esunbulag\\Buduun khad\\"
+  },
+  "capabilities_recheck": {
+    "checked_at": "2026-12-03",
+    "via": "get_file_metadata (read-only), connector identity",
+    "result": "unchanged: source_root and gda_branch canAddChildren=true, canEdit=false, canMoveItemWithinDrive=false, canTrash=false; the 5 files changed after the scan also report canEdit/canMoveItemWithinDrive/canTrash=false",
+    "conclusion": "The connector identity cannot move or edit source objects. The executing identity is still not configured, so executor capabilities remain UNVERIFIED."
+  },
+  "bundle_link_check": {
+    "checked_at": "2026-12-03",
+    "projects_total": 100,
+    "projects_by_status": {
+      "BROKEN_IN_SOURCE": 45,
+      "DEPENDENCIES_RESOLVE": 54,
+      "AT_RISK_OUTSIDE_BUNDLE": 1
+    },
+    "dependencies_after_migration": {
+      "PRESERVED": 2022,
+      "ALREADY_MACHINE_DEPENDENT": 35,
+      "NOT_A_DRIVE_FILE": 40,
+      "ALREADY_BROKEN_IN_SOURCE": 270,
+      "PROJECT_NOT_COPIED(ARCHIVE_ONLY)": 216,
+      "PROJECT_NOT_COPIED(NEEDS_REVIEW)": 112
+    },
+    "projects_by_migration_effect": {
+      "NO_LINK_BROKEN_BY_MIGRATION": 88,
+      "PROJECT_NOT_COPIED": 12
+    },
+    "live_tests": 6,
+    "live_by_result": {
+      "OPENED_WITH_INVALID_LAYERS": 4,
+      "OPENABLE_ALL_LAYERS_VALID": 2
+    },
+    "method": "read-only connector downloads (<=10 MB each); static XML datasource resolution against the source inventory; headless QgsProject.read() on fully downloaded bundles; nothing written to Drive",
+    "source": "06_Review_and_Approval/PRE_EXECUTION_VALIDATION/QGIS_CHECK_SUMMARY.json (tools/qgis_dependency_check.py)"
+  },
+  "permission_baseline": {
+    "objects": 10,
+    "identical_to_root": 10,
+    "principals_per_object": [
+      31
+    ],
+    "roles": {
+      "fileOrganizer": 7,
+      "organizer": 2,
+      "reader": 1,
+      "writer": 21
+    },
+    "note": "10/10 observed objects (source root + 9 top-level objects to be archived) show exactly the source-root principal set (31 principals {'fileOrganizer': 7, 'organizer': 2, 'reader': 1, 'writer': 21}); no item-level extra principal observed. The connector does not return the inherited flag, so direct vs inherited grants are UNVERIFIED at planning; the executor re-captures permissions with permissionDetails at PRE_ARCHIVE_SNAPSHOT and compares after relocation.",
+    "file": "PERMISSION_BASELINE_OBSERVATIONS.json",
+    "captured_at": "2026-12-03"
+  },
+  "executor_access_verification": {
+    "checked_at": "2026-12-03T08:38:55+00:00",
+    "overall": "PASS",
+    "auth_method": "OAUTH_DESKTOP_APP",
+    "checks_failed": []
+  },
+  "permission_baseline_recheck": {
+    "checked_at": "2026-12-03",
+    "via": "Drive API permissions.list (OAuth drive.readonly, executing identity)",
+    "objects": 10,
+    "fingerprint_identical": 10,
+    "direct_grants": 0,
+    "note": "Source root + 9 archive objects: same principal set and roles as the planning baseline (31 principals); no item-level grants."
+  },
+  "connector_observation_note": "The 'capabilities' list above is the earlier Claude connector observation (limited scope); executor capabilities are in executor_access_verification."
+}

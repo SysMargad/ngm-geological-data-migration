@@ -1,0 +1,236 @@
+{
+  "source_ref": "GDA_v1.1 §04A.4 P01–P08, N082",
+  "profiles": [
+    {
+      "profile_id": "P01",
+      "name": "Vendor scene/product",
+      "text": "ASTER HDF, Sentinel SAFE/JP2, ALOS vendor product, GE image, XML metadata and related manifest; source directory/ZIP intact. Use scene ID verified from provider metadata (not just filename), exact acquisition date and sensor."
+    },
+    {
+      "profile_id": "P02",
+      "name": "QField/QGIS",
+      "text": "source .qgz/.qgs, .gpkg, photos, basemaps, relative paths, attachments, .wal/.shm/-wal/-shm retained with consistent snapshot; copy after safe closed DB or approved SQLite backup; don't rename inner package individually. Use canonical batch wrapper [BATCH_ID] approved in registry; one source package per actual event. Validate QGIS/QField open and attachments; old `<date>-TR<Index>_CH_<Interval>` is raw token, not proven length/unit. One trench QField container as Section 10, pit shared/area once."
+    },
+    {
+      "profile_id": "P03",
+      "name": "GIS linked bundle",
+      "text": "same stem .shp,.shx,.dbf + .prj where CRS known, .cpg, .sbn/.sbx and other original companions; controlled shapefile export shares one base name, no separate suffix/version on each. Missing required components REVIEW/HOLD. Raster .tif + .tfw/.tifw/.wld/.prj where applicable, .tif.aux.xml, .tif.ovr, .tif.msk; GeoTIFF metadata and CRS verified. GPKG companion -wal/-shm (suffix not extension), QGIS .qml/.sld style linked to correct layer/version; .qgz references validate. LAS/LAZ, trajectory, calibration, .prj/metadata or vendor components held together. Bundle manifest group_id, component_role, required/optional, actual members, hash; only approved atomic whole-bundle rename/relink on derived copy. Never strip .aux.xml or delete sidecar on extension mismatch. ZIP contents compare against manifest."
+    },
+    {
+      "profile_id": "P04",
+      "name": "Instrument export/backup",
+      "text": "Bruker/Vanta, MagArrow, Medusa, OreXpress, Nikon/TM4000, source native format and vendor timestamps retained. Filename date may be wrong; verify instrument metadata, actual session date/asset/mode. Unknown date REVIEW, no infer 2006 from backup filename or correct it to 2026 by guessing."
+    },
+    {
+      "profile_id": "P05",
+      "name": "Laboratory signed certificate/CSV/XLS/PDF",
+      "text": "exact vendor certificate ID, source byte, signature, original revision, lab metadata retained. Companion result and certificate linked to one certificate UID; laboratory ID and submission ID not interchangeable."
+    },
+    {
+      "profile_id": "P06",
+      "name": "Photo/video/audio",
+      "text": "CR2/CR3/DNG/JPG/JPEG/PNG/TIF/MP4/MOV/WAV/native file original byte + EXIF retained; controlled derivative or standalone acquisition name only if approved and no broken link. QField-linked photo exception. Same source one original; image crop/strip has new derived dataset+hash; do not rename box photo by guessed depth."
+    },
+    {
+      "profile_id": "P07",
+      "name": "Scanned signed/operational evidence",
+      "text": "original report/scan/page; preserve original file and page number; controlled scan copy name requires verified date/ID/rig/shift. Multi-page scans may have multiple shifts; one source + extracted files/page refs."
+    },
+    {
+      "profile_id": "P08",
+      "name": "Native document/shortcut/ZIP/project file",
+      "text": "preserve actual native object identity, source title, revision and target; package members independently classified when accessible; no nested archive extraction path traversal, zip bomb or executable run."
+    }
+  ],
+  "bundle_types": [
+    {
+      "bundle_type": "SHAPEFILE",
+      "profile": "P03",
+      "anchor_ext": [
+        "shp"
+      ],
+      "required": [
+        "shp",
+        "shx",
+        "dbf"
+      ],
+      "optional": [
+        "prj",
+        "cpg",
+        "sbn",
+        "sbx",
+        "qmd",
+        "shp.xml",
+        "qix",
+        "fix",
+        "atx",
+        "qml",
+        "sld"
+      ],
+      "match": "SAME_STEM_SAME_FOLDER"
+    },
+    {
+      "bundle_type": "RASTER_WORLDFILE",
+      "profile": "P03",
+      "anchor_ext": [
+        "tif",
+        "tiff",
+        "jpg",
+        "png",
+        "img",
+        "jp2"
+      ],
+      "required": [],
+      "optional": [
+        "tfw",
+        "tifw",
+        "wld",
+        "jgw",
+        "pgw",
+        "prj",
+        "tif.aux.xml",
+        "aux.xml",
+        "tif.ovr",
+        "ovr",
+        "tif.msk",
+        "msk",
+        "xml",
+        "qml",
+        "sld"
+      ],
+      "match": "SAME_STEM_SAME_FOLDER",
+      "min_members": 2
+    },
+    {
+      "bundle_type": "GEOPACKAGE",
+      "profile": "P03",
+      "anchor_ext": [
+        "gpkg"
+      ],
+      "required": [],
+      "optional": [
+        "gpkg-wal",
+        "gpkg-shm",
+        "qml",
+        "sld"
+      ],
+      "match": "SAME_STEM_SAME_FOLDER",
+      "min_members": 2
+    },
+    {
+      "bundle_type": "QGIS_QFIELD_PROJECT",
+      "profile": "P02",
+      "anchor_ext": [
+        "qgs",
+        "qgz"
+      ],
+      "required": [],
+      "optional": [
+        "*"
+      ],
+      "match": "PROJECT_FOLDER_SUBTREE",
+      "note": "All files in the project folder subtree travel together; relative links must be preserved."
+    },
+    {
+      "bundle_type": "VENDOR_SCENE",
+      "profile": "P01",
+      "anchor_ext": [
+        "hdf",
+        "h5",
+        "jp2",
+        "safe",
+        "dim"
+      ],
+      "required": [],
+      "optional": [
+        "xml",
+        "met",
+        "rpc",
+        "eph",
+        "txt",
+        "json"
+      ],
+      "match": "SAME_STEM_PREFIX_SAME_FOLDER"
+    },
+    {
+      "bundle_type": "LAB_CERTIFICATE_PAIR",
+      "profile": "P05",
+      "anchor_ext": [
+        "pdf"
+      ],
+      "required": [],
+      "optional": [
+        "csv",
+        "xls",
+        "xlsx"
+      ],
+      "match": "SAME_STEM_SAME_FOLDER",
+      "min_members": 2
+    },
+    {
+      "bundle_type": "SOURCE_ARCHIVE",
+      "profile": "P08",
+      "anchor_ext": [
+        "zip",
+        "7z",
+        "rar",
+        "tar",
+        "gz",
+        "tar.gz"
+      ],
+      "required": [],
+      "optional": [],
+      "match": "SINGLE_OBJECT",
+      "note": "Members not inspected (MEMBER_NOT_INSPECTED) unless archive listing is available."
+    }
+  ],
+  "companion_rule": {
+    "rule_id": "N082",
+    "domain": "0-9",
+    "file_family": "Bundle companion file",
+    "canonical_pattern": "[APPROVED_PARENT_STEM].[COMPOUND_EXT]",
+    "allowed_formats": [
+      "shx",
+      "dbf",
+      "prj",
+      "cpg",
+      "qml",
+      "sld",
+      "tfw",
+      "tif.aux.xml",
+      "tif.ovr",
+      "tif.msk",
+      "gpkg-wal",
+      "gpkg-shm"
+    ],
+    "target_context": "P03 exact companion syntax; for gpkg-wal/-shm use parent .gpkg-wal not added dot; no independent version; original names remain; approved bundle copy only.",
+    "source_profiles": [
+      "P03"
+    ],
+    "required_tokens": [
+      "APPROVED_PARENT_STEM",
+      "COMPOUND_EXT"
+    ],
+    "version_policy": "NONE",
+    "rule_status": "PROPOSED_MASTER_v1.1",
+    "source_ref": "GDA_v1.1 §04A.5"
+  },
+  "policies": {
+    "never_split": true,
+    "never_rename_member_individually": true,
+    "never_deduplicate_identical_sidecars_across_bundles": true,
+    "missing_required_member": "REVIEW",
+    "absolute_or_external_link": "REVIEW",
+    "qgis_openability_check": "NOT_TESTED unless an actual QGIS/QField open check ran"
+  },
+  "profile_text": {
+    "P01": "ASTER HDF, Sentinel SAFE/JP2, ALOS vendor product, GE image, XML metadata and related manifest; source directory/ZIP intact. Use scene ID verified from provider metadata (not just filename), exact acquisition date and sensor.",
+    "P02": "source .qgz/.qgs, .gpkg, photos, basemaps, relative paths, attachments, .wal/.shm/-wal/-shm retained with consistent snapshot; copy after safe closed DB or approved SQLite backup; don't rename inner package individually. Use canonical batch wrapper [BATCH_ID] approved in registry; one source package per actual event. Validate QGIS/QField open and attachments; old `<date>-TR<Index>_CH_<Interval>` is raw token, not proven length/unit. One trench QField container as Section 10, pit shared/area once.",
+    "P03": "same stem .shp,.shx,.dbf + .prj where CRS known, .cpg, .sbn/.sbx and other original companions; controlled shapefile export shares one base name, no separate suffix/version on each. Missing required components REVIEW/HOLD. Raster .tif + .tfw/.tifw/.wld/.prj where applicable, .tif.aux.xml, .tif.ovr, .tif.msk; GeoTIFF metadata and CRS verified. GPKG companion -wal/-shm (suffix not extension), QGIS .qml/.sld style linked to correct layer/version; .qgz references validate. LAS/LAZ, trajectory, calibration, .prj/metadata or vendor components held together. Bundle manifest group_id, component_role, required/optional, actual members, hash; only approved atomic whole-bundle rename/relink on derived copy. Never strip .aux.xml or delete sidecar on extension mismatch. ZIP contents compare against manifest.",
+    "P04": "Bruker/Vanta, MagArrow, Medusa, OreXpress, Nikon/TM4000, source native format and vendor timestamps retained. Filename date may be wrong; verify instrument metadata, actual session date/asset/mode. Unknown date REVIEW, no infer 2006 from backup filename or correct it to 2026 by guessing.",
+    "P05": "exact vendor certificate ID, source byte, signature, original revision, lab metadata retained. Companion result and certificate linked to one certificate UID; laboratory ID and submission ID not interchangeable.",
+    "P06": "CR2/CR3/DNG/JPG/JPEG/PNG/TIF/MP4/MOV/WAV/native file original byte + EXIF retained; controlled derivative or standalone acquisition name only if approved and no broken link. QField-linked photo exception. Same source one original; image crop/strip has new derived dataset+hash; do not rename box photo by guessed depth.",
+    "P07": "original report/scan/page; preserve original file and page number; controlled scan copy name requires verified date/ID/rig/shift. Multi-page scans may have multiple shifts; one source + extracted files/page refs.",
+    "P08": "preserve actual native object identity, source title, revision and target; package members independently classified when accessible; no nested archive extraction path traversal, zip bomb or executable run."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "config_version": "MIG-CFG-1.3",
+  "project_dir": "projects/BuduunKhad",
+  "database": "data/migration.db",
+  "standards_dir": "standards/v1.2",
+  "master_file": "standards/v1.2/Geological_Data_Acquisition_Master_Folder_Standard_v1.2.txt",
+  "master_version_expected": "GDA_v1.2",
+  "master_drive_url": "https://drive.google.com/file/d/1JV4aQQNR0I4p3Gm6YIrV0-CUKAhY_BAU/view",
+  "master_sha256": "92fb11f688d1f91365fa3cbca02ee49c617eb7dae8329fda771579917bb304a8",
+  "master_status": "CANONICAL_FOR_BK26_MIGRATION (owner approval BK26-APR-20261203-001, 2026-12-03); master text remains PROPOSED / DRAFT FOR INTERNAL ADOPTION; company-wide adoption DEFERRED until the BK26 pilot result",
+  "master_known_defects": [
+    {
+      "code": "COUNT_MISMATCH_CLASS_M",
+      "detail": "actual=133 claimed=128",
+      "master_sha256": "92fb11f688d1f91365fa3cbca02ee49c617eb7dae8329fda771579917bb304a8",
+      "location": "§08 summary line 'Catalog types=314; M=128, S=123, C=58' (line 6062)",
+      "evidence": "314 catalog rows parsed = 133 M + 123 S + 58 C; 128+123+58 = 309 (the v1.1 split). G23–G27 are class M, so the claim line was not updated.",
+      "engine_treatment": "Parsed rows are authoritative for planning; the claim line is not used.",
+      "status": "ACCEPTED_AS_ERRATUM",
+      "owner": "Master standard owner (PM/DGM)",
+      "conflict_ref": "CF-V12-01",
+      "approval_ref": "BK26-APR-20261203-001"
+    }
+  ],
+  "generic_classification_rules": "standards/classification_rules.json",
+  "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+  "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json",
+  "connector_pages": [
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+  ],
+  "package_name": "BuduunKhad_Migration_Planning_v2.1_GDA_v1.2",
+  "package_file_prefix_policy": "USE_APPROVED_PROJECT_CODE_ELSE_PROJECT_KEY_CANDIDATE",
+  "gda_root_name": "1. Geological Data Acquisition",
+  "archive_layout": {
+    "archive_root": "99. Archive",
+    "legacy": "01. Legacy Folder Structure",
+    "records": "02. Migration Records",
+    "duplicates": "03. Duplicate Quarantine",
+    "needs_review": "04. Needs Review",
+    "migration_date_token": "[ACTUAL_MIGRATION_DATE]"
+  },
+  "archive_scope": "ROOT_CHILDREN_INTACT",
+  "archive_scope_note": "STRICT_LEGACY_ARCHIVE_PRESERVATION (2026-12-03): every direct child of the source root - the original '1. Geological Data Acquisition' folder included - is relocated intact as ONE object into 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/ (IDs, names, relative paths, parent-child relationships, empty folders, duplicates, native Google objects, shortcuts and the excluded workflow folder preserved; no hierarchy is reconstructed). The new standard structure is built in a NEW active GDA folder. Non-GDA top-level objects follow D-ARCH-02.",
+  "non_gda_policy": "RETAIN_IN_PLACE_REFERENCE_ONLY",
+  "max_execution_batch_actions": 200,
+  "portable_path_max": 240,
+  "component_max_bytes": 180,
+  "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+  "project_workspaces": {
+    "BUDUUNKHAD": {
+      "project_dir": "projects/BuduunKhad",
+      "database": "data/migration.db",
+      "base_config": "config/project_config.json",
+      "connector_pages": [
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+      ],
+      "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+      "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+      "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json"
+    }
+  },
+  "project_workspaces_note": "Batch (PROJECT_LIST) workspaces. Projects not listed here get projects/_BATCH/<KEY>/ and data/projects/<KEY>/migration.db.",
+  "artifact_version": "v03",
+  "_artifact_version_note": "Version suffix of the regenerated deliverables; v03 = GDA Master v1.2 compatibility replan (2026-12-03).",
+  "plan_change_notes": [
+    "Final pre-migration correction 2026-12-03 (config BK-CFG-0.6, everything new is PROPOSED)",
+    "Incremental source refresh SCAN-BUDUUNKHAD-20261203-INC01: 5 files changed after the 2026-12-02 scan (SOURCE_CHANGE_REGISTER.csv)",
+    "Evidence register EVR-PXRF-RC-SAMPLE-DAY (Vanta reading tables) + families NF-12 IP lines, NF-13 RC photos, NF-14/15 satellite scenes",
+    "NF-05/06 event equivalence: a QField return ZIP, its unzipped folder and same-name+size re-deliveries share one logical dataset",
+    "DR-01 checksum register: 20 groups identical, Plan_test.gpkg (GEO-001) content differs -> not merged (GEO-001 bundle on hold), 3 groups >10 MB unverified",
+    "Native Google conversions are no longer members of byte-format bundles (UB123224 Sheets conversion -> archive only, CSV+PDF pair copied)",
+    "Strict legacy archive preservation: the original GDA folder now moves intact (folder ID kept); the archive no longer re-creates a GDA container.",
+    "New gates PRE_ARCHIVE_SNAPSHOT (S0) and ARCHIVE_INTEGRITY (S3, STOP on failure); every active folder/register/copy action depends on it.",
+    "PRE_ARCHIVE_MANIFEST.csv, POST_ARCHIVE_MANIFEST.csv and ARCHIVE_INTEGRITY_STATUS.json added; validator check V26.",
+    "GDA Master v1.2 compatibility replan 2026-12-03 (MIG-CFG-1.2): master GDA_v1.2 (1JV4a…, sha256 92fb11f6…), EDMS lifecycle overlay, RAW physical names preserved, governance registers G23–G27; MIG-CFG-1.1 kept in config/history",
+    "GDA_v1.2 §02A/N031/§14.3: RAW targets under 3/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products (legacy field-working branch, evidence/reference only in v1.2) are held by LR-07; each product must be classified and active derivatives routed to WORK after a G26 decision (CF-V12-05)."
+  ],
+  "archive_preservation": {
+    "policy": "STRICT_LEGACY_ARCHIVE_PRESERVATION",
+    "top_level_move": "ROOT_CHILDREN_INTACT",
+    "rename_in_archive": false,
+    "reorganise_in_archive": false,
+    "deduplicate_in_archive": false,
+    "modify_archived_objects": false,
+    "write_app_properties_on_originals": false,
+    "follow_shortcuts": false,
+    "inspect_excluded_folder": false,
+    "pre_archive_manifest": "PRE_ARCHIVE_MANIFEST.csv (planning baseline; live version with API md5 recorded at gate PRE_ARCHIVE_SNAPSHOT)",
+    "post_archive_manifest": "POST_ARCHIVE_MANIFEST.csv (live walk of the dated archive at gate ARCHIVE_INTEGRITY)",
+    "integrity_required_before": [
+      "S4_FOLDER_CREATE",
+      "S5_REGISTER_CREATE",
+      "S6_COPY"
+    ],
+    "on_integrity_fail": "STOP_EXECUTION",
+    "permission_check": "principals/roles and direct grants of every moved object compared before and after relocation"
+  },
+  "config_history": [
+    {
+      "version": "MIG-CFG-1.1",
+      "date": "2026-12-03",
+      "change": "STRICT LEGACY ARCHIVE PRESERVATION: archive_scope GDA_LEGACY_CHILDREN -> ROOT_CHILDREN_INTACT; archive_preservation block; PRE/POST archive manifests and ARCHIVE_INTEGRITY stop gate.",
+      "previous_copy": "config/history/migration_config_MIG-CFG-1.0.json"
+    },
+    {
+      "version": "MIG-CFG-1.2",
+      "date": "2026-12-03",
+      "previous_copy": "config/history/migration_config_MIG-CFG-1.2.json",
+      "change": "Owner decision E16 (BK26-APR-20261203-001): variant A (sha256 92fb11f6…) canonical for BK26 migration; DEF-01 accepted as erratum; variant B retained non-canonical; company adoption deferred."
+    }
+  ],
+  "edms_governance": {
+    "enabled": true,
+    "master_section_refs": [
+      "02A",
+      "03A",
+      "04A",
+      "10A",
+      "11A",
+      "12A",
+      "14"
+    ],
+    "lifecycle_evidence": "projects/BuduunKhad/02_Project_Configuration/LIFECYCLE_EVIDENCE.json",
+    "raw_physical_rename": "FORBIDDEN_WITHOUT_APPROVED_PORTABILITY_POLICY",
+    "approved_portability_policy": null,
+    "processing_markers_in_raw": "HOLD_UNLESS_LIFECYCLE_EVIDENCE",
+    "status": "PROPOSED",
+    "reference_only_target_paths": [
+      {
+        "template_prefix": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products",
+        "master_ref": "GDA_v1.2 §02A (Acquisition workspace) + §04A.5 N031 + §14.3",
+        "master_text": "'New derived FIELD_WORKING products belong in WORK regardless of producer. Legacy field-working paths retained as compatibility locations for received evidence/references only; classify each product and route active derivatives to the existing WORK path. Do not place new processing in RAW.' (§02A); §14.3: 'path changes to legacy field-working branches … No approved path replacement until G26 and updated manifest/catalog approved'",
+        "conflict_ref": "G26 CF-V12-05",
+        "status": "PROPOSED"
+      }
+    ]
+  },
+  "master_variants_observed": [
+    {
+      "title": "Geological_Data_Acquisition_Master_Folder_Standard_v1.2.txt",
+      "url": "https://drive.google.com/file/d/1j6EjVs_1r00voxYoPGKriI3YqE_KtnuG/view",
+      "sha256": "5dbed50bd7f16ebbdd097c3f796d58ea0307dd8ec70a26aa35107eae471b7977",
+      "location": "GDA_Master_v1.2_EDMS_Release_Package/01_Master (same master repository)",
+      "role": "NON_CANONICAL_RETAINED (owner decision BK26-APR-20261203-001: not deleted, not merged; considered at next master revision)",
+      "difference": "Other variant: 884 paths (adds 7/…/02. Trench Execution & Field Returns/07. Daily Records & Rehabilitation and /[TR_ID]), 87 N-rules, and different G24–G27 (G24 SSOT_OWNERSHIP_REGISTER @0.9, G25 STANDARD_CONFLICT_REGISTER @0.6, G26 OPEN_DECISION_REGISTER @0.6, G27 APPROVAL_REGISTER @0.10). This master: 882 paths, 86 N-rules, G24 CHANGE_IMPACT_LOG @0.10/01, G25 DATA_OWNERSHIP_REGISTER @0.8, G26 STANDARD_CONFLICT_REGISTER @0.10/01, G27 APPROVAL_REGISTER @0.7/03. G23 INTERFACE_REGISTER @0.9 is identical."
+    }
+  ],
+  "executor_sha256_baseline": "77f13b5af14be6647996e2259c405327621e1d5fb4b10ef230e7d1f64ff31789",
+  "plan_change_baseline": "BUDUUNKHAD-MP2.0-34162afafb0e",
+  "owner_register_mn_version": "v04",
+  "master_canonical_approval": {
+    "decision_ids": [
+      "DEC-V12-ADOPT-01",
+      "DEC-V12-DEF-01"
+    ],
+    "essential_id": "E16",
+    "status": "APPROVED",
+    "value": "VARIANT_A",
+    "drive_file_id": "1JV4aQQNR0I4p3Gm6YIrV0-CUKAhY_BAU",
+    "sha256": "92fb11f688d1f91365fa3cbca02ee49c617eb7dae8329fda771579917bb304a8",
+    "scope": "BK26_MIGRATION_ONLY",
+    "company_adoption": "DEFERRED_UNTIL_BK26_PILOT_RESULT",
+    "defect_treatment": "COUNT_MISMATCH_CLASS_M accepted as ERRATUM (no routing effect)",
+    "non_canonical_variant": {
+      "drive_file_id": "1j6EjVs_1r00voxYoPGKriI3YqE_KtnuG",
+      "sha256": "5dbed50bd7f16ebbdd097c3f796d58ea0307dd8ec70a26aa35107eae471b7977",
+      "treatment": "RETAINED_NON_CANONICAL (not deleted, not merged); additional requirements considered at the next master revision"
+    },
+    "approved_by": "PROJECT_OWNER",
+    "approval_ref": "BK26-APR-20261203-001",
+    "approved_at": "2026-12-03",
+    "evidence": {
+      "comparison": "engine parser diff A vs B (paths 882/884, N-rules 86/87, catalog 11 rows differ incl. G24–G27, adapter rows 20/36; B governance sections not parseable)",
+      "user_answer": "E16: A БАТЛАВ — хамрах хүрээ: BK26 шилжүүлэг — DEF-01: erratum гэж хүлээн авав — approval_ref: BK26-APR-20261203-001. A хувилбарыг BK26 migration-ийн каноник мастер болгон тогтооно. B хувилбарыг устгахгүй, каноник бус хувилбар болгон хадгална. Түүний нэмэлт шаардлагуудыг дараагийн мастер шинэчлэлийн үед авч үзнэ. Компанийн хэмжээнд мастер стандарт батлах шийдвэрийг BK26 pilot migration-ийн үр дүн гарсны дараа гаргана."
+    }
+  }
+}

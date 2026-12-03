@@ -1,0 +1,35 @@
+SOURCE COVERAGE REPORT
+========================================================================
+Generated      : 2026-12-03T05:50:31+00:00
+Source root ID : 1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo
+Root title     : '1. Exploration Stage ' (observed)
+Access method  : DRIVE_CONNECTOR_EXPORT (read-only metadata; no file bytes downloaded; no Drive object changed)
+Scan           : SCAN-BUDUUNKHAD-20261203-INC01 status=FINISHED coverage=COMPLETE failed_folders=0
+
+Accessible folders (excl. excluded root) : 531
+Accessible files                         : 3726
+Known size                               : 16445511032 bytes (15.32 GiB)
+Files with unknown size (native Google)  : 1
+Excluded roots                           : 1 (descendants inspected: 0)
+
+Per top-level branch:
+  1. Geological Data Acquisition                          files= 3667  bytes=16376390497
+  3. Geological Interpretation & Modeling                 files=   55  bytes=63496458
+  7. Project Management                                   files=    2  bytes=4841131
+  Folder Structure                                        files=    1  bytes=2061
+  Folder Structure (3).docx                               files=    1  bytes=780885
+
+Completeness evidence (connector listing):
+  connector records merged       : 4258
+  non-excluded folders           : 531
+  folders with complete listing  : 532 (incl. root)
+  folders without verified listing: 0
+  Method: relevance-ordered multi-page search results were shown to skip/repeat items; every folder was therefore
+  re-listed with single-page (no next token) or deterministically ordered (orderBy modifiedTime) queries and the
+  results reconciled by Drive ID. Shortcuts recorded, never followed. Excluded folder recorded by ID only.
+
+Limitations:
+  * Connector exposes no md5/sha256 checksums -> duplicates are UNVERIFIED; byte verification needs Drive API.
+  * Capabilities reported for the connector session identity (canMoveItemWithinDrive/canEdit false) are not those of
+    a future executing identity; they must be re-verified before approval.
+  * Permissions/inherited access/active-editing risk were not inspected (no permission listing performed).

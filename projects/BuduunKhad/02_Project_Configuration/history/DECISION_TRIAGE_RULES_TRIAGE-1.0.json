@@ -1,0 +1,167 @@
+{
+ "_comment": "Triage of OWNER_DECISION_REGISTER rows into a short owner register. First matching rule wins (id_regex on 'Decision ID', text_regex on 'Proposed decision'). Classes: EVIDENCE_RESOLVED = technical proposal fully backed by source evidence (owner confirms once, as a batch); OWNER_AUTHORIZATION = only the owner can decide; OWNER_INFORMATION = needs a fact only the owner/team has (default while unanswered: HOLD, original preserved in the archive); PROCEDURAL = execution-time step, no decision now. Nothing here approves anything.",
+ "version": "TRIAGE-1.0",
+ "created_on": "2026-12-03",
+ "essential": [
+  {
+   "eid": "E01",
+   "class": "OWNER_AUTHORIZATION",
+   "title_mn": "Төслийн таних мэдээлэл",
+   "question_mn": "Төслийн түлхүүр BUDUUNKHAD, нэр 'Buduun Khad (Бүдүүн хад)', товчлол BK, лиценз XV-023222, кампанит ажлын он 2026-г батлах уу? (Баримтад BKH/BH товчлол бас байна.)",
+   "recommend_mn": "Батлах (баримтад бичигдсэн утгууд). Товчлолыг BK гэж тогтооно.",
+   "default_mn": "Батлахгүй бол бүх хуулбар хаалттай хэвээр."
+  },
+  {
+   "eid": "E02",
+   "class": "EVIDENCE_RESOLVED",
+   "title_mn": "Нотолгоотой техникийн саналуудын багц",
+   "question_mn": "'Нотолгоотой санал' хуудсанд жагсаасан токен, нэршлийн бүлэг, дүрэм, давхардлын дүрэм, багажийн нэрийг нэг дор батлах уу? Мөр бүр эх сурвалжийн нотолгоотой.",
+   "recommend_mn": "Багцаар батлах. Санал нийлэхгүй мөрийг 'User decision' баганад тэмдэглэж хасна.",
+   "default_mn": "Батлахгүй бол холбогдох файл хаалттай (NAMING_HOLD / RULE_NOT_APPROVED)."
+  },
+  {
+   "eid": "E03",
+   "class": "OWNER_AUTHORIZATION",
+   "title_mn": "GDA-аас бусад 2–7 домэйний идэвхтэй бүтэц (D-ARCH-03)",
+   "question_mn": "2–7 домэйн ба root файлуудыг архивлахаас гадна ижил замаар идэвхтэй хуулбар болгон дахин үүсгэх үү (RECREATE_ACTIVE_STRUCTURE), эсвэл зөвхөн архивт үлдээх үү (ARCHIVE_ONLY_NO_ACTIVE)?",
+   "recommend_mn": "RECREATE_ACTIVE_STRUCTURE (анхны шаардлага 'домэйнуудыг хадгалах').",
+   "default_mn": "Шийдэгдэх хүртэл 59 файлын хуулбар хаалттай; эх хувь архивт бүрэн."
+  },
+  {
+   "eid": "E04",
+   "class": "OWNER_AUTHORIZATION",
+   "title_mn": "GEO-001 QField багц: Plan_test.gpkg-ийн аль хувилбар нь эх вэ",
+   "question_mn": "Return/2026.05.25/GEO-001 доторх 6 ижил нэр, хэмжээтэй Plan_test.gpkg агуулгаараа 2 өөр (md5 8699… 2 файл, 7c94… 4 файл). Аль агуулгыг идэвхтэй хуулбарт ашиглах вэ?",
+   "recommend_mn": "Хамгийн сүүлд (2026-05-27T04:23:01Z) байршуулсан 7c94… хувилбар нь 4 хувьтай тул түүнийг сонгохыг санал болгоно; эцсийн сонголт QField багцын эзэнд.",
+   "default_mn": "Шийдэгдэх хүртэл GEO-001 багц (42 файл) бүхэлдээ HOLD; бүх хувь архивт."
+  },
+  {
+   "eid": "E05",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "HRRG эрдэс судлалын үр дүн (5 файл)",
+   "question_mn": "HRRG хүнд эрдсийн концентратын үр дүнг GDA-ийн аль салбарт байршуулах вэ, SUBMISSION_ID нь юу вэ? (MIN26-21 бол гэрчилгээний дугаар, submission биш.)",
+   "recommend_mn": "Лабораторийн илгээлтийн бүртгэлээс SUBMISSION_ID-г өгөх.",
+   "default_mn": "Хариулт өгөх хүртэл HOLD (зөвхөн архив)."
+  },
+  {
+   "eid": "E06",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "Лабораторийн SUBMISSION_ID бүртгэл",
+   "question_mn": "Дээж хүргэлт, лабораторийн илгээлтийн баримтуудад (N030/N035/N036) SUBMISSION_ID-г өгөх үү?",
+   "recommend_mn": "Илгээлтийн бүртгэл (дугаар + огноо + лаборатори)-ийг өгөх.",
+   "default_mn": "Физик нэрээр нь хадгалж, NAMING_HOLD (хуулбар хаалттай) хэвээр."
+  },
+  {
+   "eid": "E07",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "Бүтээгдэхүүний код (PRODUCT_CODE/SCOPE/METHOD) толь",
+   "question_mn": "pXRF ажлын хүснэгт, график, түүхэн газрын зураг, лабораторийн боловсруулалт, судалгааны төлөвлөгөө зэрэгт PRODUCT_CODE/METHOD_CODE толь батлах уу?",
+   "recommend_mn": "Өгөгдлийн менежер толийг баталж өгвөл нэршлийн бүлэг болгон автоматаар хэрэгжүүлнэ.",
+   "default_mn": "NAMING_HOLD хэвээр."
+  },
+  {
+   "eid": "E08",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "Шурфын PIT_ID / LINE_ID бүртгэл",
+   "question_mn": "Шурфын зураг, профайл, уншигдахгүй скан (img20260821_22353249.jpg)-ийн PIT_ID / LINE_ID-г өгөх үү?",
+   "recommend_mn": "Батлагдсан шурфын бүртгэлийг өгөх.",
+   "default_mn": "NAMING_HOLD / HOLD хэвээр."
+  },
+  {
+   "eid": "E09",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "Огнооны зөрчил ба давхар эх багц",
+   "question_mn": "Нэрийн огноо нь хавтасны огноотой зөрчилдсөн QField багцуудын жинхэнэ өдөр, мөн нэг дээжийн 2 фото / регистрт байхгүй RC дээжүүдийн мэдээллийг өгөх үү?",
+   "recommend_mn": "Огноог автоматаар засахгүй; эзэн нь зөв өдрийг баталгаажуулна.",
+   "default_mn": "NAMING_HOLD хэвээр."
+  },
+  {
+   "eid": "E10",
+   "class": "OWNER_INFORMATION",
+   "title_mn": "Эх сурвалж тодорхойгүй зураг/растер",
+   "question_mn": "Тектоник лавлах 2 зургийн хэвлэл/зохиогч/он, r_fused.tif-ийн эх сцен (4 м пиксел, UTM47N, ILWIS 3, KOMPSAT-2 MS-тэй ижил нарийвчлал)-ийг мэдэх үү?",
+   "recommend_mn": "Мэдэхгүй бол зөвхөн архивт үлдээх.",
+   "default_mn": "HOLD (зөвхөн архив)."
+  },
+  {
+   "eid": "E11",
+   "class": "OWNER_AUTHORIZATION",
+   "title_mn": "Гүйцэтгэх акаунт, эрх ба орчин",
+   "question_mn": "Шилжүүлгийг гүйцэтгэх акаунтыг нэрлэж, Shared Drive дээр canAddChildren / canMoveItemWithinDrive / canCopy эрхтэйг баталгаажуулах уу? (Одоогийн connector акаунт: canMove=false, canEdit=false.) Мөн Drive for desktop дээр 260 тэмдэгтээс урт зам гарах тул Windows long paths/богино mount-ыг IT хангах уу (Drive API гүйцэтгэлд нөлөөгүй)?",
+   "recommend_mn": "Content manager эрхтэй тусгай акаунт.",
+   "default_mn": "CAPABILITIES_VERIFIED = FAIL; гүйцэтгэл эхлэхгүй."
+  },
+  {
+   "eid": "E12",
+   "class": "PROCEDURAL",
+   "title_mn": "Огноо, дахин скан, төлөвлөгөөний батлалт",
+   "question_mn": "Дээрх шийдвэрүүдийн дараа: шилжүүлгийн огноог тогтоож, эх сурвалжийг дахин скан хийж, гарсан шинэ төлөвлөгөөний hash-ийг батлана.",
+   "recommend_mn": "Одоо шийдэх шаардлагагүй.",
+   "default_mn": "PRODUCTION_EXECUTION = NOT_AUTHORIZED."
+  }
+ ],
+ "rules": [
+  {
+   "id_regex": "^DEC-ID-",
+   "eid": "E01"
+  },
+  {
+   "id_regex": "^DEC-ARC-03$",
+   "eid": "E03"
+  },
+  {
+   "id_regex": "^DEC-REV-",
+   "text_regex": "same-name/same-size copies with different content",
+   "eid": "E04"
+  },
+  {
+   "id_regex": "^DEC-REV-",
+   "text_regex": "HRRG|mineralogy",
+   "eid": "E05"
+  },
+  {
+   "id_regex": "^DEC-REV-",
+   "text_regex": "Pit line|pit",
+   "eid": "E08"
+  },
+  {
+   "id_regex": "^DEC-REV-",
+   "eid": "E10"
+  },
+  {
+   "id_regex": "^DEC-NAMD-",
+   "text_regex": "SUBMISSION_ID",
+   "eid": "E06"
+  },
+  {
+   "id_regex": "^DEC-NAMD-",
+   "text_regex": "PIT_ID",
+   "eid": "E08"
+  },
+  {
+   "id_regex": "^DEC-NAMD-",
+   "text_regex": "field day|authoritative source package|SAMPLE_ID|DAY\\+|GEOLOGIST_CODE",
+   "eid": "E09"
+  },
+  {
+   "id_regex": "^DEC-NAMD-",
+   "eid": "E07"
+  },
+  {
+   "id_regex": "^DEC-EXE-01$",
+   "eid": "E11"
+  },
+  {
+   "id_regex": "^DEC-(EXE-0[23]|PLAN-)",
+   "eid": "E12"
+  },
+  {
+   "id_regex": "^DEC-PATH-",
+   "eid": "E11"
+  },
+  {
+   "id_regex": "^DEC-(TA|SUB|LAB|PA|NAM|INS|RULE|DUP)-",
+   "eid": "E02"
+  }
+ ]
+}

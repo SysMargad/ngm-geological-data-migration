@@ -1,0 +1,94 @@
+{
+  "config_version": "MIG-CFG-1.1",
+  "project_dir": "projects/BuduunKhad",
+  "database": "data/migration.db",
+  "standards_dir": "standards",
+  "master_file": "standards/Geological_Data_Acquisition_Master_Folder_Standard_v1.1.txt",
+  "generic_classification_rules": "standards/classification_rules.json",
+  "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+  "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json",
+  "connector_pages": [
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+  ],
+  "package_name": "BuduunKhad_Migration_Planning_v2.0",
+  "package_file_prefix_policy": "USE_APPROVED_PROJECT_CODE_ELSE_PROJECT_KEY_CANDIDATE",
+  "gda_root_name": "1. Geological Data Acquisition",
+  "archive_layout": {
+    "archive_root": "99. Archive",
+    "legacy": "01. Legacy Folder Structure",
+    "records": "02. Migration Records",
+    "duplicates": "03. Duplicate Quarantine",
+    "needs_review": "04. Needs Review",
+    "migration_date_token": "[ACTUAL_MIGRATION_DATE]"
+  },
+  "archive_scope": "ROOT_CHILDREN_INTACT",
+  "archive_scope_note": "STRICT_LEGACY_ARCHIVE_PRESERVATION (2026-12-03): every direct child of the source root - the original '1. Geological Data Acquisition' folder included - is relocated intact as ONE object into 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/ (IDs, names, relative paths, parent-child relationships, empty folders, duplicates, native Google objects, shortcuts and the excluded workflow folder preserved; no hierarchy is reconstructed). The new standard structure is built in a NEW active GDA folder. Non-GDA top-level objects follow D-ARCH-02.",
+  "non_gda_policy": "RETAIN_IN_PLACE_REFERENCE_ONLY",
+  "max_execution_batch_actions": 200,
+  "portable_path_max": 240,
+  "component_max_bytes": 180,
+  "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+  "project_workspaces": {
+    "BUDUUNKHAD": {
+      "project_dir": "projects/BuduunKhad",
+      "database": "data/migration.db",
+      "base_config": "config/project_config.json",
+      "connector_pages": [
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+      ],
+      "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+      "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+      "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json"
+    }
+  },
+  "project_workspaces_note": "Batch (PROJECT_LIST) workspaces. Projects not listed here get projects/_BATCH/<KEY>/ and data/projects/<KEY>/migration.db.",
+  "artifact_version": "v02",
+  "_artifact_version_note": "Version suffix of the regenerated deliverables (workbook, dashboard, summaries, manifest workbook); v02 = final pre-migration correction 2026-12-03.",
+  "plan_change_notes": [
+    "Final pre-migration correction 2026-12-03 (config BK-CFG-0.6, everything new is PROPOSED)",
+    "Incremental source refresh SCAN-BUDUUNKHAD-20261203-INC01: 5 files changed after the 2026-12-02 scan (SOURCE_CHANGE_REGISTER.csv)",
+    "Evidence register EVR-PXRF-RC-SAMPLE-DAY (Vanta reading tables) + families NF-12 IP lines, NF-13 RC photos, NF-14/15 satellite scenes",
+    "NF-05/06 event equivalence: a QField return ZIP, its unzipped folder and same-name+size re-deliveries share one logical dataset",
+    "DR-01 checksum register: 20 groups identical, Plan_test.gpkg (GEO-001) content differs -> not merged (GEO-001 bundle on hold), 3 groups >10 MB unverified",
+    "Native Google conversions are no longer members of byte-format bundles (UB123224 Sheets conversion -> archive only, CSV+PDF pair copied)",
+    "Strict legacy archive preservation: the original GDA folder now moves intact (folder ID kept); the archive no longer re-creates a GDA container.",
+    "New gates PRE_ARCHIVE_SNAPSHOT (S0) and ARCHIVE_INTEGRITY (S3, STOP on failure); every active folder/register/copy action depends on it.",
+    "PRE_ARCHIVE_MANIFEST.csv, POST_ARCHIVE_MANIFEST.csv and ARCHIVE_INTEGRITY_STATUS.json added; validator check V26."
+  ],
+  "archive_preservation": {
+    "policy": "STRICT_LEGACY_ARCHIVE_PRESERVATION",
+    "top_level_move": "ROOT_CHILDREN_INTACT",
+    "rename_in_archive": false,
+    "reorganise_in_archive": false,
+    "deduplicate_in_archive": false,
+    "modify_archived_objects": false,
+    "write_app_properties_on_originals": false,
+    "follow_shortcuts": false,
+    "inspect_excluded_folder": false,
+    "pre_archive_manifest": "PRE_ARCHIVE_MANIFEST.csv (planning baseline; live version with API md5 recorded at gate PRE_ARCHIVE_SNAPSHOT)",
+    "post_archive_manifest": "POST_ARCHIVE_MANIFEST.csv (live walk of the dated archive at gate ARCHIVE_INTEGRITY)",
+    "integrity_required_before": [
+      "S4_FOLDER_CREATE",
+      "S5_REGISTER_CREATE",
+      "S6_COPY"
+    ],
+    "on_integrity_fail": "STOP_EXECUTION",
+    "permission_check": "principals/roles and direct grants of every moved object compared before and after relocation"
+  },
+  "config_history": [
+    {
+      "version": "MIG-CFG-1.1",
+      "date": "2026-12-03",
+      "change": "STRICT LEGACY ARCHIVE PRESERVATION: archive_scope GDA_LEGACY_CHILDREN -> ROOT_CHILDREN_INTACT; archive_preservation block; PRE/POST archive manifests and ARCHIVE_INTEGRITY stop gate.",
+      "previous_copy": "config/history/migration_config_MIG-CFG-1.0.json"
+    }
+  ]
+}

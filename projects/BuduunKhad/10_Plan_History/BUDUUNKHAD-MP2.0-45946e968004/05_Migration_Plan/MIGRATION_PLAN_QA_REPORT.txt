@@ -1,0 +1,98 @@
+MIGRATION PLAN QA REPORT
+========================================================================
+Plan version : BUDUUNKHAD-MP2.0-45946e968004
+Plan hash    : 45946e9680047bc0c5d4df0eb2c10bbcc2d07bf8dc3435be7d7ae6603e5a88bc
+Validated at : 2026-12-03T04:52:38+00:00
+Result       : PLAN_VALID (FAIL=0, WARN=1)
+Approval     : NOT_APPROVED  |  PRODUCTION_EXECUTION = NOT_AUTHORIZED
+
+Checks:
+  [PASS          ] V01 Complete accessible inventory coverage
+                   scan coverage=COMPLETE; connector folders without complete listing=0
+  [PASS          ] V02 Exactly one primary disposition per included source
+                   rows=3726 sources=3726 duplicates=0 missing=0 extra=0 invalid=0
+  [PASS          ] V03 Exclusion integrity (opaque subtree, no descendants inventoried)
+                   excluded_roots=1 leaked_files=0 leaked_folders=0 inspected=0
+  [PASS          ] V04 Source and target scope consistency
+                   copy targets outside GDA=0; REFERENCE_ONLY inside GDA=0; non-GDA copies at identical relative path (D-ARCH-03)=59
+  [PASS          ] V05 Target folder existence in planned manifest
+                   templates not in master manifest=0; copies without planned folder=0
+  [PASS          ] V06 Filename compliance (executable names safe; generated names canonical)
+                   unsafe copy names=0; non-canonical planned registers=0
+  [PASS          ] V07 Applicable master naming/classification rule for every copy
+                   copies without valid rule=0
+  [PASS          ] V08 Required entity relationships resolved for copies
+                   copies with unresolved tokens=0
+  [PASS          ] V09 No unresolved placeholders in executable actions
+                   executable with placeholder=0; blocked placeholder actions=1 (all ARCHIVE_DATE_NOT_SET=True)
+  [PASS          ] V10 No destination collisions (NFC+casefold)
+                   colliding action destinations=0; folder key duplicates=0
+  [PASS          ] V11 No unauthorized overwrite/delete operations
+                   forbidden ops=0; overwrite/delete flags=0
+  [PASS          ] V12 No broken required bundle members (bundles copied whole or not at all)
+                   split bundles=0; DR-01 secondaries excluded=75
+  [PASS          ] V13 Valid dependencies
+                   dangling dependencies=0
+  [PASS          ] V14 Valid action ordering (acyclic, stage order, copy after archive gate)
+                   dependency after dependant=0; stage inversions=0; copies not gated=0
+  [PASS          ] V15 Unique idempotency keys
+                   action key duplicates=0; row key duplicates=0
+  [PASS          ] V16 Source metadata consistency (preconditions = inventory)
+                   mismatches=0
+  [WARN          ] V17 Sufficient copy and archive capabilities
+                   actions blocked by unverified capability=3440 (connector identity reports canMove/canEdit=false; verify with executing identity)
+  [PASS          ] V18 Storage estimates present
+                   rows=18; new copy GiB=14.321
+  [PASS          ] V19 Complete traceability (action -> plan row -> source; review reasons)
+                   untraced copy actions=0; review rows without reason=0
+  [PASS          ] V20 Correct reconciliation totals
+                   dispositions=3726 files=3726; GDA files=3667 archived-subtree files=3667; non-GDA files=59 (archived=59, retained=0); mixed non-GDA decision=False
+  [PASS          ] V21 Archive self-recursion prevention
+                   archive under moved branch=0; pre-existing archive folders in source=0; copies sourced from archive outputs=0
+  [PASS          ] V22 Plan hash verification
+                   recorded=45946e9680047bc0… recomputed=45946e9680047bc0…
+  [PASS          ] V23 No action executable without approval
+                   executable actions=0 (expected 0 before approval)
+  [PASS          ] V24 JSON-Schema conformance (plan rows + actions)
+                   3726 rows, 4357 actions, 0 schema errors
+  [PASS          ] V25 Naming consistency (category/action/physical/logical/profile) + logical-name uniqueness
+                   0 consistency errors, 0 non-unique logical names over 2995 B/C copies
+
+Counts:
+{
+  "files": 3726,
+  "folders": 531,
+  "excluded_roots": 1,
+  "actions": 4357,
+  "executable_actions": 0,
+  "dispositions": {
+    "COPY_KEEP_ORIGINAL": 1599,
+    "ARCHIVE_ONLY": 255,
+    "COPY_BUNDLE": 1804,
+    "NEEDS_REVIEW": 51,
+    "COPY_RENAME": 17
+  },
+  "review_status": {
+    "PENDING_INPUT_APPROVAL": 3495,
+    "PENDING_PLAN_APPROVAL": 180,
+    "NEEDS_REVIEW": 51
+  },
+  "target_folders": 826,
+  "skeleton_unresolved_templates": 484
+}
+
+Executable actions are 0 by design: every action carries PLAN_NOT_APPROVED plus input/rule/naming/capability blockers.
+APPROVED_FOR_EXECUTION can only be reached by a user-recorded approval of an immutable snapshot (see README).
+
+READINESS GATES — BUDUUNKHAD-MP2.0-45946e968004
+plan_hash 45946e9680047bc0c5d4df0eb2c10bbcc2d07bf8dc3435be7d7ae6603e5a88bc
+
+PLAN_STRUCTURALLY_VALID    PASS     validation_status=PLAN_VALID; failing checks=none; warnings=1
+NAMING_COMPLIANT           FAIL     GDA copies=3361: A=0 B=17 C=2978 D(hold)=366; X(non-GDA, out of 04A scope)=59; approved A/B/C=0; logical status of A/B/C={'PROPOSED': 2689, 'ALLOCATION_PROPOSED': 306}; consistency errors=0. Syntactic safety alone is not compliance.
+CONFIGURATION_RESOLVED     FAIL     64 unapproved configuration items ({'PROJECT_IDENTITY': 5, 'TOKEN_ASSIGNMENT': 37, 'PATH_ALIAS': 2, 'NAMING_FAMILY': 15, 'POLICY': 2, 'ARCHIVE_DECISION': 1, 'LABORATORY': 2}); 3401 copies depend on candidate tokens; 3420 copies use unapproved classification rules
+BUNDLE_VALIDATED           FAIL     143 bundles copied whole; structural problems=36; project link check 2026-12-03: 100 QGIS/QField projects, links preserved=2022, broken by migration=0, already broken in source=270, machine-dependent=35; live open tests=6 ({'OPENED_WITH_INVALID_LAYERS': 4, 'OPENABLE_ALL_LAYERS_VALID': 2}); 94 projects checked statically only
+CAPABILITIES_VERIFIED      FAIL     executor identity configured=False; 3440 actions carry CAPABILITY_UNVERIFIED; connector observation (not executor): source_root: canAddChildren=True canMoveItemWithinDrive=False canEdit=False canCopy=NOT_REPORTED; gda_branch: canAddChildren=True canMoveItemWithinDrive=False canEdit=False canCopy=NOT_REPORTED; source drift: Incremental refresh (modifiedTime/createdTime > previous scan, read-only search): 5 files changed (content), 0 new, 1 trashed object outside the inventory. Deletions/moves out of the tree are not detectable incrementally; a full re-scan is required immediately before an approved snapshot. Register: 06_Review_and_Approval/PRE_EXECUTION_VALIDATION/SOURCE_CHANGE_REGISTER.csv
+READY_FOR_APPROVAL         FALSE    Not ready: NAMING_COMPLIANT, CONFIGURATION_RESOLVED, BUNDLE_VALIDATED, CAPABILITIES_VERIFIED
+APPROVED_FOR_EXECUTION     FALSE    No approved execution snapshot exists; approval is given only by the project owner (approve-snapshot), never by this system.
+
+PRODUCTION_EXECUTION = NOT_AUTHORIZED   AI_DURING_EXECUTION = FALSE

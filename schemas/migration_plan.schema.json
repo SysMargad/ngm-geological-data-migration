@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/migration_plan.schema.json",
+  "title": "FILE_MIGRATION_PLAN row",
+  "type": "object",
+  "required": [
+    "migration_id",
+    "source_file_id",
+    "source_parent_id",
+    "source_file_url",
+    "original_path",
+    "original_filename",
+    "source_mime_type",
+    "source_size_bytes",
+    "source_checksum",
+    "checksum_type",
+    "checksum_status",
+    "source_modified_time",
+    "source_version",
+    "project_code",
+    "campaign_year",
+    "area_code",
+    "entity_id",
+    "dataset_id",
+    "target_domain",
+    "target_lifecycle",
+    "target_folder_path",
+    "target_folder_plan_id",
+    "proposed_physical_filename",
+    "controlled_logical_filename",
+    "catalog_id",
+    "naming_rule_id",
+    "source_profile",
+    "classification_rule_id",
+    "classification_method",
+    "evidence_ref",
+    "confidence",
+    "bundle_id",
+    "duplicate_status",
+    "migration_action",
+    "review_status",
+    "approval_status",
+    "approval_ref",
+    "execution_batch_id",
+    "dependency_ids",
+    "idempotency_key",
+    "reason"
+  ],
+  "properties": {
+    "migration_id": {
+      "type": "string",
+      "pattern": "^MIG-[0-9A-F]{16}$"
+    },
+    "source_file_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "migration_action": {
+      "enum": [
+        "COPY_RENAME",
+        "COPY_KEEP_ORIGINAL",
+        "COPY_BUNDLE",
+        "REFERENCE_ONLY",
+        "ARCHIVE_ONLY",
+        "EXCLUDE",
+        "NEEDS_REVIEW"
+      ]
+    },
+    "approval_status": {
+      "enum": [
+        "NOT_APPROVED",
+        "APPROVED"
+      ]
+    },
+    "executable": {
+      "enum": [
+        "FALSE",
+        "TRUE"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "PENDING_INPUT_APPROVAL",
+        "PENDING_PLAN_APPROVAL",
+        "NEEDS_REVIEW",
+        "PENDING_DECISION_D-ARCH-02",
+        "APPROVED"
+      ]
+    },
+    "idempotency_key": {
+      "type": "string",
+      "pattern": "^IDK-[0-9A-F]{24}$"
+    }
+  }
+}

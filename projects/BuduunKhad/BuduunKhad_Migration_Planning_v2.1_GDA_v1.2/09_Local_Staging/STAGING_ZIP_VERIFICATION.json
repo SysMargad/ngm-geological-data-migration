@@ -1,0 +1,19 @@
+{
+  "zip": "BK26_GDA_Ready_Package_APPROVED_CODE.zip",
+  "crc_ok": true,
+  "entries": 838,
+  "files": 427,
+  "folders": 411,
+  "missing": [],
+  "unexpected": [],
+  "hash_mismatch": [],
+  "scripts_in_zip": [],
+  "placeholder_entries": [],
+  "sha256": "f0837d1ecb23fa69ae22be3bb6c2d072684451f014cc3925a581336f0e9b2128",
+  "status": "PASS",
+  "tree_matches_entries": true,
+  "skeleton_folders": 398,
+  "mandatory_registers": 92,
+  "schema_templates": 314,
+  "label": "APPROVED_CODE"
+}

@@ -1,0 +1,72 @@
+{
+  "plan_version": "BUDUUNKHAD-MP2.0-34162afafb0e",
+  "plan_hash": "34162afafb0eab11eb03f8d8d70a1f11724ec20833352a3109536766280b35b4",
+  "artifact_version": "v02",
+  "generated_at": "2026-12-03T05:50:31+00:00",
+  "folders": {
+    "target_folder_records": 826,
+    "existing_anchors_not_created": 1,
+    "new_target_folders": 825,
+    "archive_structure_folders": 5,
+    "active_skeleton_folders": 820,
+    "non_gda_recreated_folders": 52,
+    "create_folder_actions": 826,
+    "create_folder_actions_S1_archive": 6,
+    "create_folder_actions_S4_skeleton": 820,
+    "dated_archive_containers_outside_target_list": 1
+  },
+  "actions": {
+    "verify_gate": 7,
+    "create_folder": 826,
+    "move_file": 9,
+    "create_file": 87,
+    "copy_file": 3420
+  },
+  "actions_total": 4349,
+  "executable_actions": 0,
+  "dispositions": {
+    "COPY_KEEP_ORIGINAL": 1599,
+    "ARCHIVE_ONLY": 255,
+    "COPY_BUNDLE": 1804,
+    "NEEDS_REVIEW": 51,
+    "COPY_RENAME": 17
+  },
+  "copy_rename_files": 17,
+  "naming_categories_of_copies": {
+    "C": 2978,
+    "D": 366,
+    "B": 17,
+    "X": 59
+  },
+  "non_gda_active_copies": 59,
+  "d_arch_03": {
+    "value": "RECREATE_ACTIVE_STRUCTURE",
+    "approval_status": "PROPOSED"
+  },
+  "catalog": {
+    "total": 309,
+    "by_class": {
+      "M": 128,
+      "S": 123,
+      "C": 58
+    },
+    "mandatory_total": 128,
+    "mandatory_planned_pending_approval": 36,
+    "mandatory_planned_blocked_candidate_tokens": 51,
+    "mandatory_not_instantiated": 41,
+    "not_instantiated_by_missing_token": {
+      "SURVEY_ID": 11,
+      "INSTRUMENT_FOLDER": 2,
+      "INSTRUMENT_FOLDER,SURVEY_ID": 2,
+      "SESSION_ID": 3,
+      "TR_ID": 8,
+      "LINE_ID,PIT_ID": 7,
+      "LINE_ID": 1,
+      "HOLE_ID": 7
+    }
+  },
+  "duplicate_resolution": {
+    "SECONDARY_OF": 75,
+    "PRIMARY": 23
+  }
+}

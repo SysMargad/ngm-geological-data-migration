@@ -1,0 +1,23 @@
+{
+  "plan_version": "BUDUUNKHAD-MP2.0-c1ebfd8f5528",
+  "plan_hash": "c1ebfd8f55285a5cf24fdf6d196c6b9e90ef45a9a26deabc5e7fe0b11cd2e4b3",
+  "hash_algorithm": "SHA-256",
+  "hash_scope": "canonical JSON of {actions sorted by action_id, source_preconditions sorted by source_id, policy}",
+  "policy_hash": "333559380ef078474658532b5a84b132ef93f3c938c385b216dadf90dd89f253",
+  "actions": 4055,
+  "executable_actions": 0,
+  "approval_state": "NOT_APPROVED",
+  "production_execution": "NOT_AUTHORIZED",
+  "artifact_sha256": {
+    "MIGRATION_ACTIONS.jsonl": "7d3fca4173f6c91466ab3087b1f0cde2f0c364ad5a9d64691962bce833c44cec",
+    "FILE_MIGRATION_PLAN.csv": "f3f59a09b4d5cccdb3767f9cf5618efca8d15915acd947481130a34997c33281",
+    "PRE_ARCHIVE_MANIFEST.csv": "cfecfa5d488c16ca0addfb2a6bc3dbc3465a5850992d63340caecfc80c085269"
+  },
+  "archive_preservation": {
+    "policy": "STRICT_LEGACY_ARCHIVE_PRESERVATION",
+    "scope": "ROOT_CHILDREN_INTACT",
+    "baseline_sha256": "bc2612a3a29a89fc4bd8bd62ec778730e5de2afaf3bc3dac87475551846167e1",
+    "baseline_objects": 4259
+  },
+  "generated_at": "2026-12-03T08:48:55+00:00"
+}

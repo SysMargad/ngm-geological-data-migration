@@ -1,0 +1,3812 @@
+{
+  "rules_version": "BK-1.2",
+  "scope": "project:BuduunKhad",
+  "rules": [
+    {
+      "rule_id": "BK-SCOPE-001",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 40,
+      "domain": "NON_GDA",
+      "description": "Exploration Stage domains 2–7 keep their existing structure (not forced into GDA).",
+      "conditions": {
+        "path_regex": "^(2\\. Geological Data Management|3\\. Geological Interpretation & Modeling|4\\. Resource Definition|5\\. Metallurgy - Geotech - Hydro|6\\. Exploration Reporting|7\\. Project Management)/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "NON_GDA_RETAIN_IN_PLACE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "REFERENCE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Retained in place in its non-GDA domain; decision D-ARCH-02 on archive snapshot pending.",
+      "approval_status": "APPROVED",
+      "source_reference": "Prompt §05",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-SCOPE-002",
+      "version": "1.0",
+      "tier": 1,
+      "priority": 41,
+      "domain": "NON_GDA",
+      "description": "Loose files at the Exploration Stage root.",
+      "conditions": {
+        "depth_eq": 1
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "NON_GDA_RETAIN_IN_PLACE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "REFERENCE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Root-level project document retained in place; owner decision required.",
+      "approval_status": "APPROVED",
+      "source_reference": "Prompt §05",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 100,
+      "domain": "1",
+      "description": "Licence boundary source.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/01_License_boundary/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.1 Project Spatial Reference/Licence & Project Boundaries",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N006",
+        "catalog_id": null,
+        "source_profile": "P07/P03",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-010",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (02_Regional_Geology_1_200K).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/02_Regional_Geology_1_200K/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-011",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (03_Detialed_Geology_1_50K).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/03_Detialed_Geology_1_50K/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-012",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (04_Mineral_Occurrences_and_Resources).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/04_Mineral_Occurrences_and_Resources/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-013",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (05_Regional_Metallogeny).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/05_Regional_Metallogeny/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-014",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (06_Geochemistry_and_Heavy_Mineral_Sampling).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/06_Geochemistry_and_Heavy_Mineral_Sampling/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-015",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (07_Metallogeny_and_Prospectivity).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/07_Metallogeny_and_Prospectivity/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-016",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (08_Field_Observation_and_Routes).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/08_Field_Observation_and_Routes/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-017",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 110,
+      "domain": "1",
+      "description": "Historical/legacy source materials (11_Tectonic_and_Terrane_Framework).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/11_Tectonic_and_Terrane_Framework/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "HIST_SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N012",
+        "catalog_id": null,
+        "source_profile": "P03/P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved HIST_SURVEY_ID register entry (SP07) per historical source.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 120,
+      "domain": "2",
+      "description": "Satellite source scenes (9.1 Aster raw data).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9.1 Aster raw data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved remote-sensing SURVEY_ID and area scope; vendor names preserved (P01).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N014",
+              "catalog_id": null,
+              "source_profile": "P01",
+              "token_hints": {}
+            }
+          },
+          "reason": "Raw scene files go to the SURVEY_ID source-scene subfolder."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-002",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 120,
+      "domain": "2",
+      "description": "Satellite source scenes (9.2 Sentinal-2 data).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9.2 Sentinal-2 data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved remote-sensing SURVEY_ID and area scope; vendor names preserved (P01).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N014",
+              "catalog_id": null,
+              "source_profile": "P01",
+              "token_hints": {}
+            }
+          },
+          "reason": "Sentinel-2 SAFE product -> source scene subfolder."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 120,
+      "domain": "2",
+      "description": "Satellite source scenes (9.3 Google Maps Imagery).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9.3 Google Maps Imagery/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.4 Google Earth Reference Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved remote-sensing SURVEY_ID and area scope; vendor names preserved (P01).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.4 Google Earth Reference Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N014",
+              "catalog_id": null,
+              "source_profile": "P01",
+              "token_hints": {}
+            }
+          },
+          "reason": "Google basemap rasters -> source scene subfolder."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-004",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 120,
+      "domain": "2",
+      "description": "Satellite source scenes (9.4 Kompsat2).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9.4 Kompsat2/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved remote-sensing SURVEY_ID and area scope; vendor names preserved (P01).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N014",
+              "catalog_id": null,
+              "source_profile": "P01",
+              "token_hints": {}
+            }
+          },
+          "reason": "KOMPSAT-2 MSC L1G bundle -> source scene subfolder."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-010",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 125,
+      "domain": "2",
+      "description": "DEM/topography products – sensor not verified.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/10_DEM_Topography_and_Terrain/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "SENSOR_VERIFICATION",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N016",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Prompt §13: DEM routes only to a verified sensor-specific branch or approved geospatial reference home.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-RAW-030",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 130,
+      "domain": "1",
+      "description": "Licence data-room package (mixed content).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0. Raw Data/XV023222_L23222_Buduunkhad_Exploration_DataRoom_v01/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "GOVERNANCE",
+        "folder_template": "0. Data Governance & Control/0.3 Dataset Manifest & Inventory",
+        "preserve_subpath_from": "1. Geological Data Acquisition/0. Raw Data/",
+        "naming_rule_id": "N084",
+        "catalog_id": null,
+        "source_profile": "P08",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/02. Original Digital Data",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N084",
+              "catalog_id": null,
+              "source_profile": "P08",
+              "token_hints": {}
+            }
+          },
+          "reason": "Data-room package = registers, file-content explanations and methodology describing the 79 raw inputs (content read) -> dataset inventory."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PRC-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 140,
+      "domain": "2",
+      "description": "ASTER project raw copy inside processing project.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0.1. Processed data/ASTER_Project/01_raw/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/02. Corrections & Processing",
+        "preserve_subpath_from": "1. Geological Data Acquisition/0.1. Processed data/ASTER_Project/",
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Possible duplicate of 0. Raw Data/9.1; requires survey ID and duplicate review.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N014",
+              "catalog_id": null,
+              "source_profile": "P01",
+              "token_hints": {}
+            }
+          },
+          "reason": "ASTER_Project is one detected bundle; its 01_raw granule copy and QA-QC report stay inside the project structure under processing."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PRC-002",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 141,
+      "domain": "2",
+      "description": "ASTER processing products.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0.1. Processed data/ASTER_Project/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/02. Corrections & Processing",
+        "preserve_subpath_from": "1. Geological Data Acquisition/0.1. Processed data/ASTER_Project/",
+        "naming_rule_id": "N016",
+        "catalog_id": null,
+        "source_profile": "P03",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved ASTER SURVEY_ID and area scope.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "PROCESSING",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": "1. Geological Data Acquisition/0.1. Processed data/ASTER_Project/",
+              "naming_rule_id": "N016",
+              "catalog_id": null,
+              "source_profile": "P03",
+              "token_hints": {}
+            }
+          },
+          "reason": "ASTER_Project subfolders (bands, composites, indices, threshold, layouts, interpretation, QGIS package) preserved under the processing folder."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PRC-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 142,
+      "domain": "2",
+      "description": "KOMPSAT-2 processed products.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/0.1. Processed data/09_Remote_Sensing_and_Satellite_Imagery/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N016",
+        "catalog_id": null,
+        "source_profile": "P03",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Requires approved SURVEY_ID and area scope.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "PROCESSING",
+              "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N016",
+              "catalog_id": null,
+              "source_profile": "P03",
+              "token_hints": {}
+            }
+          },
+          "reason": "KOMPSAT-2 derived rasters (ferric index, redness index, pan-sharpened RGB)."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 200,
+      "domain": "3",
+      "description": "QField raw return packages (BK26_Qfield_Raw_data).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/BK26_Qfield_Raw_data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "DATE"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/02. Field Returns/[AREA_FOLDER]/[DATE]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/BK26_Qfield_Raw_data/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Field returns are stored per approved AREA_FOLDER/DATE (master §07).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-002",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 201,
+      "domain": "3",
+      "description": "Daily route/point plans (QField deployment).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Plan/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Plan/",
+        "naming_rule_id": "N024",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-003",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 210,
+      "domain": "3",
+      "description": "Daily route/point QField returns.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "DATE"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/02. Field Returns/[AREA_FOLDER]/[DATE]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Field returns are stored per approved AREA_FOLDER/DATE (master §07).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-004",
+      "version": "1.0",
+      "tier": 4,
+      "priority": 205,
+      "domain": "3",
+      "description": "Consolidated QField QA master package (derived processing outputs).",
+      "conditions": {
+        "path_regex": "/XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_\\d{8}/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "3. Field Geology & Surface Sampling/02. Processing & QA／QC/01. QField Data Intake & QA／QC/[YEAR]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.06.09/",
+        "naming_rule_id": "N031",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_BUNDLE",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-005",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 206,
+      "domain": "8",
+      "description": "Pit (shurf) QField returns and pit field-data archive package.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/20260607 shurfs/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/03. Shared QField Returns/[PROJECT_CODE]_QField",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/20260607 shurfs/",
+        "naming_rule_id": "N060",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/03. Shared QField Returns",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N060",
+              "catalog_id": null,
+              "source_profile": "P02",
+              "token_hints": {}
+            }
+          },
+          "reason": "Pit (shurf) QField returns and the 2026-06-08 archive package are shared pit field data (no per-pit split in the source)."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-006",
+      "version": "1.0",
+      "tier": 4,
+      "priority": 207,
+      "domain": "3",
+      "description": "AI/report prompt text files (tooling, not geological data).",
+      "conditions": {
+        "path_regex": "(?i)/(Promt|10_Prompts_Used)/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Prompt/tooling text: preserved in archive; not a geological dataset (master §04A.6 example).",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-MS-010",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 220,
+      "domain": "3",
+      "description": "Field geological daily reports.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_Weekly_Field_Reports/Field_Geological_Daily_Reports/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N029",
+        "catalog_id": null,
+        "source_profile": "P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-011",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 221,
+      "domain": "3",
+      "description": "Field pXRF and AI processing maps (field-team working products).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_Weekly_Field_Reports/Field_VanTa_XRF_&_AI_proccessing_maps/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N033",
+        "catalog_id": null,
+        "source_profile": "P06",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-MS-012",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 222,
+      "domain": "3",
+      "description": "Daily/weekly field reports (folder root).",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_Weekly_Field_Reports/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N029",
+        "catalog_id": null,
+        "source_profile": "P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-020",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 230,
+      "domain": "3",
+      "description": "Sample transport/custody evidence.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Sampling/XV023222_Buduunkhad_Sample_Transport_Movement/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody/Supporting Custody Documents",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Sampling/XV023222_Buduunkhad_Sample_Transport_Movement/",
+        "naming_rule_id": "N030",
+        "catalog_id": null,
+        "source_profile": "P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-021",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 231,
+      "domain": "3",
+      "description": "Sampling folder root files.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Sampling/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N030",
+        "catalog_id": null,
+        "source_profile": "P07",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PX-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 240,
+      "domain": "3",
+      "description": "Vanta pXRF instrument CSV exports (chemistry-<serial>-<datetime>.csv).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/RawData_Bk26_vantaXRF/"
+        ],
+        "name_regex": "^chemistry-\\d+-\\d{4}-\\d{2}-\\d{2}-\\d{2}-\\d{2}-\\d{2}\\.csv$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/05. Field pXRF Data/01. Instrument Exports",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/RawData_Bk26_vantaXRF/",
+        "naming_rule_id": "N032",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PX-002",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 241,
+      "domain": "3",
+      "description": "pXRF CRM QA/QC workbooks.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/RawData_Bk26_vantaXRF/Olympus Vanta M portable X-ray_QA_QC/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "3. Field Geology & Surface Sampling/02. Processing & QA／QC/05. pXRF QA／QC & Validation/[YEAR]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N033",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PX-003",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 242,
+      "domain": "3",
+      "description": "Sample/RC photos taken with pXRF readings.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/pXRF_FieldReadings/.*/(Photo|RC_Photo)/",
+        "ext_in": [
+          "jpg",
+          "jpeg",
+          "png",
+          "heic"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/04. Sample Photo Library",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/",
+        "naming_rule_id": "N028",
+        "catalog_id": null,
+        "source_profile": "P06",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PX-004",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 243,
+      "domain": "3",
+      "description": "pXRF compiled measurement logs (xlsx).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/"
+        ],
+        "ext_in": [
+          "xlsx",
+          "xls",
+          "csv"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/05. Field pXRF Data/02. Measurement Log",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/",
+        "naming_rule_id": "N033",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-QG-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 250,
+      "domain": "3",
+      "description": "QGIS/QField brief package (deployment).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/QGIS_QField/QGIS brief package/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_BUNDLE",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_BUNDLE",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+              "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/QGIS_QField/",
+              "naming_rule_id": "N025",
+              "catalog_id": null,
+              "source_profile": "P02",
+              "token_hints": {}
+            }
+          },
+          "reason": "QGIS_QField is detected as one bundle (285 members); split targets caused BUNDLE_SPLIT_RISK. Whole folder kept together under Field Plans with its structure."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-QG-002",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 251,
+      "domain": "0",
+      "description": "QField form templates (controlled templates).",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/QGIS_QField/(Field_generic_template|Qfield_new_template_v2|Qfield_template_v\\d+)/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_BUNDLE",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_BUNDLE",
+            "target": {
+              "lifecycle": "GOVERNANCE",
+              "folder_template": "0. Data Governance & Control/0.6 SOPs & Controlled Templates/03. Controlled Templates",
+              "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/QGIS_QField/",
+              "naming_rule_id": "N002",
+              "catalog_id": null,
+              "source_profile": "P02",
+              "token_hints": {}
+            }
+          },
+          "reason": "QGIS_QField is detected as one bundle (285 members); split targets caused BUNDLE_SPLIT_RISK. Whole folder kept together under Field Plans with its structure."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-QG-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 252,
+      "domain": "8",
+      "description": "Pit (shurf) QField template.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/QGIS_QField/Qfield_shurf_template/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_BUNDLE",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_BUNDLE",
+            "target": {
+              "lifecycle": "GOVERNANCE",
+              "folder_template": "8. Pitting/02. Processing & QA／QC/00. SOP, Methodology & Templates/04. Templates",
+              "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/QGIS_QField/",
+              "naming_rule_id": "N002",
+              "catalog_id": null,
+              "source_profile": "P02",
+              "token_hints": {}
+            }
+          },
+          "reason": "QGIS_QField is detected as one bundle (285 members); split targets caused BUNDLE_SPLIT_RISK. Whole folder kept together under Field Plans with its structure."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-QG-004",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 253,
+      "domain": "3",
+      "description": "QGIS_QField folder root files.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/QGIS_QField/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/",
+        "naming_rule_id": "N025",
+        "catalog_id": null,
+        "source_profile": "P02",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_BUNDLE",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N025",
+              "catalog_id": null,
+              "source_profile": "P02",
+              "token_hints": {}
+            }
+          },
+          "reason": "QGIS_QField is detected as one bundle (285 members); split targets caused BUNDLE_SPLIT_RISK. Whole folder kept together under Field Plans with its structure."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-030",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 260,
+      "domain": "3",
+      "description": "'Buduunhad' folder – unknown content family.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/1. Mapping & Sampling/Buduunhad/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/",
+        "naming_rule_id": "N031",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/04. Other Field Working Products",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N031",
+              "catalog_id": null,
+              "source_profile": null,
+              "token_hints": {}
+            }
+          },
+          "reason": "Buduunhad folder = master QGIS/QField project for field mapping: planned routes GEO01-04, camp sites, licence boundary, KOMPSAT basemap."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-031",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 261,
+      "domain": "3",
+      "description": "Mapping & Sampling root files.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Mixed root files: classify individually by content.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-GP-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 300,
+      "domain": "5",
+      "description": "IP survey planning.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/0. Planning/IP planning/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "INSTRUMENT_FOLDER",
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N040",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "IP instrument folder, area scope and survey ID not approved.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N040",
+              "catalog_id": null,
+              "source_profile": "P04",
+              "token_hints": {}
+            }
+          },
+          "reason": "IP survey plans, maps and planned-line GeoPackages -> survey plan & readiness."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GP-002",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 301,
+      "domain": "5",
+      "description": "MagArrow survey planning.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/0. Planning/magarrow planning/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "5. Geophysics/5.1 Magnetics/5.1.1 MagArrow II/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness",
+        "preserve_subpath_from": "1. Geological Data Acquisition/2. Geophysics/0. Planning/magarrow planning/",
+        "naming_rule_id": "N040",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "MagArrow survey IDs (BKH-MAG-01..03 planned, draft) not approved.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "5. Geophysics/5.1 Magnetics/5.1.1 MagArrow II/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N040",
+              "catalog_id": null,
+              "source_profile": "P04",
+              "token_hints": {}
+            }
+          },
+          "reason": "MagArrow survey planning (report, flight area, flight plan, maps, archive) for BKH-MAG; subfolders preserved."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GP-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 302,
+      "domain": "5",
+      "description": "IP raw line data (BT-1A/BT-1B).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/1. Raw_Data/IP/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "INSTRUMENT_FOLDER",
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Positioning & Field Logs",
+        "preserve_subpath_from": "1. Geological Data Acquisition/2. Geophysics/1. Raw_Data/IP/",
+        "naming_rule_id": "N041",
+        "catalog_id": null,
+        "source_profile": "P04",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "IP instrument folder, area scope and survey ID not approved.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": "1. Geological Data Acquisition/2. Geophysics/1. Raw_Data/IP/",
+              "naming_rule_id": "N041",
+              "catalog_id": null,
+              "source_profile": "P04",
+              "token_hints": {}
+            }
+          },
+          "reason": "IP raw files are electrode topography/position tables per line (content read) -> positioning & field logs; line folders preserved."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GP-004",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 303,
+      "domain": "5",
+      "description": "IP processed data.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/2. Processed_Data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "INSTRUMENT_FOLDER",
+        "AREA_FOLDER",
+        "SURVEY_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N044",
+        "catalog_id": null,
+        "source_profile": "P03",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "IP instrument folder, area scope and survey ID not approved.",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "PROCESSING",
+              "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N044",
+              "catalog_id": null,
+              "source_profile": "P03",
+              "token_hints": {}
+            }
+          },
+          "reason": "2. Processed_Data holds the geophysics planning QGIS project and planned lines v8 (planning, not processed data)."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GP-005",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 304,
+      "domain": "5",
+      "description": "Geophysics deliverables (3D viewers) – release not approved.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/3. Deliverables/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Gridding & Interpretation",
+        "preserve_subpath_from": "1. Geological Data Acquisition/2. Geophysics/3. Deliverables/",
+        "naming_rule_id": "N044",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "VALIDATED",
+              "folder_template": "5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/03. Validated Data & Deliverables/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N044",
+              "catalog_id": null,
+              "source_profile": null,
+              "token_hints": {}
+            }
+          },
+          "reason": "IP 3D viewer outputs are interpretation products without an approved release -> processing/interpretation, not Validated."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 400,
+      "domain": "4",
+      "description": "SGS laboratory results/certificates.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/3. Geochemistry/1. Raw_Data/SGS_Lab_result/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "LAB_FOLDER",
+        "SUBMISSION_ID"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N037",
+        "catalog_id": null,
+        "source_profile": "P05",
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Certificates require approved LAB_FOLDER and SUBMISSION_ID (UB job no. is not a submission ID).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-002",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 401,
+      "domain": "4",
+      "description": "Rock geochemistry raw data – lab/source unverified.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/3. Geochemistry/1. Raw_Data/Rock geochemistry/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N037",
+        "catalog_id": null,
+        "source_profile": "P05",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Laboratory and submission not identified.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-GC-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 402,
+      "domain": "4",
+      "description": "Geochemistry processed data.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/3. Geochemistry/2. Processed_Data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "LAB_FOLDER"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/03. Analytical Data Processing/[YEAR]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/3. Geochemistry/2. Processed_Data/",
+        "naming_rule_id": "N038",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "PROCESSING",
+              "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/03. Analytical Data Processing/[YEAR]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N038",
+              "catalog_id": null,
+              "source_profile": null,
+              "token_hints": {}
+            }
+          },
+          "reason": "Processed rock geochemistry tables/GIS built from SGS results (UB123381 merge); subfolder kept to avoid same-name collisions of identical copies."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-004",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 403,
+      "domain": "4",
+      "description": "Geochemistry deliverables – release not approved.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/3. Geochemistry/3. Deliverables/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/04. Validation Workspace/[YEAR]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/3. Geochemistry/3. Deliverables/",
+        "naming_rule_id": "N039",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "VALIDATED",
+              "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/04. Validation Workspace/[YEAR]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N039",
+              "catalog_id": null,
+              "source_profile": null,
+              "token_hints": {}
+            }
+          },
+          "reason": "Deliverables are SGS-based QA/QC reports, processed tables and maps without an approved release -> Validation Workspace (not Validated)."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-005",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 404,
+      "domain": "4",
+      "description": "Laboratory recommendations (assay selection & submission planning).",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/(Rock_chip|Soil)/Lab Recommendation/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/01. Assay Selection & Submission Planning/[YEAR]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/3. Geochemistry/",
+        "naming_rule_id": "N035",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-006",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 405,
+      "domain": "6",
+      "description": "External mineralogy/petrography lab reports.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/3. Geochemistry/3.1 Mineralogy_Petrography/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N050",
+        "catalog_id": null,
+        "source_profile": "P05",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "HRRG concentrate mineralogy: home branch and SUBMISSION_ID need owner decision (certificate MIN26-21 is not a submission id).",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": null,
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N050",
+              "catalog_id": null,
+              "source_profile": "P05",
+              "token_hints": {}
+            }
+          },
+          "reason": "Heavy-mineral concentrate mineralogy (HRRG, MIN26-21 and 2026-08-17 results). No master branch fits an external concentrate lab and no submission id is stated."
+        }
+      ]
+    },
+    {
+      "rule_id": "BK-GC-007",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 406,
+      "domain": "4",
+      "description": "Geochemistry root files.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/02. QA／QC Review — CRM, Blank & Duplicate/[YEAR]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N038",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": null,
+              "catalog_id": null,
+              "source_profile": null,
+              "token_hints": {}
+            }
+          },
+          "reason": "BH_RockChip_QAQC_Samples_2026.xlsx = register of QA/QC insert samples (CRM/blank/duplicate) for the SGS rock-chip batches."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-HSE-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 500,
+      "domain": "NON_GDA",
+      "description": "HSE & ESG operations records.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/6. HSE & ESG Operations/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": null,
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "No GDA/HSE production branch exists; ownership decision required (prompt §13: do not invent a branch).",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-LAB-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 600,
+      "domain": "4",
+      "description": "Laboratory result files (rock chip / soil).",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/7\\. Laboratory/(Rock chip samples|Soil geochemistry)/Lab results/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N037",
+        "catalog_id": null,
+        "source_profile": "P05",
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Duplicate/superseded laboratory copy; authoritative copy comes from SGS_Lab_result.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "COPY_KEEP_ORIGINAL",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N037",
+              "catalog_id": null,
+              "source_profile": "P05",
+              "token_hints": {
+                "LAB_FOLDER": "SGS"
+              }
+            }
+          },
+          "reason": "7. Laboratory/*/Lab results hold the same SGS files as 3. Geochemistry/1. Raw_Data/SGS_Lab_result (same names and byte sizes); UB123243 here is the older 26-Jun report without ore-grade Cu (superseded)."
+        }
+      ]
+    },
+    {
+      "rule_id": "BK-LAB-002",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 601,
+      "domain": "4",
+      "description": "Laboratory submission records.",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/7\\. Laboratory/(Rock chip samples|Soil geochemistry)/[^/]+$"
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "LAB_FOLDER"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/02. Laboratory Submission Packages/[LAB_FOLDER]/[YEAR]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N036",
+        "catalog_id": null,
+        "source_profile": "P07",
+        "token_hints": {
+          "LAB_FOLDER": "SGS"
+        }
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "Lab results folder evidence: SGS UB job numbers (ENTITY_EVIDENCE F041).",
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-LAB-003",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 602,
+      "domain": "6",
+      "description": "Mineralogy laboratory files.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/7. Laboratory/Mineralogy/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N050",
+        "catalog_id": null,
+        "source_profile": "P05",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "HRRG concentrate mineralogy: home branch and SUBMISSION_ID need owner decision (certificate MIN26-21 is not a submission id).",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": null,
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N050",
+              "catalog_id": null,
+              "source_profile": "P05",
+              "token_hints": {}
+            }
+          },
+          "reason": "Heavy-mineral concentrate mineralogy (HRRG, MIN26-21 and 2026-08-17 results). No master branch fits an external concentrate lab and no submission id is stated."
+        }
+      ]
+    },
+    {
+      "rule_id": "BK-PIT-001",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 700,
+      "domain": "8",
+      "description": "Pit field photos/data – pit IDs not approved.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/8.Pit/Field data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/99. Needs Review",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N062",
+        "catalog_id": null,
+        "source_profile": "P06",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Pit line not legible on the scan; LINE_ID not assigned.",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "RAW",
+              "folder_template": "8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/99. Needs Review",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N062",
+              "catalog_id": null,
+              "source_profile": "P06",
+              "token_hints": {}
+            }
+          },
+          "reason": "Remaining scan img20260821_22353249.jpg is unreadable by OCR; pit line not confirmed (likely L4)."
+        }
+      ]
+    },
+    {
+      "rule_id": "BK-PIT-002",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 701,
+      "domain": "8",
+      "description": "Pit processed data – pit IDs not approved.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/8.Pit/Processed data/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "8. Pitting/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]",
+        "preserve_subpath_from": "1. Geological Data Acquisition/8.Pit/Processed data/",
+        "naming_rule_id": "N065",
+        "catalog_id": null,
+        "source_profile": "P03",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "N/A",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13",
+      "change_history": [
+        {
+          "from_version": "1.0",
+          "changed_on": "2026-12-02",
+          "change_ref": "REVIEW_RESOLUTION_2026-12-02",
+          "previous": {
+            "action": "NEEDS_REVIEW",
+            "target": {
+              "lifecycle": "PROCESSING",
+              "folder_template": "8. Pitting/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]",
+              "preserve_subpath_from": null,
+              "naming_rule_id": "N065",
+              "catalog_id": null,
+              "source_profile": "P03",
+              "token_hints": {}
+            }
+          },
+          "reason": "Pit digitisation GeoPackages and section images use their own shurfN numbering (not mapped to pit ids) -> area-level processing folder, source subfolder preserved."
+        }
+      ],
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-TR-001",
+      "version": "1.0",
+      "tier": 5,
+      "priority": 800,
+      "domain": "7",
+      "description": "Trench planning runs (planned, not excavated).",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [
+        "AREA_FOLDER"
+      ],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "7. Trenching/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/01. Planning",
+        "preserve_subpath_from": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/",
+        "naming_rule_id": "N053",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": "'Whole area' is a legacy label; approved AREA_FOLDER/area_scope required (master §03).",
+      "approval_status": "PROPOSED",
+      "source_reference": "GDA_v1.1 §10/§13 legacy routing; user prompt §13"
+    },
+    {
+      "rule_id": "BK-SAFE-001",
+      "version": "1.1",
+      "tier": 1,
+      "priority": 5,
+      "domain": "ARCHIVE",
+      "description": "Legacy folders marked delete/deletw: preserve in archive, do not copy.",
+      "conditions": {
+        "path_regex": "(?i)(^|/)(delete|deletw)(/|$)"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Owner marked the folder for deletion; archive keeps the original, no new copy.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-SAFE-002",
+      "version": "1.1",
+      "tier": 1,
+      "priority": 6,
+      "domain": "ARCHIVE",
+      "description": "Files whose name carries a delete marker (delete / ustgah = 'to delete').",
+      "conditions": {
+        "name_regex": "(?i)(\\bdelete\\b|\\.zip delete$|_ustgah\\b|ustgah\\.)"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Owner-marked superseded file; archive keeps the original, no new copy.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-SAFE-003",
+      "version": "1.1",
+      "tier": 1,
+      "priority": 7,
+      "domain": "ARCHIVE",
+      "description": "The RC_Photos Drive shortcut: archived as an object, target not followed.",
+      "conditions": {
+        "is_shortcut": true,
+        "file_id_in": [
+          "1j8n_Wodp2XLq-PYfGMXWvfKJ0bgp1zQ7"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Shortcut target is not followed (exclusion rule); the shortcut object stays in the archive.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-MS-013",
+      "version": "1.1",
+      "tier": 5,
+      "priority": 223,
+      "domain": "3",
+      "description": "Daily field team reports (2026/MM/DD).",
+      "conditions": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_Weekly_Field_Reports/\\d{4}/"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",
+        "preserve_subpath_from": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_Weekly_Field_Reports/",
+        "naming_rule_id": "N029",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-MS-014",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 60,
+      "domain": "3",
+      "description": "AI interpretation note of pXRF results (not raw instrument data).",
+      "conditions": {
+        "file_id_in": [
+          "1dga2CXd8IDDHUTudZOwbjOM5qEzCLHOv"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N033",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-MS-032",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 61,
+      "domain": "3",
+      "description": "Master sample journal and sample lists (mapping root).",
+      "conditions": {
+        "file_id_in": [
+          "1KXQZRj2d6K1dhsaPGtV67XUU5jds9_QVnV9twSHxGJA",
+          "15z0-Mt2uDPSjmYN50rhAMl5Y1W_3Z8ro"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N030",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-033",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 62,
+      "domain": "3",
+      "description": "Sample handover acts and office receipt register (custody evidence).",
+      "conditions": {
+        "file_id_in": [
+          "1lKa4FWwzZ0UM2sGbcbhoVv_YOD3W40Jk",
+          "1AtZdXuLPz4n5lIT2CBaWQ97T_vWyyZdi",
+          "1YWmZsi_0PaKL3Y_RQX0XVuUninRH6gLV"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody/Supporting Custody Documents",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N030",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-MS-034",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 63,
+      "domain": "3",
+      "description": "Processed pXRF soil table joined with coordinates.",
+      "conditions": {
+        "file_id_in": [
+          "1o7w-D8BoNR1GYW9jRRU19_DCZlqT3GgV"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N033",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-MS-035",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 64,
+      "domain": "3",
+      "description": "Phase I field progress report.",
+      "conditions": {
+        "file_id_in": [
+          "1BVNJQZP9GbfZlyCrNczxQ12dOkF2X6hY"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N029",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GOV-001",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 65,
+      "domain": "0",
+      "description": "Legacy folder-structure readme notes.",
+      "conditions": {
+        "file_id_in": [
+          "1U77Iu9bqOUCwYgPaWSzWvJmNaC3EKkZH",
+          "1x2YX4pSfo1LmN5XR4uM9aeCpXNlQxHsE"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "GOVERNANCE",
+        "folder_template": "0. Data Governance & Control/0.1 README & Folder Structure",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N002",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RAW-018",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 66,
+      "domain": "3",
+      "description": "Company hand-interpreted 1:25 000 geology map scan (working product, not legacy survey).",
+      "conditions": {
+        "file_id_in": [
+          "13_x1nfD2WOUzmZCGm_RydfbXAnms5bGj"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/01. Working Geological Maps",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N031",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-RAW-019",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 67,
+      "domain": "1",
+      "description": "Tectonic reference images whose source publication is not identified.",
+      "conditions": {
+        "file_id_in": [
+          "1azJVLPqSCqlvGi76Ia68L4W-y81Zk3pC",
+          "13l6q0KjZ49xbrw131eqUfp_ukSaZgIGO"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "Source publication/author/year not stated in the image; HIST_SURVEY_ID cannot be assigned without inventing it.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-RS-005",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 70,
+      "domain": "2",
+      "description": "Sentinel-2 T46TGS raster misfiled under 9.1 Aster raw data.",
+      "conditions": {
+        "path_regex": "/9\\.1 Aster raw data/[^/]*T46TGS"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-006",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 71,
+      "domain": "2",
+      "description": "Sentinel-2 derived interpretation rasters (received).",
+      "conditions": {
+        "path_regex": "/9\\.2 Sentinal-2 data/[^/]*_(GeologicalInterpretation|LithologyIndex)_"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N016",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-011",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 72,
+      "domain": "2",
+      "description": "ASTER GDEM v3 tile (DEM sensor verified).",
+      "conditions": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/ASTER-GDEM-v3_"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-012",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 73,
+      "domain": "2",
+      "description": "ALOS PALSAR 12.5 m DEM raw raster + sidecars.",
+      "conditions": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/[^/]*ALOS-PALSAR_DEM_"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.3 ALOS PALSAR/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N014",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-RS-013",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 74,
+      "domain": "2",
+      "description": "ALOS PALSAR derived terrain products (hillshade, slope).",
+      "conditions": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/[^/]*ALOS-PALSAR_(Hillshade|SlopeDeg)_"
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "2. Remote Sensing/2.1 Satellite Imagery/2.1.3 ALOS PALSAR/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N016",
+        "catalog_id": null,
+        "source_profile": "P01",
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PRC-005",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 76,
+      "domain": "2",
+      "description": "Fused raster with unknown source scenes.",
+      "conditions": {
+        "file_id_in": [
+          "16U3bxMvUcJADw52GOtdAr2kL_ctBPQYV"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "NEEDS_REVIEW",
+      "exception_policy": "N/A",
+      "review_reason": "r_fused.tif: input sensors/scenes not documented; SURVEY_ID cannot be assigned.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-RAW-020",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 68,
+      "domain": "1",
+      "description": "Exact duplicate of the 2013 metallogenic scheme scan (also filed under 05_Regional_Metallogeny).",
+      "conditions": {
+        "file_id_in": [
+          "11bL5dVjgULGZoNNaqe0JXdU01XaToaXR"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Same name and byte size (7 759 874) as the copy in 05_Regional_Metallogeny, which is copied.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-TR-002",
+      "version": "1.1",
+      "tier": 1,
+      "priority": 29,
+      "domain": "7",
+      "description": "Shapefile components (.shp/.shx/.dbf) in trench planning runs whose Drive MIME looks executable.",
+      "conditions": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/"
+        ],
+        "ext_in": [
+          "shp",
+          "shx",
+          "dbf"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "7. Trenching/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/01. Planning",
+        "preserve_subpath_from": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/",
+        "naming_rule_id": "N053",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-GC-008",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 80,
+      "domain": "4",
+      "description": "Google-native conversions of SGS certificate files (duplicates of PDF/CSV originals).",
+      "conditions": {
+        "file_id_in": [
+          "1FNYQAGC7EOR22iCd_WTlnaeAzzTMTYeJbPzy4zi6GWM",
+          "1R91oGxmfH8zSwRQAWJubKz0hhijsYy2Khu8Sk6dmSkg"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Native Google conversion of an original lab file; original PDF/CSV is copied.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-GC-009",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 81,
+      "domain": "3",
+      "description": "Digitised lithology polygons (working geological layer).",
+      "conditions": {
+        "file_id_in": [
+          "1qE0a8K32dtogCGFrkDiA9JDhqEOIKejo"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/01. Working Geological Maps",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N031",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-GC-010",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 82,
+      "domain": "4",
+      "description": "Rock-chip lab selection/recommendation and rock sample list.",
+      "conditions": {
+        "file_id_in": [
+          "1_bTnRqLkfH_2twoSmI1iH_5i4yNQ2gxD",
+          "1zOBJuC6twp1yZejX3c5XI1V1GHP4BibX"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/01. Assay Selection & Submission Planning/[YEAR]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N035",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-GC-011",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 83,
+      "domain": "3",
+      "description": "Representative rock sample photograph.",
+      "conditions": {
+        "file_id_in": [
+          "1A10bL1EtJ--Q89L-7RL6pSVbeMa7pSam"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/04. Sample Photo Library",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N028",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-LAB-005",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 84,
+      "domain": "4",
+      "description": "Duplicate copy of the 2026-08-17 heavy-mineral concentrate result.",
+      "conditions": {
+        "file_id_in": [
+          "19bW2gI2jAB1VKg5rDRXM9BT_V9xQHoPB"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "ARCHIVE",
+        "folder_template": null,
+        "preserve_subpath_from": null,
+        "naming_rule_id": null,
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "ARCHIVE_ONLY",
+      "exception_policy": "N/A",
+      "review_reason": "Same name and byte size as the copy in 3.1 Mineralogy_Petrography/1. Lab_Reports.",
+      "approval_status": "PROPOSED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register"
+    },
+    {
+      "rule_id": "BK-HSE-002",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 85,
+      "domain": "0",
+      "description": "Field HSE procedure v2.6 and field team roles SOP.",
+      "conditions": {
+        "file_id_in": [
+          "1RNwhfmv1z3pCGryPkXxd0MN0QUpVpsOf",
+          "1oIU6QqtcR3558bAghA9xbn6ScASnGl7_"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "GOVERNANCE",
+        "folder_template": "0. Data Governance & Control/0.6 SOPs & Controlled Templates/01. Approved SOPs",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N002",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-HSE-003",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 86,
+      "domain": "0",
+      "description": "Camp HSE rules package v1.0.",
+      "conditions": {
+        "file_id_in": [
+          "1kkXndI6l6O2ImIFa9sunozaQIQsR3wbw"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "GOVERNANCE",
+        "folder_template": "0. Data Governance & Control/0.6 SOPs & Controlled Templates/02. Draft SOPs",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N002",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-HSE-004",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 87,
+      "domain": "0",
+      "description": "Blank visitor registration / induction form.",
+      "conditions": {
+        "file_id_in": [
+          "1FGaOIDLXMOStqeZR0Q-PxKa3RByKzY-H"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "GOVERNANCE",
+        "folder_template": "0. Data Governance & Control/0.6 SOPs & Controlled Templates/03. Controlled Templates",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N002",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PIT-003",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 90,
+      "domain": "8",
+      "description": "Scanned handwritten pit log sheets with identified pit line.",
+      "conditions": {
+        "file_id_in": [
+          "1zRrMPvFgOi2rSf_gdGnBriCMFOl4zQRJ",
+          "10A0BCMdx_giyrChI7W7vCVrMXT_ZNUPR",
+          "1-DyayfjiJV-Km_Cf-r7DTkQSSLYHqVDZ",
+          "1RLSGu4GVq3bwXjX79Dg3L12UKICn_pk7",
+          "1zpNEzLAmYv3ozpMD7_0eAxrwdZHe8Bqu",
+          "1DiAdVbUGQw_jdRTAzOcmSE-FTBPzO3kF",
+          "1Kgl0l9eHiETtYgixHoK-lrBdZbl50snP"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "RAW",
+        "folder_template": "8. Pitting/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/[LINE_ID]",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N062",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    },
+    {
+      "rule_id": "BK-PIT-004",
+      "version": "1.1",
+      "tier": 4,
+      "priority": 91,
+      "domain": "8",
+      "description": "Typed transcription of all pit logs.",
+      "conditions": {
+        "file_id_in": [
+          "1R-zPcK4KMzz1VO5RniMne572FdyjkzJp"
+        ]
+      },
+      "required_metadata": [],
+      "required_entities": [],
+      "required_content_evidence": null,
+      "target": {
+        "lifecycle": "PROCESSING",
+        "folder_template": "8. Pitting/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/00. Area Registers",
+        "preserve_subpath_from": null,
+        "naming_rule_id": "N065",
+        "catalog_id": null,
+        "source_profile": null,
+        "token_hints": {}
+      },
+      "bundle_policy": "KEEP_BUNDLE_INTACT",
+      "action": "COPY_KEEP_ORIGINAL",
+      "exception_policy": "SOURCE_NAME_PRESERVED_PENDING_EXCEPTION_APPROVAL",
+      "review_reason": null,
+      "approval_status": "APPROVED",
+      "source_reference": "REVIEW_RESOLUTION_2026-12-02; content evidence register",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "BK26-APR-20261203-002",
+      "approved_on": "2026-12-03",
+      "decision_id": "DEC-RULE-01",
+      "approval_condition": "65 ангиллын дүрмийг зөвхөн BK26 pilot migration-ийн хүрээнд батална. Бусад төслийн нийтлэг батлагдсан дүрэм гэж үзэхгүй.",
+      "approval_scope": "BK26_PILOT_MIGRATION_ONLY"
+    }
+  ],
+  "rules_history": [
+    {
+      "version": "BK-1.0",
+      "copy": "history/classification_rules.project_BK-1.0.json",
+      "replaced_on": "2026-12-02",
+      "change": "30 new + 27 changed rules (all PROPOSED) from NEEDS_REVIEW content review"
+    },
+    {
+      "version": "BK-1.1",
+      "copy": "history/classification_rules.project_BK-1.1.json",
+      "replaced_on": "2026-12-03",
+      "change": "DEC-RULE-01 (BK26-APR-20261203-002): the 65 rules used by copies APPROVED for the BK26 pilot migration only; the other 25 stay PROPOSED."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "plan_version": "BUDUUNKHAD-MP2.0-0c4f6ef8eff6",
+  "plan_hash": "0c4f6ef8eff6cd54dd9ecc6dd9041469ef70dfd310a97a118c1b67107a9f7348",
+  "artifact_version": "v03",
+  "generated_at": "2026-12-03T07:20:29+00:00",
+  "folders": {
+    "target_folder_records": 754,
+    "existing_anchors_not_created": 1,
+    "new_target_folders": 753,
+    "archive_structure_folders": 5,
+    "active_skeleton_folders": 748,
+    "non_gda_recreated_folders": 52,
+    "create_folder_actions": 754,
+    "create_folder_actions_S1_archive": 6,
+    "create_folder_actions_S4_skeleton": 748,
+    "dated_archive_containers_outside_target_list": 1
+  },
+  "actions": {
+    "verify_gate": 7,
+    "create_folder": 754,
+    "move_file": 9,
+    "create_file": 92,
+    "copy_file": 2907
+  },
+  "actions_total": 3769,
+  "executable_actions": 0,
+  "dispositions": {
+    "COPY_KEEP_ORIGINAL": 1207,
+    "NEEDS_REVIEW": 564,
+    "ARCHIVE_ONLY": 255,
+    "COPY_BUNDLE": 1700
+  },
+  "copy_rename_files": 0,
+  "naming_categories_of_copies": {
+    "C": 2512,
+    "D": 336,
+    "X": 59
+  },
+  "non_gda_active_copies": 59,
+  "d_arch_03": {
+    "value": "RECREATE_ACTIVE_STRUCTURE",
+    "approval_status": "PROPOSED"
+  },
+  "catalog": {
+    "total": 314,
+    "by_class": {
+      "M": 133,
+      "S": 123,
+      "C": 58
+    },
+    "mandatory_total": 133,
+    "mandatory_planned_pending_approval": 41,
+    "mandatory_planned_blocked_candidate_tokens": 51,
+    "mandatory_not_instantiated": 41,
+    "not_instantiated_by_missing_token": {
+      "SURVEY_ID": 11,
+      "INSTRUMENT_FOLDER": 2,
+      "INSTRUMENT_FOLDER,SURVEY_ID": 2,
+      "SESSION_ID": 3,
+      "TR_ID": 8,
+      "LINE_ID,PIT_ID": 7,
+      "LINE_ID": 1,
+      "HOLE_ID": 7
+    }
+  },
+  "duplicate_resolution": {
+    "SECONDARY_OF": 75,
+    "PRIMARY": 23
+  }
+}

@@ -1,0 +1,61 @@
+{
+ "plan_version": "BUDUUNKHAD-MP2.0-45946e968004",
+ "plan_hash": "45946e9680047bc0c5d4df0eb2c10bbcc2d07bf8dc3435be7d7ae6603e5a88bc",
+ "checked_at": "2026-12-03",
+ "production_mutations": 0,
+ "drive_calls": "read-only only (search, get_file_metadata, download_file_content)",
+ "1_capabilities": {
+  "status": "FAIL",
+  "detail": "The executing identity is not configured; the connector identity reports canMoveItemWithinDrive=false and canEdit=false on the source root and GDA branch, so it could not perform the archive moves. Capabilities stay UNVERIFIED.",
+  "file": "CAPABILITY_CHECK.json"
+ },
+ "2_dr01_checksums": {
+  "groups": 24,
+  "by_status": {
+   "VERIFIED_IDENTICAL": 20,
+   "CONTENT_DIFFERS": 1,
+   "NOT_VERIFIED": 3
+  },
+  "members": 104,
+  "members_hashed": 97,
+  "effect": "VERIFIED_IDENTICAL groups: secondaries archive-only; CONTENT_DIFFERS: not merged (held); NOT_VERIFIED (>10 MB): primary carries DUPLICATE_CHECKSUM_UNVERIFIED, executor re-verifies md5 or HOLDs",
+  "file": "DUPLICATE_CHECKSUM_VERIFICATION.csv"
+ },
+ "3_qgis_qfield": {
+  "projects": 100,
+  "links_after_migration": {
+   "PRESERVED": 2022,
+   "ALREADY_MACHINE_DEPENDENT": 35,
+   "NOT_A_DRIVE_FILE": 40,
+   "ALREADY_BROKEN_IN_SOURCE": 270,
+   "PROJECT_NOT_COPIED(ARCHIVE_ONLY)": 216,
+   "PROJECT_NOT_COPIED(NEEDS_REVIEW)": 112
+  },
+  "projects_by_migration_effect": {
+   "NO_LINK_BROKEN_BY_MIGRATION": 88,
+   "PROJECT_NOT_COPIED": 12
+  },
+  "live_tests": 6,
+  "live_by_result": {
+   "OPENED_WITH_INVALID_LAYERS": 4,
+   "OPENABLE_ALL_LAYERS_VALID": 2
+  },
+  "personal_paths": "user-profile path components replaced by <USER>",
+  "files": [
+   "QGIS_DEPENDENCY_CHECK.csv",
+   "QGIS_PROJECT_STATUS.csv",
+   "QGIS_OPENABILITY_TEST.csv",
+   "QGIS_CHECK_SUMMARY.json"
+  ]
+ },
+ "4_inventory_refresh": {
+  "scan_id": "SCAN-BUDUUNKHAD-20261203-INC01",
+  "changed": 5,
+  "by_change": {
+   "MODIFIED:size_bytes+modified_time": 1,
+   "MODIFIED:modified_time": 4
+  },
+  "limitation": "deletions/moves out of the tree are not detectable incrementally; full re-scan before snapshot approval",
+  "file": "SOURCE_CHANGE_REGISTER.csv"
+ }
+}

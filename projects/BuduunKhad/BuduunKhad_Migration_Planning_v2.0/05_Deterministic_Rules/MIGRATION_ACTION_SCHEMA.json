@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/migration_action.schema.json",
+  "title": "MIGRATION_ACTIONS.jsonl record",
+  "type": "object",
+  "required": [
+    "action_id",
+    "seq",
+    "stage",
+    "operation",
+    "source_id",
+    "destination_folder_plan_id",
+    "destination_name",
+    "expected_source",
+    "dependencies",
+    "idempotency_key",
+    "required_approval",
+    "execution_policy",
+    "verification",
+    "blockers",
+    "executable"
+  ],
+  "properties": {
+    "action_id": {
+      "type": "string",
+      "pattern": "^ACT-[0-9A-F]{16}$"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "stage": {
+      "enum": [
+        "S0_PRECHECK",
+        "S1_ARCHIVE_CREATE",
+        "S2_ARCHIVE_MOVE",
+        "S3_ARCHIVE_VERIFY",
+        "S4_FOLDER_CREATE",
+        "S5_REGISTER_CREATE",
+        "S6_COPY",
+        "S7_POST_VERIFY"
+      ]
+    },
+    "operation": {
+      "enum": [
+        "verify_gate",
+        "create_folder",
+        "create_file",
+        "move_file",
+        "copy_file"
+      ]
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "idempotency_key": {
+      "type": "string",
+      "pattern": "^IDK-[0-9A-F]{24}$"
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "executable": {
+      "type": "boolean"
+    },
+    "execution_policy": {
+      "type": "object",
+      "required": [
+        "policy_version",
+        "mode_required",
+        "allow_overwrite",
+        "allow_delete"
+      ],
+      "properties": {
+        "allow_overwrite": {
+          "const": false
+        },
+        "allow_delete": {
+          "const": false
+        },
+        "mode_required": {
+          "const": "APPROVED_EXECUTION"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+﻿interface_id,producer_folder,consumer_folder,object,ssot_location,method,trigger_gate,producer_owner,consumer_owner,key_ids,producer_doc_ref,consumer_doc_ref,status,change_ref
+IF-00-07-01,00,07,"Төсөл/талбайн код, TR_ID ба дээжийн ID-ийн дүрэм, нэршил, QA шалгуур","0.2, 0.4, 0.5, 0.7",LINK,Төсөл/талбай нээх; дүрэм өөрчлөгдөх,DGM,CG,PENDING,FDG-00 (PENDING),FDG-07 §8.3,PROPOSED,
+IF-07-00-01,07,00,"Dataset manifest, дээжийн нэгдсэн индекс, release index, өөрчлөлт/migration-ийн бүртгэл","0.3, 0.7, 0.10",PROMOTE,"P0, P9, migration бүр",DA/DGM,PM,PENDING,FDG-07 §8.3,FDG-00 (PENDING),PROPOSED,
+IF-ES3-07-01,ES3,07,"Батлагдсан сувгийн хөтөлбөр (байршил, урт, зорилго)",ES3; 07/01 Planning,PROMOTE,T1 батлагдах,Төлөвлөлтийн геологич,CG,PENDING,FDG-ES3 (PENDING),FDG-07,PROPOSED,CHG-V12-PLAN-01
+IF-02-07-01,02,07,"UAV L3 нислэг: ухахаас өмнө, ухсаны дараа, булсны дараа",02 UAV,LINK;REQUEST,T5; тайлангийн mosaic P6,UAV,DA,PENDING,FDG-02 (PENDING),FDG-07,PROPOSED,
+IF-07-04-01,07,04,"Лаб руу илгээх дээжийн сонголт (CALS), ID, физик хадгалалт",04 захиалга; 07 журнал,REQUEST,L1–L2; ID хаалга 100 %,LC,DGM,PENDING,FDG-07,FDG-04 (PENDING),PROPOSED,
+IF-04-07-01,04,07,Баталгаажсан assay (лабын QA PASS),04.2 Validated,LINK,L3 PASS,Geochem эзэн,DA,PENDING,FDG-04 (PENDING),FDG-07,PROPOSED,
+IF-07-04-02,07,04,Хүлээн авсан хээрийн pXRF элементийн үр дүн,04.1 Validated pXRF,PROMOTE,Gate D,DGM,Geochem эзэн,PENDING,FDG-07,FDG-04 (PENDING),PROPOSED,
+IF-07-06-01,07,06,"PT/SD дээжийн OreXpress, шлиф, аншлиф, SEM хүсэлт",06 session plan,REQUEST,M1,IG,IA,PENDING,FDG-07,FDG-06 (PENDING),PROPOSED,
+IF-06-07-01,06,07,"Баталгаажсан хэмжилт, тайлал (sample ID-аар)",06 Validated,LINK,M2 PASS,IA,DA,PENDING,FDG-06 (PENDING),FDG-07,PROPOSED,
+IF-07-01-01,07,01,"Сувгийн release package (байрлал, геологи)",07/03 VALID,LINK,Gate D,DGM,GIS,PENDING,FDG-07,FDG-01 (PENDING),PROPOSED,
+IF-07-ES3-01,07,ES3,"Баталгаажсан сувгийн геологи, дээж, нотолгоо — нэгдсэн тайлбар, дараагийн target (өрөмдлөг)",07/03 VALID,LINK,Gate D,CG,IG (ES3),PENDING,FDG-07,FDG-ES3 (PENDING),PROPOSED,
+IF-07-ES6-01,07,ES6,"Release package, тайлангийн зураг",07/03 VALID,LINK,Тайлан бичих үед,DGM,тайлангийн эзэн,PENDING,FDG-07,FDG-ES6 (PENDING),PROPOSED,
+IF-07-ES7-01,07,ES7,"Булалт, нөхөн сэргээлтийн нотолгоо",07/01/07; ES7,LINK,T10,CG,HSE,PENDING,FDG-07,FDG-ES7 (PENDING),PROPOSED,

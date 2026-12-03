@@ -1,0 +1,190 @@
+{
+  "validation_status": "PLAN_VALID",
+  "checks": [
+    {
+      "check_id": "V01",
+      "check": "Complete accessible inventory coverage",
+      "status": "PASS",
+      "count": null,
+      "detail": "scan coverage=COMPLETE; connector folders without complete listing=None"
+    },
+    {
+      "check_id": "V02",
+      "check": "Exactly one primary disposition per included source",
+      "status": "PASS",
+      "count": 3727,
+      "detail": "rows=3727 sources=3727 duplicates=0 missing=0 extra=0 invalid=0"
+    },
+    {
+      "check_id": "V03",
+      "check": "Exclusion integrity (opaque subtree, no descendants inventoried)",
+      "status": "PASS",
+      "count": 1,
+      "detail": "excluded_roots=1 leaked_files=0 leaked_folders=0 inspected=0"
+    },
+    {
+      "check_id": "V04",
+      "check": "Source and target scope consistency",
+      "status": "PASS",
+      "count": null,
+      "detail": "copy targets outside GDA=0; REFERENCE_ONLY inside GDA=0; non-GDA copies at identical relative path (D-ARCH-03)=59; owner-approved lifecycle destinations=468"
+    },
+    {
+      "check_id": "V05",
+      "check": "Target folder existence in planned manifest",
+      "status": "PASS",
+      "count": 3164,
+      "detail": "templates not in master manifest=0; copies without planned folder=0"
+    },
+    {
+      "check_id": "V06",
+      "check": "Filename compliance (executable names safe; generated names canonical)",
+      "status": "PASS",
+      "count": null,
+      "detail": "unsafe copy names=0; non-canonical planned registers=0"
+    },
+    {
+      "check_id": "V07",
+      "check": "Applicable master naming/classification rule for every copy",
+      "status": "PASS",
+      "count": 3164,
+      "detail": "copies without valid rule=0"
+    },
+    {
+      "check_id": "V08",
+      "check": "Required entity relationships resolved for copies",
+      "status": "PASS",
+      "count": null,
+      "detail": "copies with unresolved tokens=0"
+    },
+    {
+      "check_id": "V09",
+      "check": "No unresolved placeholders in executable actions",
+      "status": "PASS",
+      "count": null,
+      "detail": "executable with placeholder=0; blocked placeholder actions=1 (all ARCHIVE_DATE_NOT_SET=True)"
+    },
+    {
+      "check_id": "V10",
+      "check": "No destination collisions (NFC+casefold)",
+      "status": "PASS",
+      "count": null,
+      "detail": "colliding action destinations=0; folder key duplicates=0"
+    },
+    {
+      "check_id": "V11",
+      "check": "No unauthorized overwrite/delete operations",
+      "status": "PASS",
+      "count": null,
+      "detail": "forbidden ops=0; overwrite/delete flags=0"
+    },
+    {
+      "check_id": "V12",
+      "check": "No broken required bundle members (bundles copied whole or not at all)",
+      "status": "PASS",
+      "count": 167,
+      "detail": "split bundles=0; DR-01 secondaries excluded=71"
+    },
+    {
+      "check_id": "V13",
+      "check": "Valid dependencies",
+      "status": "PASS",
+      "count": null,
+      "detail": "dangling dependencies=0"
+    },
+    {
+      "check_id": "V14",
+      "check": "Valid action ordering (acyclic, stage order, copy after archive gate)",
+      "status": "PASS",
+      "count": null,
+      "detail": "dependency after dependant=0; stage inversions=0; copies not gated=0"
+    },
+    {
+      "check_id": "V15",
+      "check": "Unique idempotency keys",
+      "status": "PASS",
+      "count": null,
+      "detail": "action key duplicates=0; row key duplicates=0"
+    },
+    {
+      "check_id": "V16",
+      "check": "Source metadata consistency (preconditions = inventory)",
+      "status": "PASS",
+      "count": 3172,
+      "detail": "mismatches=0"
+    },
+    {
+      "check_id": "V17",
+      "check": "Sufficient copy and archive capabilities",
+      "status": "PASS",
+      "count": 0,
+      "detail": "actions blocked by unverified capability=0 (connector identity reports canMove/canEdit=false; verify with executing identity)"
+    },
+    {
+      "check_id": "V18",
+      "check": "Storage estimates present",
+      "status": "PASS",
+      "count": null,
+      "detail": "rows=18; new copy GiB=13.883"
+    },
+    {
+      "check_id": "V19",
+      "check": "Complete traceability (action -> plan row -> source; review reasons)",
+      "status": "PASS",
+      "count": null,
+      "detail": "untraced copy actions=0; review rows without reason=0"
+    },
+    {
+      "check_id": "V20",
+      "check": "Correct reconciliation totals",
+      "status": "PASS",
+      "count": null,
+      "detail": "dispositions=3727 files=3727; GDA files=3668 archived-subtree files=3668; non-GDA files=59 (archived=59, retained=0); mixed non-GDA decision=False"
+    },
+    {
+      "check_id": "V21",
+      "check": "Archive self-recursion prevention",
+      "status": "PASS",
+      "count": null,
+      "detail": "archive under moved branch=0; pre-existing archive folders in source=0; copies sourced from archive outputs=0"
+    },
+    {
+      "check_id": "V22",
+      "check": "Plan hash verification",
+      "status": "PASS",
+      "count": null,
+      "detail": "recorded=c1ebfd8f55285a5c… recomputed=c1ebfd8f55285a5c…"
+    },
+    {
+      "check_id": "V23",
+      "check": "No action executable without approval",
+      "status": "PASS",
+      "count": null,
+      "detail": "executable actions=0 (expected 0 before approval)"
+    },
+    {
+      "check_id": "V24",
+      "check": "JSON-Schema conformance (plan rows + actions)",
+      "status": "PASS",
+      "detail": "3727 rows, 4055 actions, 0 schema errors"
+    },
+    {
+      "check_id": "V25",
+      "check": "Naming consistency (category/action/physical/logical/profile) + logical-name uniqueness",
+      "status": "PASS",
+      "detail": "0 consistency errors, 0 non-unique logical names over 2753 B/C copies"
+    },
+    {
+      "check_id": "V26",
+      "check": "Strict legacy archive preservation (intact top-level moves, no rename/reorganise/dedupe in the archive, excluded folder opaque, baseline bound, ARCHIVE_INTEGRITY gates every active operation)",
+      "status": "PASS",
+      "detail": "4259 baseline objects; 0 problems"
+    }
+  ],
+  "fail_count": 0,
+  "warn_count": 0,
+  "validated_at": "2026-12-03T08:48:57+00:00",
+  "plan_version": "BUDUUNKHAD-MP2.0-c1ebfd8f5528",
+  "plan_hash": "c1ebfd8f55285a5cf24fdf6d196c6b9e90ef45a9a26deabc5e7fe0b11cd2e4b3",
+  "approval_state": "NOT_APPROVED"
+}

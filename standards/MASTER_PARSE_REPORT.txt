@@ -1,0 +1,40 @@
+MASTER PARSE REPORT
+======================================================================
+Source file     : Geological_Data_Acquisition_Master_Folder_Standard_v1.1.txt
+SHA256          : 0629c6cc516afdeb399c6c614a32cbc165225d619ba9a1bef701896fb189e4b6
+Master version  : GDA_v1.1
+Generated at    : 2026-12-02T08:28:24+00:00
+
+COUNTS (actual parsed vs claimed in master)
+  Folder manifest rows (§07)   : 882 (claimed 882)
+    static (no placeholder)    : 202
+    dynamic (placeholder)      : 680
+  Catalog entries (§08)        : 309 (claimed 309)
+    M/S/C                      : 128/123/58 (claimed 128/123/58)
+  CAT exact naming rules       : 309 (claimed 309)
+  N-rules (N001–N086)          : 86 (claimed 86)
+  Base naming rule entries     : 395 (claimed 395)
+  Source profiles P01–P08      : 8
+  Adapter rows (§10)           : 37
+  Acceptance tests A01–A35     : 35
+  Fixed control filenames      : 22
+  Section 06 tree folder lines : 882 (visual tree; manifest §07 is normative)
+  Data dictionary field rows   : 3408
+
+ISSUES: ERROR=0 WARNING=0 INFO=14
+Ambiguities are recorded, never silently repaired.
+----------------------------------------------------------------------
+[INFO] COUNT_OK_ACCEPTANCE_TESTS: 35
+[INFO] COUNT_OK_BASE_RULES: 395
+[INFO] COUNT_OK_CATALOG: 309
+[INFO] COUNT_OK_CAT_RULES: 309
+[INFO] COUNT_OK_CLASS_C: 58
+[INFO] COUNT_OK_CLASS_M: 128
+[INFO] COUNT_OK_CLASS_S: 123
+[INFO] COUNT_OK_FOLDERS: 882
+[INFO] COUNT_OK_N_RULES: 86
+[INFO] COUNT_OK_SOURCE_PROFILES: 8
+[INFO] FULLWIDTH_QAQC_PATHS: 363 manifest paths contain U+FF0F
+[INFO] PK_SEPARATOR_PLUS: DR-D11: PK=hole_uid+product interpreted as composite key
+[INFO] PK_SEPARATOR_PLUS: DR-D35: PK=hole_uid+release_no interpreted as composite key
+[INFO] TREE_FOLDER_LINES: 882 folder lines in Section 06 tree (visual)

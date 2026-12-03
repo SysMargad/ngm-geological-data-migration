@@ -1,0 +1,106 @@
+{
+  "registers": {
+    "G23": {
+      "file": "INTERFACE_REGISTER.csv",
+      "rows": 13
+    },
+    "G24": {
+      "file": "CHANGE_IMPACT_LOG.csv",
+      "rows": 5
+    },
+    "G25": {
+      "file": "DATA_OWNERSHIP_REGISTER.csv",
+      "rows": 0
+    },
+    "G26": {
+      "file": "STANDARD_CONFLICT_REGISTER.csv",
+      "rows": 9
+    },
+    "G27": {
+      "file": "APPROVAL_REGISTER.csv",
+      "rows": 0
+    }
+  },
+  "compliance": {
+    "Z1": "PASS",
+    "Z2": "PASS",
+    "Z3": "PASS",
+    "Z4": "PASS",
+    "Z5": "PASS",
+    "Z6": "PASS",
+    "Z7": "PASS",
+    "Z8": "PASS_STRUCTURAL",
+    "Z9": "PASS",
+    "Z10": "PASS"
+  },
+  "edms_tests": {
+    "PASS": 13,
+    "NOT_RUN": 3
+  },
+  "edms_test_results": {
+    "E01": "PASS",
+    "E02": "PASS",
+    "E03": "PASS",
+    "E04": "PASS",
+    "E05": "NOT_RUN",
+    "E06": "NOT_RUN",
+    "E07": "PASS",
+    "E08": "PASS",
+    "E09": "PASS",
+    "E10": "PASS",
+    "E11": "PASS",
+    "E12": "PASS",
+    "E13": "NOT_RUN",
+    "E14": "PASS",
+    "E15": "PASS",
+    "E16": "PASS"
+  },
+  "lifecycle_review_rows": 615,
+  "raw_rename_review_rows": 17,
+  "naming_review_rows": 366,
+  "lifecycle_rule_counts": {
+    "LR-04": 2991,
+    "LR-07": 30,
+    "LR-06": 61,
+    "LR-01": 585,
+    "LR-05": 59
+  },
+  "lifecycle_class_counts": {
+    "RAW": 2264,
+    "UNDETERMINED": 30,
+    "ARCH": 61,
+    "WORK": 1294,
+    "CONTROL": 18,
+    "EXTERNAL_REFERENCE": 59
+  },
+  "governance_holds": 496,
+  "previous_plan": "BUDUUNKHAD-MP2.0-34162afafb0e",
+  "master_diff": {
+    "paths_old": 882,
+    "paths_new": 882,
+    "paths_added": [],
+    "paths_removed": [],
+    "catalog_old": 309,
+    "catalog_new": 314,
+    "catalog_added": [
+      "G23",
+      "G24",
+      "G25",
+      "G26",
+      "G27"
+    ],
+    "catalog_removed": [],
+    "catalog_changed": [],
+    "n_rules_old": 86,
+    "n_rules_new": 86,
+    "n_rules_text_changed": [
+      "N031"
+    ],
+    "acceptance_old": 35,
+    "acceptance_new": 35,
+    "config_template_versions": [
+      "GDA_v1.1",
+      "GDA_v1.2"
+    ]
+  }
+}

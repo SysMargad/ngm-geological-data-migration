@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/execution_policy.schema.json",
+  "title": "Execution policy",
+  "type": "object",
+  "required": [
+    "mode",
+    "allow_production_write",
+    "allow_production_delete",
+    "allow_overwrite",
+    "ai_during_execution",
+    "archive_policy",
+    "migration_policy",
+    "policy_version"
+  ],
+  "properties": {
+    "mode": {
+      "enum": [
+        "DEVELOPMENT",
+        "AUDIT_ONLY",
+        "MIGRATION_PLAN",
+        "DRY_RUN",
+        "APPROVED_EXECUTION",
+        "POST_MIGRATION_AUDIT",
+        "ROLLBACK"
+      ]
+    },
+    "allow_production_write": {
+      "type": "boolean"
+    },
+    "allow_production_delete": {
+      "const": false
+    },
+    "allow_overwrite": {
+      "const": false
+    },
+    "ai_during_execution": {
+      "const": false
+    },
+    "archive_policy": {
+      "const": "FULL_ORIGINAL_PRESERVATION"
+    },
+    "migration_policy": {
+      "const": "ARCHIVE_AND_COPY"
+    },
+    "max_concurrency": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 16
+    },
+    "max_retries": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 10
+    }
+  }
+}

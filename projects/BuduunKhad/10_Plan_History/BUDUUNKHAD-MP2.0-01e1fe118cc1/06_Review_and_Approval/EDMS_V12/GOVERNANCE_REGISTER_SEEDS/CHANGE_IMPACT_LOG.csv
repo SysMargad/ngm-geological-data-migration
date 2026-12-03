@@ -1,0 +1,6 @@
+﻿impact_id,change_ref,interface_id,affected_dataset_id,affected_doc_ref,affected_link,impact,owner_role,review_status,approval_ref
+IMP-V12-01,CHG-V12-MASTER,,,MIGRATION_PLAN_HASH.json,,Master changed GDA_v1.1 -> GDA_v1.2: plan BUDUUNKHAD-MP2.0-34162afafb0e and its hash are superseded; its approval state (NOT_APPROVED) is not carried over; the new plan must be reviewed from scratch,PM,PENDING_REVIEW,
+IMP-V12-02,CHG-V12-PLAN-01,IF-ES3-07-01,LCE-TRP-HYBRID-V10;LCE-TRP-RUN06R;LCE-TRP-V11-SPRC,,,"466 planning-analysis files no longer routed to 7/01 RAW Planning (lifecycle WORK, SSOT ES3); active copy held pending ES3 REQUEST",PM,PENDING_REVIEW,
+IMP-V12-03,CHG-V12-PLAN-02,,name_overrides,,,17 RAW COPY_RENAME actions withdrawn (RAW source names preserved); files held for a portability decision,DGM,PENDING_REVIEW,
+IMP-V12-04,CHG-V12-MASTER,,,MANDATORY_FILE_CREATE_PLAN.csv,,New control registers G23–G27 (catalog 309 -> 314); mandatory-file plan gains 5 header-only registers in 0. Data Governance & Control,DGM,PENDING_REVIEW,
+IMP-V12-05,CHG-V12-MASTER,,,APPROVAL_REGISTER.csv,,Plan approval register uses the G27 APPROVAL_REGISTER schema (single authoritative approval register),PM,PENDING_REVIEW,

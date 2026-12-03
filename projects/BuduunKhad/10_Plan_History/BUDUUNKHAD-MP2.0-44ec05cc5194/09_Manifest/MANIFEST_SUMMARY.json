@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-02T14:29:42+00:00",
+  "project_key": "BUDUUNKHAD",
+  "file_prefix": "BK26",
+  "plan_version": "BUDUUNKHAD-MP2.0-44ec05cc5194",
+  "plan_hash": "44ec05cc5194f4019a2dce98aca8ad3c6f67b89d513f60ab9b0770eb4aacb477",
+  "approval_state": "NOT_APPROVED",
+  "production_execution": "NOT_AUTHORIZED",
+  "files": {
+    "rows": 3726,
+    "by_action": {
+      "COPY_KEEP_ORIGINAL": 1393,
+      "ARCHIVE_ONLY": 238,
+      "COPY_BUNDLE": 1711,
+      "NEEDS_REVIEW": 384
+    },
+    "known_bytes": 16445544466,
+    "copy_rows": 3104,
+    "copy_bytes": 14837472190
+  },
+  "folders": {
+    "SOURCE_FOLDER": 531,
+    "EXCLUDED_FOLDER": 1,
+    "TARGET_FOLDER": 730
+  },
+  "post_migration": {
+    "rows": 3940,
+    "by_operation": {
+      "create_folder": 730,
+      "move_file": 19,
+      "create_file": 87,
+      "copy_file": 3104
+    },
+    "executed_rows": 0,
+    "state": "NOT_EXECUTED"
+  },
+  "reconciliation": {
+    "file_rows_equal_inventory": true,
+    "unique_file_ids": true,
+    "every_copy_has_new_path": true,
+    "copy_rows_equal_copy_actions": true,
+    "files_without_archive_path": 0,
+    "post_rows_without_destination": 0,
+    "status": "PASS"
+  },
+  "sha256": {
+    "BK26_MIGRATION_MANIFEST_v01.xlsx": "1cfa0ae992af7c9058f46b5ae23815f4e52c73e65ea8dd860220458be66c6c6a",
+    "FILE_MANIFEST.csv": "8f75da89fbe982979e67fd4371e34f91ba8ad3de60cf00012358d31eccd67827",
+    "FOLDER_MANIFEST.csv": "75e57c4bf78b79ce538e83dbe1df4ce2d792245c56550508b4a7f9437bdccd33",
+    "FOLDER_TREE_AFTER.txt": "f38279b738afbc6e92bafe053814865a70ead0cd654fbb218f3ae9fa01db7b3d",
+    "POST_MIGRATION_MANIFEST.csv": "1b34d17006eee3e9704ec55ed89fcdeafa1bb61a550dcb6a62937f3eb2143b41"
+  }
+}

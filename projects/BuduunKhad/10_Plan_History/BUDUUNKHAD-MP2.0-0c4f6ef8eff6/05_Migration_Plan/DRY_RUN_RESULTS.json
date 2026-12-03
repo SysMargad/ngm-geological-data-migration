@@ -1,0 +1,165 @@
+[
+  {
+    "pass": "A_CAPABILITIES_AS_INVENTORIED",
+    "status": "HOLD",
+    "stopped": true,
+    "actions_total": 3769,
+    "done": 2,
+    "reused": 0,
+    "held": [
+      [
+        "ACT-B5DB27CAC9E1FD84",
+        "CAPABILITY: cannot add children to anchor 1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo"
+      ]
+    ],
+    "failed": [],
+    "done_by_stage": {
+      "S0_PRECHECK": 2
+    },
+    "mutating_calls": {},
+    "objects_before": 4259,
+    "objects_after": 4259,
+    "audit": {},
+    "at": "2026-12-03T07:11:24+00:00",
+    "archive_integrity": {
+      "ARCHIVE_INTEGRITY": "NOT_REACHED"
+    },
+    "stop_reason": ""
+  },
+  {
+    "pass": "B_CAPABILITIES_SIMULATED_GRANTED",
+    "status": "COMPLETED",
+    "stopped": false,
+    "actions_total": 3769,
+    "done": 3769,
+    "reused": 0,
+    "held": [],
+    "failed": [],
+    "done_by_stage": {
+      "S0_PRECHECK": 4,
+      "S1_ARCHIVE_CREATE": 6,
+      "S2_ARCHIVE_MOVE": 9,
+      "S3_ARCHIVE_VERIFY": 2,
+      "S4_FOLDER_CREATE": 748,
+      "S5_REGISTER_CREATE": 92,
+      "S6_COPY": 2907,
+      "S7_POST_VERIFY": 1
+    },
+    "mutating_calls": {
+      "create_folder": 754,
+      "move_file": 9,
+      "create_file": 92,
+      "copy_file": 2907
+    },
+    "objects_before": 4259,
+    "objects_after": 8012,
+    "audit": {
+      "originals_missing": 0,
+      "original_names_changed": 0,
+      "copy_actions": 2907,
+      "verified_copy_mappings": 2907,
+      "bad_mappings": 0,
+      "unplanned_new_objects": 0,
+      "count_reconciliation": "PASS"
+    },
+    "at": "2026-12-03T07:11:28+00:00",
+    "archive_integrity": {
+      "ARCHIVE_INTEGRITY": "PASS",
+      "pre_objects": 4258,
+      "post_objects": 4258,
+      "failed_checks": []
+    },
+    "archive_integrity_result": {
+      "ARCHIVE_INTEGRITY": "PASS",
+      "checks": {
+        "OBJECT_ID_SET": {
+          "status": "PASS",
+          "compared": 4258,
+          "mismatches": 0,
+          "samples": []
+        },
+        "NAME": {
+          "status": "PASS",
+          "compared": 4258,
+          "mismatches": 0,
+          "samples": []
+        },
+        "PARENT_CHILD": {
+          "status": "PASS",
+          "compared": 4258,
+          "mismatches": 0,
+          "samples": []
+        },
+        "RELATIVE_PATH": {
+          "status": "PASS",
+          "compared": 4258,
+          "mismatches": 0,
+          "samples": []
+        },
+        "KIND_MIME": {
+          "status": "PASS",
+          "compared": 4258,
+          "mismatches": 0,
+          "samples": []
+        },
+        "SIZE": {
+          "status": "PASS",
+          "compared": 3725,
+          "mismatches": 0,
+          "samples": []
+        },
+        "CHECKSUM": {
+          "status": "PASS",
+          "compared": 0,
+          "mismatches": 0,
+          "samples": []
+        },
+        "EMPTY_FOLDERS": {
+          "status": "PASS",
+          "compared": 122,
+          "mismatches": 0,
+          "samples": []
+        },
+        "CHILD_COUNTS": {
+          "status": "PASS",
+          "compared": 531,
+          "mismatches": 0,
+          "samples": []
+        },
+        "DUPLICATES_PRESERVED": {
+          "status": "PASS",
+          "compared": 104,
+          "mismatches": 0,
+          "samples": []
+        },
+        "NATIVE_AND_SHORTCUT_OBJECTS": {
+          "status": "PASS",
+          "compared": 7,
+          "mismatches": 0,
+          "samples": []
+        },
+        "EXCLUDED_FOLDER_OPAQUE": {
+          "status": "PASS",
+          "compared": 1,
+          "mismatches": 0,
+          "samples": []
+        },
+        "SOURCE_ROOT_CLEARED": {
+          "status": "PASS",
+          "compared": 9,
+          "mismatches": 0,
+          "samples": []
+        },
+        "PERMISSIONS": {
+          "status": "PASS",
+          "compared": 9,
+          "mismatches": 0,
+          "samples": []
+        }
+      },
+      "pre_objects": 4258,
+      "post_objects": 4258
+    },
+    "stop_reason": ""
+  }
+]

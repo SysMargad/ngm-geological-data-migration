@@ -1,0 +1,144 @@
+{
+ "files": [
+  {
+   "capabilities": {
+    "canAddChildren": false,
+    "canEdit": false,
+    "canMoveItemWithinDrive": false,
+    "canTrash": false
+   },
+   "createdTime": "2026-11-27T06:41:09.894Z",
+   "etag": "MjAyNi0xMi0wM1QwMzowODoxNi44NjNa",
+   "fileExtension": "docx",
+   "fileSize": "489388",
+   "id": "1GYq6LP4mA1oeFw5ChXv_Xam5QALNl3-m",
+   "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "modifiedTime": "2026-12-03T03:08:16.863Z",
+   "parentId": "1gzWpyL2JRpvHvYNRSr_FOTZaa-qbYjHS",
+   "resourceUri": "googledrive://file/1GYq6LP4mA1oeFw5ChXv_Xam5QALNl3-m",
+   "title": "XV023222_BKH-MAG_Rationale_v01_20261124.docx",
+   "viewUrl": "https://drive.google.com/file/d/1GYq6LP4mA1oeFw5ChXv_Xam5QALNl3-m/view?usp=drivesdk",
+   "downloadRestriction": {},
+   "inheritedPermissionsDisabled": false,
+   "readOnly": false,
+   "sharedDriveId": "0ALYXe0C8n2JOUk9PVA",
+   "starred": false,
+   "trashed": false,
+   "writersCanShare": true
+  },
+  {
+   "capabilities": {
+    "canAddChildren": false,
+    "canEdit": false,
+    "canMoveItemWithinDrive": false,
+    "canTrash": false
+   },
+   "createdTime": "2026-12-02T07:17:09.280Z",
+   "etag": "MjAyNi0xMi0wM1QwMzowNToyOS42OTVa",
+   "fileExtension": "gpkg",
+   "fileSize": "98304",
+   "id": "1h0qKYTbeyNGcYG3SEPM3aib-ITqRPV50",
+   "mimeType": "application/geopackage+sqlite3",
+   "modifiedTime": "2026-12-03T03:05:29.695Z",
+   "parentId": "1TVguyvRklLuPF7Sm7EazrkZamhQNfFPo",
+   "resourceUri": "googledrive://file/1h0qKYTbeyNGcYG3SEPM3aib-ITqRPV50",
+   "title": "XV023222_BKH-MAG_Flight_Area_v02_20261202.gpkg",
+   "viewUrl": "https://drive.google.com/file/d/1h0qKYTbeyNGcYG3SEPM3aib-ITqRPV50/view?usp=drivesdk",
+   "downloadRestriction": {},
+   "inheritedPermissionsDisabled": false,
+   "readOnly": false,
+   "sharedDriveId": "0ALYXe0C8n2JOUk9PVA",
+   "starred": false,
+   "trashed": false,
+   "writersCanShare": true
+  },
+  {
+   "capabilities": {
+    "canAddChildren": false,
+    "canEdit": false,
+    "canMoveItemWithinDrive": false,
+    "canTrash": false
+   },
+   "createdTime": "2026-12-01T08:31:23.320Z",
+   "etag": "MjAyNi0xMi0wM1QwMzowNjo1NC40NDBa",
+   "fileExtension": "gpkg",
+   "fileSize": "98304",
+   "id": "1oEvUcR_ucMcq2Ifc1yqaAloJOuEUFtmC",
+   "mimeType": "application/geopackage+sqlite3",
+   "modifiedTime": "2026-12-03T03:06:54.440Z",
+   "parentId": "1x1s-VAMzHe_RW1Q9hzmDDl41SUz419jH",
+   "resourceUri": "googledrive://file/1oEvUcR_ucMcq2Ifc1yqaAloJOuEUFtmC",
+   "title": "AJ05_AJ06_AOI.gpkg",
+   "viewUrl": "https://drive.google.com/file/d/1oEvUcR_ucMcq2Ifc1yqaAloJOuEUFtmC/view?usp=drivesdk",
+   "downloadRestriction": {},
+   "inheritedPermissionsDisabled": false,
+   "readOnly": false,
+   "sharedDriveId": "0ALYXe0C8n2JOUk9PVA",
+   "starred": false,
+   "trashed": false,
+   "writersCanShare": true
+  },
+  {
+   "capabilities": {
+    "canAddChildren": false,
+    "canEdit": false,
+    "canMoveItemWithinDrive": false,
+    "canTrash": false
+   },
+   "createdTime": "2026-11-27T07:23:27.078Z",
+   "etag": "MjAyNi0xMi0wM1QwMzowNTowMS41NDha",
+   "fileExtension": "gpkg",
+   "fileSize": "98304",
+   "id": "1sB91sudAUeUkEX8sMhH5sTf1u0tCBgDf",
+   "mimeType": "application/octet-stream",
+   "modifiedTime": "2026-12-03T03:05:01.548Z",
+   "parentId": "1gzWpyL2JRpvHvYNRSr_FOTZaa-qbYjHS",
+   "resourceUri": "googledrive://file/1sB91sudAUeUkEX8sMhH5sTf1u0tCBgDf",
+   "title": "XV023222_BKH-MAG_Flight_Area_v01_20261127.gpkg",
+   "viewUrl": "https://drive.google.com/file/d/1sB91sudAUeUkEX8sMhH5sTf1u0tCBgDf/view?usp=drivesdk",
+   "downloadRestriction": {},
+   "inheritedPermissionsDisabled": false,
+   "readOnly": false,
+   "sharedDriveId": "0ALYXe0C8n2JOUk9PVA",
+   "starred": false,
+   "trashed": false,
+   "writersCanShare": true
+  },
+  {
+   "capabilities": {
+    "canAddChildren": false,
+    "canEdit": false,
+    "canMoveItemWithinDrive": false,
+    "canTrash": false
+   },
+   "createdTime": "2026-12-01T08:25:08.379Z",
+   "etag": "MjAyNi0xMi0wM1QwMzowNTo1MS4zNDha",
+   "fileExtension": "dbf",
+   "fileSize": "3479",
+   "id": "1pBU1nv1Up1u6If4KWtaK2ssYOCgjXyEJ",
+   "mimeType": "application/x-bytecode.python",
+   "modifiedTime": "2026-12-03T03:05:51.348Z",
+   "parentId": "1Eb6bM1NtMl_Osrhl_ZioJLuzJU3uvKo0",
+   "resourceUri": "googledrive://file/1pBU1nv1Up1u6If4KWtaK2ssYOCgjXyEJ",
+   "title": "BKH_IP_Uchastik.dbf",
+   "viewUrl": "https://drive.google.com/file/d/1pBU1nv1Up1u6If4KWtaK2ssYOCgjXyEJ/view?usp=drivesdk",
+   "downloadRestriction": {},
+   "inheritedPermissionsDisabled": false,
+   "readOnly": false,
+   "sharedDriveId": "0ALYXe0C8n2JOUk9PVA",
+   "starred": false,
+   "trashed": false,
+   "writersCanShare": true
+  }
+ ],
+ "_capture": {
+  "tool": "search_files (read-only)",
+  "captured_at": "2026-12-03",
+  "query": "'1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo' in ancestors and not '1lKI9SxFot2kQdnULCtXoP2uQ2WHq2krX' in ancestors and modifiedTime > '2026-12-02T07:27:14Z'",
+  "companion_queries": {
+   "createdTime > '2026-12-02T07:18:24Z' (same scope)": "0 results",
+   "trashed = true (same scope)": "1 result: 165QlRq3_yUPA_CgwkncBq0iuCgi5NjIW magarrow_plan.gpkg, modified 2026-11-27, not in the 2026-12-02 inventory (trashed before the scan) -> no change"
+  },
+  "purpose": "incremental source refresh since SCAN-BUDUUNKHAD-20261202-01 (max modified 2026-12-02T07:27:13.959Z)"
+ }
+}

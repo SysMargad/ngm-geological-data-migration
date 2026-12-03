@@ -1,0 +1,969 @@
+{
+  "_comment": "BuduunKhad project configuration. Every identity value carries evidence_status (what the source shows) and approval_status (user decision). Only approval_status=APPROVED values make migration actions executable. Only values marked APPROVED were decided by the user (see approval_ref); all others are evidence-backed candidates.",
+  "config_version": "BK-CFG-0.4",
+  "master_version": "GDA_v1.1",
+  "naming_standard_version": "GDA_NAMES_v1.1",
+  "mode": "MIGRATION_PLAN",
+  "allow_production_write": false,
+  "project_key": {
+    "value": "BUDUUNKHAD",
+    "evidence_status": "PROPOSED_FROM_PROJECT_NAME",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F004"
+    ]
+  },
+  "project_name": {
+    "value": "Buduun Khad (Бүдүүн хад)",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F001",
+      "ENTITY_EVIDENCE:F002"
+    ]
+  },
+  "project_abbr": {
+    "value": "BK",
+    "evidence_status": "STATED_IN_DOCUMENT_CONFLICTING_ALIASES_BKH_BH",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F014",
+      "ENTITY_EVIDENCE:F018",
+      "ENTITY_EVIDENCE:F019"
+    ]
+  },
+  "license_id": {
+    "value": "XV-023222",
+    "evidence_status": "STATED_IN_DOCUMENT",
+    "approval_status": "NOT_APPROVED",
+    "evidence_ref": [
+      "ENTITY_EVIDENCE:F005",
+      "ENTITY_EVIDENCE:F006"
+    ]
+  },
+  "campaigns": [
+    {
+      "year": {
+        "value": 2026,
+        "evidence_status": "STATED_IN_DOCUMENT",
+        "approval_status": "NOT_APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F020"
+        ]
+      },
+      "project_code": {
+        "value": "BK26",
+        "evidence_status": "OBSERVED_AS_SAMPLE_PREFIX_AND_DATASET_LABEL_NOT_DECLARED_OFFICIAL",
+        "approval_status": "APPROVED",
+        "evidence_ref": [
+          "ENTITY_EVIDENCE:F015",
+          "ENTITY_EVIDENCE:F016",
+          "ENTITY_EVIDENCE:F017"
+        ],
+        "approved_by": "PROJECT_OWNER",
+        "approval_ref": "USER_DECISION_2026-12-02"
+      },
+      "area_input_status": "NOT_APPLICABLE_WHOLE_AREA",
+      "areas": []
+    }
+  ],
+  "area_model": {
+    "_comment": "Reusable area model: WHOLE_AREA (no designated subareas) or MULTI_AREA (approved subarea register). Values below were stated and approved by the user in the project configuration correction of 2026-12-02.",
+    "area_mode": {
+      "value": "WHOLE_AREA",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "project_has_subareas": {
+      "value": false,
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_approved": true,
+    "whole_area_folder": {
+      "value": "Whole Area",
+      "evidence_status": "USER_STATED",
+      "approval_status": "APPROVED",
+      "evidence_ref": [
+        "USER_CONFIG_CORRECTION_2026-12-02"
+      ]
+    },
+    "whole_area_code": {
+      "value": null,
+      "approval_status": "NOT_APPLICABLE",
+      "note": "No artificial area code (e.g. WA) is assigned; existing sample/trench/pit/drillhole IDs are preserved unchanged."
+    },
+    "subarea_register_status": "CONFIRMED_EMPTY"
+  },
+  "observed_spatial_labels": [
+    {
+      "label": "P1-P5",
+      "kind": "PROSPECTS",
+      "evidence_ref": "ENTITY_EVIDENCE:F022",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "AJ-01+02, AJ-05, AJ-06",
+      "kind": "BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F023",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "BT-1A, BT-1B",
+      "kind": "IP_TARGET_BLOCKS",
+      "evidence_ref": "ENTITY_EVIDENCE:F025",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "MZ-01..MZ-15",
+      "kind": "ZONES",
+      "evidence_ref": "ENTITY_EVIDENCE:F028",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    },
+    {
+      "label": "A1",
+      "kind": "PIT_SEARCH_AREA",
+      "evidence_ref": "ENTITY_EVIDENCE:F029",
+      "note": " Observed label only; NOT a designated subarea (BK has no subareas). Not used for paths or IDs."
+    }
+  ],
+  "naming_adapters": [
+    {
+      "adapter_id": "NA-WA-01",
+      "token": "AREA_CODE",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "OMIT_AREA_CODE",
+      "proposal": "Where a master filename/folder pattern requires [AREA_CODE] and the project has no subareas, omit the [AREA_CODE] segment together with its joining separator (e.g. [PROJECT_CODE]-[AREA_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx -> [PROJECT_CODE]_INVENTORY_SUMMARY_P0_v01.xlsx). No WA or other artificial code is inserted.",
+      "affected_master_items": [
+        "TR-AR01",
+        "TR-AR02",
+        "TR-AR03",
+        "TR-AR04",
+        "TR-AR05",
+        "DR-D09",
+        "DR-D10"
+      ],
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02",
+      "source_ref": "User correction 2026-12-02; master §03 Whole Area area_scope"
+    },
+    {
+      "adapter_id": "NA-WA-02",
+      "token": "AREA_ID",
+      "applies_when_area_mode": "WHOLE_AREA",
+      "adapter_type": "AREA_ID_TO_PROJECT_CODE",
+      "proposal": "Master §03 defines AREA_ID = PROJECT_CODE-AREA_CODE. Without subareas, [AREA_ID] in project-wide names resolves to [PROJECT_CODE] only (e.g. [AREA_ID]_PROCESSING_DASHBOARD.xlsx -> [PROJECT_CODE]_PROCESSING_DASHBOARD.xlsx; [AREA_ID]_QField -> [PROJECT_CODE]_QField). Existing pit/line IDs are NOT rewritten.",
+      "affected_master_items": [
+        "PI-F12",
+        "8. Pitting/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/03. QField Returns/[AREA_ID]_QField",
+        "N007",
+        "N024",
+        "N025",
+        "N026",
+        "N060"
+      ],
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02",
+      "source_ref": "User correction 2026-12-02; master §03 AREA_ID definition"
+    }
+  ],
+  "timezone": {
+    "value": "Asia/Ulaanbaatar",
+    "evidence_status": "USER_STATED",
+    "approval_status": "APPROVED",
+    "approval_ref": "USER_DECISION_2026-12-02"
+  },
+  "crs_refs": [
+    {
+      "value": "EPSG:32647",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F056"
+      ]
+    }
+  ],
+  "vertical_datum": null,
+  "laboratories": [
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "lab_folder": {
+        "value": "SGS",
+        "evidence_status": "OBSERVED_IN_FOLDER_NAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F041"
+      ]
+    },
+    {
+      "lab_uid": null,
+      "lab_code": {
+        "value": "HRRG",
+        "evidence_status": "OBSERVED_IN_FILENAME",
+        "approval_status": "NOT_APPROVED"
+      },
+      "lab_folder": null,
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F045"
+      ]
+    }
+  ],
+  "approved_instruments": [],
+  "instrument_candidates": [
+    {
+      "instrument": "Vanta pXRF",
+      "serial": "840502",
+      "evidence_status": "STATED_IN_DOCUMENT",
+      "approval_status": "NOT_APPROVED",
+      "evidence_ref": [
+        "ENTITY_EVIDENCE:F046"
+      ]
+    }
+  ],
+  "historical_surveys": [],
+  "remote_surveys": [],
+  "field_returns": [],
+  "geophysics_surveys": [],
+  "instrument_sessions": [],
+  "submissions": [],
+  "trench_register": [],
+  "trench_register_input_status": "NOT_PROVIDED",
+  "pit_line_register": [],
+  "pit_register": [],
+  "pit_register_input_status": "NOT_PROVIDED",
+  "drillhole_register": [],
+  "drillhole_register_input_status": "NOT_PROVIDED",
+  "rig_register": [],
+  "crew_register": [],
+  "target_register": [],
+  "approved_id_aliases": [],
+  "approved_sop_refs": [],
+  "qa_thresholds": {},
+  "naming_policy": "PRESERVE_ORIGINALS",
+  "approved_source_profiles": [],
+  "approved_naming_exceptions": [],
+  "approved_product_codes": [],
+  "approved_name_overrides": [],
+  "validated_hole_routing": "DIRECT_HOLE",
+  "production_root": null,
+  "approved_by": null,
+  "approval_ref": null,
+  "source": {
+    "source_root_id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+    "source_root_name_observed": "1. Exploration Stage ",
+    "source_root_name_expected": "1. Exploration Stage",
+    "shared_drive_id": "0ALYXe0C8n2JOUk9PVA",
+    "gda_branch_name": "1. Geological Data Acquisition",
+    "gda_branch_id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+    "non_gda_branch_names": [
+      "2. Geological Data Management",
+      "3. Geological Interpretation & Modeling",
+      "4. Resource Definition",
+      "5. Metallurgy - Geotech - Hydro",
+      "6. Exploration Reporting",
+      "7. Project Management"
+    ]
+  },
+  "archive_decisions": {
+    "D-ARCH-02": {
+      "value": "ARCHIVE_INTACT",
+      "allowed_values": [
+        "ARCHIVE_INTACT",
+        "RETAIN_IN_PLACE"
+      ],
+      "scope": "Exploration Stage domains 2-7 and root files (outside 1. Geological Data Acquisition)",
+      "effect": "Relocated intact (IDs, names, hierarchy preserved) into 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/; no active copy is made because GDA v1.1 governs domain 1 only.",
+      "approval_status": "APPROVED",
+      "approved_by": "PROJECT_OWNER",
+      "approval_ref": "USER_DECISION_2026-12-02"
+    }
+  },
+  "config_history": [
+    {
+      "version": "BK-CFG-0.2",
+      "copy": "config/history/project_config_BK-CFG-0.2.json",
+      "replaced_on": "2026-12-02",
+      "change": "User approved project_code BK26, NA-WA-01, NA-WA-02, D-ARCH-02=ARCHIVE_INTACT, timezone Asia/Ulaanbaatar"
+    },
+    {
+      "version": "BK-CFG-0.3",
+      "copy": "config/history/project_config_BK-CFG-0.3.json",
+      "replaced_on": "2026-12-02",
+      "change": "Added PROPOSED token_assignments and path_component_aliases from content review of NEEDS_REVIEW files (not approved)."
+    }
+  ],
+  "token_assignments": [
+    {
+      "assignment_id": "TA-DATE-001",
+      "token": "DATE",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/Daily_points_and_route/Return/(\\d{4})[. ](\\d{2})[. ](\\d{2})(/|$)"
+      },
+      "evidence": "Return day folders are named by field date (YYYY.MM.DD or 'YYYY MM DD'); value copied verbatim from the folder name, no date inferred from modified time.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value_template": "{1}-{2}-{3}"
+    },
+    {
+      "assignment_id": "TA-DATE-002",
+      "token": "DATE",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/1\\. Mapping & Sampling/BK26_Qfield_Raw_data/(\\d{4})(\\d{2})(\\d{2})_"
+      },
+      "evidence": "BK26_Qfield_Raw_data folders are named by a field date range (e.g. 20260606_07). DATE = stated range start; the full range folder is preserved below the DATE folder.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value_template": "{1}-{2}-{3}"
+    },
+    {
+      "assignment_id": "TA-SUB-UB122895",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB122895\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB122895 (CERT_ID) lists client reference 381519; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381519"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123223",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123223\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123223 (CERT_ID) lists client reference 381619; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123224",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123224\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123224 (CERT_ID) lists client reference 381619-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619-1"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123225",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123225\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123225 (CERT_ID) lists client reference 381619-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "381619-2"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123240",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123240\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123240 (CERT_ID) lists client reference 260613; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123241",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123241\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123241 (CERT_ID) lists client reference 260613-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-1"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123242",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123242\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123242 (CERT_ID) lists client reference 260613-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-2"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123243",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123243\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123243 (CERT_ID) lists client reference 260613-3; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260613-3"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123381",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123381\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123381 (CERT_ID) lists client reference 260617; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123382",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123382\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123382 (CERT_ID) lists client reference 260617-1; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-1"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123383",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123383\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123383 (CERT_ID) lists client reference 260617-2; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-2"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123384",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123384\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123384 (CERT_ID) lists client reference 260617-3; SUBMISSION_ID = client reference, CERT_ID kept as file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260617-3"
+    },
+    {
+      "assignment_id": "TA-SUB-UB123388",
+      "token": "SUBMISSION_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/3\\. Geochemistry/1\\. Raw_Data/SGS_Lab_result/UB123388\\.(CSV|PDF)$"
+      },
+      "evidence": "SGS certificate UB123388 (CERT_ID) lists client reference 260717-4; SUBMISSION_ID = client reference, CERT_ID kept as file name. Client reference reads 260717-4 although received 17-Jun-26 (possible typo for 260617-4); kept verbatim.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "260717-4"
+    },
+    {
+      "assignment_id": "TA-SID-ASTER-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/(0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9\\.1 Aster raw data/[^/]*00409052005043503|0\\.1\\. Processed data/ASTER_Project/)"
+      },
+      "evidence": "ASTER L1B granule 00409052005043503 (acquired 2005-09-05) named in the raw HDF file names; ASTER_Project processing derives from this granule.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "AST_L1B_00409052005043503"
+    },
+    {
+      "assignment_id": "TA-SID-S2-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/09_Remote_Sensing_and_Satellite_Imagery/9\\.[12] [^/]+/[^/]*T46TGS"
+      },
+      "evidence": "Sentinel-2 product name of the .SAFE.zip (tile T46TGS, 2025-05-28); the T46TGS raster filed under 9.1 Aster is the same tile/date.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044"
+    },
+    {
+      "assignment_id": "TA-SID-K2-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/(0\\. Raw Data|0\\.1\\. Processed data)/09_Remote_Sensing_and_Satellite_Imagery/9\\.4\\.? Kompsat2/"
+      },
+      "evidence": "KOMPSAT-2 MSC scene id MSC_111127030410_28454 in every raw bundle file name; processed 9.4 rasters derive from this scene (data-room KOMPSAT2 register).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "MSC_111127030410_28454"
+    },
+    {
+      "assignment_id": "TA-SID-GOOGLE-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/9\\.3 Google Maps Imagery/[^/]*GoogleMaps_BasemapImagery_RGB_2p4m"
+      },
+      "evidence": "No provider scene id exists for Google basemap tiles; label copied from the file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "GoogleMaps_RGB_2p4m"
+    },
+    {
+      "assignment_id": "TA-SID-GOOGLE-02",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/9\\.3 Google Maps Imagery/[^/]*GoogleMaps_EPSG3857_0p15m"
+      },
+      "evidence": "No provider scene id exists for Google basemap tiles; label copied from the file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "GoogleMaps_RGB_0p15m"
+    },
+    {
+      "assignment_id": "TA-SID-GDEM-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/ASTER-GDEM-v3_N45E096_"
+      },
+      "evidence": "ASTER GDEM v3 tile N45E096 (official granule naming ASTGTMV003_N45E096); sensor confirmed by data-room DEM register.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "ASTGTMV003_N45E096"
+    },
+    {
+      "assignment_id": "TA-SID-ALOS-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "/10_DEM_Topography_and_Terrain/[^/]*ALOS-PALSAR_"
+      },
+      "evidence": "ALOS PALSAR 12.5 m DEM and its hillshade/slope derivatives; no granule id in file names -> label copied from file name (DERIVED_FROM_FILENAME).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "ALOS-PALSAR_DEM_12p5m"
+    },
+    {
+      "assignment_id": "TA-SID-IP-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/2\\. Geophysics/(0\\. Planning/IP planning/|1\\. Raw_Data/IP/|2\\. Processed_Data/|3\\. Deliverables/IP_3D_viewer)"
+      },
+      "evidence": "IP plan documents and GIS are named BH_BT1AB_IP_*; raw line folders BT-1A-01..05 / BT-1B-01..07 match the 200 m plan line count (5+7).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BH_BT1AB_IP"
+    },
+    {
+      "assignment_id": "TA-SID-MAG-01",
+      "token": "SURVEY_ID",
+      "match": {
+        "path_prefix": [
+          "1. Geological Data Acquisition/2. Geophysics/0. Planning/magarrow planning/"
+        ]
+      },
+      "evidence": "MagArrow planning files are named XV023222_BKH-MAG_*; rationale v05 defines flight areas BKH-MAG-01..03.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BKH-MAG"
+    },
+    {
+      "assignment_id": "TA-HIST-4186",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/(1987_MN_L47-XIX_|2013_MN_L47-XIX_GoldOccurrenceDescriptions_[^/]*4186)"
+      },
+      "evidence": "1987 V/O Technoexport L-47-XIX 1:200 000 survey; report number 4186 printed on the legend sheet and in the gold-occurrence file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "REPORT-4186"
+    },
+    {
+      "assignment_id": "TA-HIST-7255",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/(2013_MN_Namalzakh_|2011_MN_Namalzakh_|XV023222_Buduunkhad_Report7255_)"
+      },
+      "evidence": "2013 Namalzakh L-47-74-A 1:50 000 survey; report number 7255 printed on maps/registers; 2011 field notebook belongs to the same survey.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "REPORT-7255"
+    },
+    {
+      "assignment_id": "TA-HIST-AMS2017",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/Regional_MetallogenicMap_"
+      },
+      "evidence": "National 1:500 000 metallogenic map sheet L-47-B (Talshand), AMS-2017 project (2020 map, 2021 explanatory books).",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "AMS-2017"
+    },
+    {
+      "assignment_id": "TA-HIST-MUGZ500",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/MUGZ500_Geomed2013_"
+      },
+      "evidence": "MUGZ-500 explanatory text pages (Geomed 2013), per file names.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "MUGZ500-GEOMED2013"
+    },
+    {
+      "assignment_id": "TA-HIST-TUM2017",
+      "token": "HIST_SURVEY_ID",
+      "match": {
+        "path_regex": "^1\\. Geological Data Acquisition/0\\. Raw Data/[^/]+/[^/]*Tumurtogoo_2017"
+      },
+      "evidence": "Tectonic subdivision map of Mongolia (Tumurtogoo 2017), per file name.",
+      "evidence_ref": "",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "TUMURTOGOO-2017"
+    },
+    {
+      "assignment_id": "TA-LINE-1zRrMPvF",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1zRrMPvFgOi2rSf_gdGnBriCMFOl4zQRJ"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-01 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1zRrMPvFgOi2rSf_gdGnBriCMFOl4zQRJ",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-01"
+    },
+    {
+      "assignment_id": "TA-LINE-10A0BCMd",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "10A0BCMdx_giyrChI7W7vCVrMXT_ZNUPR"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-02 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "10A0BCMdx_giyrChI7W7vCVrMXT_ZNUPR",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-02"
+    },
+    {
+      "assignment_id": "TA-LINE-1-Dyayfj",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1-DyayfjiJV-Km_Cf-r7DTkQSSLYHqVDZ"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-03 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1-DyayfjiJV-Km_Cf-r7DTkQSSLYHqVDZ",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-03"
+    },
+    {
+      "assignment_id": "TA-LINE-1RLSGu4G",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1RLSGu4GVq3bwXjX79Dg3L12UKICn_pk7"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L5 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1RLSGu4GVq3bwXjX79Dg3L12UKICn_pk7",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L5"
+    },
+    {
+      "assignment_id": "TA-LINE-1zpNEzLA",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1zpNEzLAmYv3ozpMD7_0eAxrwdZHe8Bqu"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L5 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1zpNEzLAmYv3ozpMD7_0eAxrwdZHe8Bqu",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L5"
+    },
+    {
+      "assignment_id": "TA-LINE-1DiAdVbU",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1DiAdVbUGQw_jdRTAzOcmSE-FTBPzO3kF"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L6 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1DiAdVbUGQw_jdRTAzOcmSE-FTBPzO3kF",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L6"
+    },
+    {
+      "assignment_id": "TA-LINE-1Kgl0l9e",
+      "token": "LINE_ID",
+      "match": {
+        "file_ids": [
+          "1Kgl0l9eHiETtYgixHoK-lrBdZbl50snP"
+        ]
+      },
+      "evidence": "Scanned pit log sheet; pit ids on the sheet / coordinates match pit line BK26-A1-L7 in the 'all sampling' pit journal (pit ids preserved verbatim).",
+      "evidence_ref": "1Kgl0l9eHiETtYgixHoK-lrBdZbl50snP",
+      "approval_status": "PROPOSED",
+      "proposed_on": "2026-12-02",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "value": "BK26-A1-L7"
+    }
+  ],
+  "path_component_aliases": [
+    {
+      "alias_id": "PA-001",
+      "source": "BM 12/01 ",
+      "target": "BM 12-01",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Trench planning run folder: '/' is not portable and trailing space is unsafe. Date label kept, separator '-'."
+    },
+    {
+      "alias_id": "PA-002",
+      "source": "PE 11/30",
+      "target": "PE 11-30",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Trench planning run folder: '/' is not portable. Label kept, separator '-'."
+    }
+  ],
+  "name_overrides": [
+    {
+      "override_id": "NO-1iM78yFC",
+      "file_id": "1iM78yFCrHcijHVt2Rs6pUWSMkj0NOLVy",
+      "original_name": "2026/05/27 Field_Team_Daily_Report.docx",
+      "name": "2026-05-27_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1bnHwR0L",
+      "file_id": "1bnHwR0LnZm-Mq0DjEBbWElnyWjsOr91W",
+      "original_name": "2026/05/28 Field_Team_Daily_Report.docx",
+      "name": "2026-05-28_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1tCKPCJx",
+      "file_id": "1tCKPCJxxYUYn3BSZKYdlM5GERCuPKHZD",
+      "original_name": "2026/05/29 Field_Team_Daily_Report.docx",
+      "name": "2026-05-29_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1R2Nx_md",
+      "file_id": "1R2Nx_mdWctpYsZQ0z90-mP6VJ7a7PzVk",
+      "original_name": "2026/05/30 Field_Team_Daily_Report.docx",
+      "name": "2026-05-30_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1vgyTnp-",
+      "file_id": "1vgyTnp-Xun8rhpLqStJZu-weOHpePv8y",
+      "original_name": "2026/05/31 Field_Team_Daily_Report.docx",
+      "name": "2026-05-31_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1CJcg89y",
+      "file_id": "1CJcg89yJ5k0ewiMBF49rJQ_dKgqGWS_-",
+      "original_name": "2026/06/01 Field_Team_Daily_Report.docx",
+      "name": "2026-06-01_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1j0_9WeV",
+      "file_id": "1j0_9WeVhys_bNF5XMgI3dhhiCXKpfBmP",
+      "original_name": "2026/06/02 Field_Team_Daily_Report.docx",
+      "name": "2026-06-02_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1pEZNFL9",
+      "file_id": "1pEZNFL9XEW164ULdELdwLz1Y6K-gv91Y",
+      "original_name": "2026/06/03 Field_Team_Daily_Report.docx",
+      "name": "2026-06-03_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1tD60stn",
+      "file_id": "1tD60stnxpXLQbSe7GYHvlkvJgZ1EJVLl",
+      "original_name": "2026/06/04 Field_Team_Daily_Report.docx",
+      "name": "2026-06-04_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1zVDVgcN",
+      "file_id": "1zVDVgcNMAfbwf3chxWlsFyz9kGbuLbrJ",
+      "original_name": "2026/06/05 Field_Team_Daily_Report.docx",
+      "name": "2026-06-05_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1jTdNGWr",
+      "file_id": "1jTdNGWrt83H5Y5WYuKm-KZTOCsn64XUw",
+      "original_name": "2026/06/06 Field_Team_Daily_Report.docx",
+      "name": "2026-06-06_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1VpSRmgm",
+      "file_id": "1VpSRmgm1yCZF-5hRAcFVOQNUmdz0W_0d",
+      "original_name": "2026/06/07 Field_Team_Daily_Report.docx",
+      "name": "2026-06-07_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1MEFkCBv",
+      "file_id": "1MEFkCBvVdr9KsVw-QSNPkJkiXBMOi1OX",
+      "original_name": "2026/06/08 Field_Team_Daily_Report.docx",
+      "name": "2026-06-08_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-11RgK-M9",
+      "file_id": "11RgK-M97HXhOQaW2ixtY-JfElRp_qGpf",
+      "original_name": "2026/06/09 Field_Team_Daily_Report.docx",
+      "name": "2026-06-09_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1MulsPau",
+      "file_id": "1MulsPauwtLTQwUVAwhV7_gtUdk-UmtwV",
+      "original_name": "2026/06/10 Field_Team_Daily_Report.docx",
+      "name": "2026-06-10_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1S6pbr0K",
+      "file_id": "1S6pbr0KJQeKeY9AxvlP7AGZvyax3AFtg",
+      "original_name": "2026/06/11 Field_Team_Daily_Report.docx",
+      "name": "2026-06-11_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    },
+    {
+      "override_id": "NO-1bsIaNs_",
+      "file_id": "1bsIaNs_mTaitOi4bOG8lcEco0E5s5_CN",
+      "original_name": "2026/06/12 Field_Team_Daily_Report.docx",
+      "name": "2026-06-12_Field_Team_Daily_Report.docx",
+      "approval_status": "PROPOSED",
+      "proposal_ref": "REVIEW_RESOLUTION_2026-12-02",
+      "evidence": "Original name contains '/', which is not a portable file name; date and title kept."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "rules_version": "EXCL-1.0",
+  "excluded_roots": [
+    {"folder_id": "1lKI9SxFot2kQdnULCtXoP2uQ2WHq2krX", "expected_name": "0. BuduunKhad_Exploration_Work_Flow",
+     "policy": "ARCHIVE_ONLY_PRESERVE_INTACT", "inspect_descendants": false, "follow_shortcuts_into": false,
+     "reason": "User instruction: excluded from active migration; preserved intact in original archive; never copied to active structure."}
+  ],
+  "shortcut_policy": "RECORD_NEVER_FOLLOW",
+  "outside_boundary_policy": "REJECT"
+}

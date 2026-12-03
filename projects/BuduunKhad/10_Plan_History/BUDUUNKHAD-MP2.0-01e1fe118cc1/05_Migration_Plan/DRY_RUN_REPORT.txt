@@ -1,0 +1,28 @@
+DRY RUN REPORT (MOCK DRIVE – NO PRODUCTION OPERATIONS)
+========================================================================
+Plan version: BUDUUNKHAD-MP2.0-01e1fe118cc1
+Plan hash   : 01e1fe118cc162bf1b2b7875b92057586a5d22f3546fcc303699ebfda927ab1b
+Mode        : DRY_RUN on an in-memory mock built from inventoried metadata.
+              Excluded folder modelled as one opaque object (no descendants).
+
+Pass A_CAPABILITIES_AS_INVENTORIED
+  status=HOLD stopped=True actions=3799 done=2 reused=0
+  done_by_stage={"S0_PRECHECK": 2}
+  mock mutating calls={}
+  objects before/after=4259/4259
+  HOLD ACT-B5DB27CAC9E1FD84: CAPABILITY: cannot add children to anchor 1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo
+  archive_integrity={"ARCHIVE_INTEGRITY": "NOT_REACHED"}
+
+Pass B_CAPABILITIES_SIMULATED_GRANTED
+  status=COMPLETED stopped=False actions=3799 done=3799 reused=0
+  done_by_stage={"S0_PRECHECK": 4, "S1_ARCHIVE_CREATE": 6, "S2_ARCHIVE_MOVE": 9, "S3_ARCHIVE_VERIFY": 2, "S4_FOLDER_CREATE": 748, "S5_REGISTER_CREATE": 92, "S6_COPY": 2937, "S7_POST_VERIFY": 1}
+  mock mutating calls={"create_folder": 754, "move_file": 9, "create_file": 92, "copy_file": 2937}
+  objects before/after=4259/8042
+  audit={"originals_missing": 0, "original_names_changed": 0, "copy_actions": 2937, "verified_copy_mappings": 2937, "bad_mappings": 0, "unplanned_new_objects": 0, "count_reconciliation": "PASS"}
+  archive_integrity={"ARCHIVE_INTEGRITY": "PASS", "pre_objects": 4258, "post_objects": 4258, "failed_checks": []}
+
+Interpretation:
+  Pass A shows what an execution under the currently reported connector capabilities would do: it HOLDs at the
+  capability gate before any mutation. Pass B proves the deterministic sequence end-to-end on the mock (archive
+  gate, skeleton, registers, copies, verification, idempotent checkpoints). Neither pass is an approval.
+PRODUCTION_EXECUTION = NOT_AUTHORIZED

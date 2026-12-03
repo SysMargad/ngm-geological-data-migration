@@ -1,0 +1,63 @@
+{
+  "config_version": "MIG-CFG-1.0",
+  "project_dir": "projects/BuduunKhad",
+  "database": "data/migration.db",
+  "standards_dir": "standards",
+  "master_file": "standards/Geological_Data_Acquisition_Master_Folder_Standard_v1.1.txt",
+  "generic_classification_rules": "standards/classification_rules.json",
+  "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+  "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json",
+  "connector_pages": [
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+    "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+  ],
+  "package_name": "BuduunKhad_Migration_Planning_v2.0",
+  "package_file_prefix_policy": "USE_APPROVED_PROJECT_CODE_ELSE_PROJECT_KEY_CANDIDATE",
+  "gda_root_name": "1. Geological Data Acquisition",
+  "archive_layout": {
+    "archive_root": "99. Archive",
+    "legacy": "01. Legacy Folder Structure",
+    "records": "02. Migration Records",
+    "duplicates": "03. Duplicate Quarantine",
+    "needs_review": "04. Needs Review",
+    "migration_date_token": "[ACTUAL_MIGRATION_DATE]"
+  },
+  "archive_scope": "GDA_LEGACY_CHILDREN",
+  "archive_scope_note": "Children of the existing '1. Geological Data Acquisition' folder (legacy structure incl. the excluded workflow folder) are relocated intact into 99. Archive/01. Legacy Folder Structure/[ACTUAL_MIGRATION_DATE]/1. Geological Data Acquisition/. The GDA folder object itself is retained and receives the new 0-9 skeleton. Exploration Stage domains 2-7 and root files are RETAINED IN PLACE (REFERENCE_ONLY) pending decision D-ARCH-02.",
+  "non_gda_policy": "RETAIN_IN_PLACE_REFERENCE_ONLY",
+  "max_execution_batch_actions": 200,
+  "portable_path_max": 240,
+  "component_max_bytes": 180,
+  "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+  "project_workspaces": {
+    "BUDUUNKHAD": {
+      "project_dir": "projects/BuduunKhad",
+      "database": "data/migration.db",
+      "base_config": "config/project_config.json",
+      "connector_pages": [
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/bulk_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/verify_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck_*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/recheck2_q*_page_*.json",
+        "projects/BuduunKhad/01_Inventory/raw_connector_pages/incremental_*_page_*.json"
+      ],
+      "connector_pages_dir": "projects/BuduunKhad/01_Inventory/raw_connector_pages",
+      "project_classification_rules": "projects/BuduunKhad/02_Project_Configuration/classification_rules.project.json",
+      "entity_evidence": "projects/BuduunKhad/02_Project_Configuration/ENTITY_EVIDENCE.json"
+    }
+  },
+  "project_workspaces_note": "Batch (PROJECT_LIST) workspaces. Projects not listed here get projects/_BATCH/<KEY>/ and data/projects/<KEY>/migration.db.",
+  "artifact_version": "v02",
+  "_artifact_version_note": "Version suffix of the regenerated deliverables (workbook, dashboard, summaries, manifest workbook); v02 = final pre-migration correction 2026-12-03.",
+  "plan_change_notes": [
+    "Final pre-migration correction 2026-12-03 (config BK-CFG-0.6, everything new is PROPOSED)",
+    "Incremental source refresh SCAN-BUDUUNKHAD-20261203-INC01: 5 files changed after the 2026-12-02 scan (SOURCE_CHANGE_REGISTER.csv)",
+    "Evidence register EVR-PXRF-RC-SAMPLE-DAY (Vanta reading tables) + families NF-12 IP lines, NF-13 RC photos, NF-14/15 satellite scenes",
+    "NF-05/06 event equivalence: a QField return ZIP, its unzipped folder and same-name+size re-deliveries share one logical dataset",
+    "DR-01 checksum register: 20 groups identical, Plan_test.gpkg (GEO-001) content differs -> not merged (GEO-001 bundle on hold), 3 groups >10 MB unverified",
+    "Native Google conversions are no longer members of byte-format bundles (UB123224 Sheets conversion -> archive only, CSV+PDF pair copied)"
+  ]
+}

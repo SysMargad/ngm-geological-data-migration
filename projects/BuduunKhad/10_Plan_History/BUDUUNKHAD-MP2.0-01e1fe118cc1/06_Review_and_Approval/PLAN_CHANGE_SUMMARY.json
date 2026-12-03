@@ -1,0 +1,68 @@
+{
+  "old": {
+    "plan_version": "BUDUUNKHAD-MP2.0-34162afafb0e",
+    "plan_hash": "34162afafb0eab11eb03f8d8d70a1f11724ec20833352a3109536766280b35b4",
+    "actions": 4349,
+    "executable_actions": 0,
+    "target_folders": 826,
+    "migration_action": {
+      "ARCHIVE_ONLY": 255,
+      "COPY_BUNDLE": 1804,
+      "COPY_KEEP_ORIGINAL": 1599,
+      "COPY_RENAME": 17,
+      "NEEDS_REVIEW": 51
+    },
+    "review_status": {
+      "NEEDS_REVIEW": 51,
+      "PENDING_INPUT_APPROVAL": 3495,
+      "PENDING_PLAN_APPROVAL": 180
+    },
+    "naming_disposition": {
+      "NOT_APPLICABLE_NO_ACTIVE_COPY": 255,
+      "NOT_APPLICABLE_OUT_OF_GDA_SCOPE": 59,
+      "REVIEW": 3412
+    }
+  },
+  "new": {
+    "plan_version": "BUDUUNKHAD-MP2.0-01e1fe118cc1",
+    "plan_hash": "01e1fe118cc162bf1b2b7875b92057586a5d22f3546fcc303699ebfda927ab1b",
+    "actions": 3799,
+    "executable_actions": 0,
+    "target_folders": 754,
+    "migration_action": {
+      "ARCHIVE_ONLY": 255,
+      "COPY_BUNDLE": 1700,
+      "COPY_KEEP_ORIGINAL": 1237,
+      "NEEDS_REVIEW": 534
+    },
+    "review_status": {
+      "NEEDS_REVIEW": 534,
+      "PENDING_INPUT_APPROVAL": 3012,
+      "PENDING_PLAN_APPROVAL": 180
+    },
+    "naming_disposition": {
+      "NOT_APPLICABLE_NO_ACTIVE_COPY": 255,
+      "NOT_APPLICABLE_OUT_OF_GDA_SCOPE": 59,
+      "REVIEW": 3412
+    },
+    "naming_category": {
+      "C": 2512,
+      "D": 366,
+      "NOT_APPLICABLE": 789,
+      "X": 59
+    }
+  },
+  "files_changed": 483,
+  "field_changes": {
+    "migration_action": 483,
+    "target_folder_path": 483,
+    "proposed_physical_filename": 483,
+    "controlled_logical_filename": 483,
+    "review_status": 483
+  },
+  "action_transitions": {
+    "COPY_KEEP_ORIGINAL -> NEEDS_REVIEW": 362,
+    "COPY_BUNDLE -> NEEDS_REVIEW": 104,
+    "COPY_RENAME -> NEEDS_REVIEW": 17
+  }
+}

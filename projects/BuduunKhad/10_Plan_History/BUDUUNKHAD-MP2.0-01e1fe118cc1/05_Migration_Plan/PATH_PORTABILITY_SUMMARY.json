@@ -1,0 +1,46 @@
+{
+  "ACTIVE_COPY": {
+    "rows": 2937,
+    "from_root": {
+      "OK_LE_240": 1237,
+      "WARN_241_260": 275,
+      "FAIL_GT_260": 1425
+    },
+    "drive_desktop_min": {
+      "FAIL_GT_260": 2841,
+      "OK_LE_240": 45,
+      "WARN_241_260": 51
+    },
+    "zip": {
+      "OK_LE_240": 1171,
+      "WARN_241_260": 297,
+      "FAIL_GT_260": 1469
+    },
+    "component_gt_180": 0,
+    "pre_existing_gt_260": 446,
+    "gis_over_240_from_root": 683,
+    "planner_path_warning": 697,
+    "max_len_from_root": 405,
+    "max_drive_desktop_len_min": 485
+  },
+  "ARCHIVED_ORIGINAL": {
+    "rows": 3726,
+    "from_root": {
+      "OK_LE_240": 2069,
+      "WARN_241_260": 334,
+      "FAIL_GT_260": 1323
+    },
+    "drive_desktop_min": {
+      "FAIL_GT_260": 3248,
+      "OK_LE_240": 113,
+      "WARN_241_260": 365
+    },
+    "zip": {},
+    "component_gt_180": 0,
+    "pre_existing_gt_260": 509,
+    "gis_over_240_from_root": 507,
+    "planner_path_warning": 0,
+    "max_len_from_root": 376,
+    "max_drive_desktop_len_min": 456
+  }
+}

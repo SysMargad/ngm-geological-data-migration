@@ -1,0 +1,44 @@
+﻿conflict_id,raw_name,canonical_name,context,decision,approval_ref,status
+ALS-05C2CE244B76363C,БҮДҮҮН ХАД,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-F63BFB973DEC7690,Бүдүүн хад,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-9DD417229E1E7B51,Бүдүүнхад,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-D3544BA575197FF8,Buduun_Khad,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-8DE7CC9CF5A57892,Buduunkhad,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-EFE257C5119A6CCE,BuduunKhad,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-C292A403A1AE7608,BUDUUNKHAD,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-D270010C560FB5FF,Buduunhad,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-1C59F19EE7F57B9D,Buduun had,Buduun Khad (Бүдүүн хад),project_name,REVIEW,,REVIEW
+ALS-5B1775E6EA9E17AF,XV023222,XV-023222,license_id,REVIEW,,REVIEW
+ALS-5DC6A8B2F918E394,ХV-023222,XV-023222,license_id,REVIEW,,REVIEW
+ALS-C20DAED6938483B8,L23222,XV-023222,license_id,REVIEW,,REVIEW
+ALS-F998C88AFC3C39B1,BK,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-B3B23CA1087DB091,BK26,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-DD37E69647FA2171,Bk26,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-81250159C4CE320B,Bk-26,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-18EDD158A422391F,BKH,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-BCC3B70C3BBD97E8,BH,BK26 (needs confirmation),project_code,REVIEW,,REVIEW
+ALS-21B4A2066DE1E53D,AJ0102,AJ-01+02,area_code,REVIEW,,REVIEW
+ALS-807B60D5E3FADC6E,BKH-MAG-01,AJ-01+02,area_code,REVIEW,,REVIEW
+ALS-F040B8F2E6350FAC,AJ05 / BKH-MAG-02,AJ-05,area_code,REVIEW,,REVIEW
+ALS-6930A300738453A4,AJ06 / BKH-MAG-03,AJ-06,area_code,REVIEW,,REVIEW
+ALS-59EA0D615B88A1A0,BT1AB,BT-1A + BT-1B,area_code,REVIEW,,REVIEW
+ALS-DCB5BC8A04BAAD61,BK26-###Ss / BK26-###S / BK26-###Sa,BK26-###SS,sample_id_scheme,REVIEW,,REVIEW
+ALS-6708B0A5468A0FEE,BK26-###-#Rc / Bk26-###-#RC,BK26-###-#RC,sample_id_scheme,REVIEW,,REVIEW
+ALS-C301DCE5ADE8769D,BKТ-27-1CR (Cyrillic Т),BKT-##-#CR,sample_id_scheme,REVIEW,,REVIEW
+ALS-19778EAA6BB7674D,VANTA XRF / vantaXRF / chemistry-840502-*,Vanta pXRF SN 840502,instrument,REVIEW,,REVIEW
+ALS-F425A5B952EE5676,Sh,SH,operator_code,REVIEW,,REVIEW
+ALS-7B210608CD362EEF,Oreos 502d / Oreos 600c,OREAS 502b/502d/600c,other,REVIEW,,REVIEW
+ALS-C0CE310F2D87F1E0,BK26-001,BK26-001,sample_id,REVIEW,,REVIEW
+ALS-2141F262CC584FD5,Bk-26-001,BK26-001,sample_id,REVIEW,,REVIEW
+ALS-8D66D16BA7A3510A,Bk10RC,BK26-10RC,sample_id,REVIEW,,REVIEW
+ALS-AAC177E1F5ABFB2A,Bk26-10RC,BK26-10RC,sample_id,REVIEW,,REVIEW
+ALS-E7141E47105D9E68,Bk-11,BK26-11,sample_id,REVIEW,,REVIEW
+ALS-02303CC632901F34,Bk11,BK26-11,sample_id,REVIEW,,REVIEW
+ALS-DEDAA924D9092F6F,Bk-21RC,BK26-21RC,sample_id,REVIEW,,REVIEW
+ALS-49AE8D9014C7C872,Bk21RC,BK26-21RC,sample_id,REVIEW,,REVIEW
+NC-MIG-A951B1F488F3A90B,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT
+NC-MIG-8503438356841F1A,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT
+NC-MIG-A4941B3E0556BD5A,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT
+NC-MIG-E1818B533669469E,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT
+NC-MIG-D264B707A4041F36,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT
+NC-MIG-B9EAAD3F770C61AC,Plan_test.gpkg,,1. Exploration Stage/1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.05.25/GEO-001/Plan_test.gpkg,REVIEW,,CONFLICT

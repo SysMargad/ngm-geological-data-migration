@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-03",
+  "projects_total": 100,
+  "projects_by_status": {
+    "BROKEN_IN_SOURCE": 45,
+    "DEPENDENCIES_RESOLVE": 54,
+    "AT_RISK_OUTSIDE_BUNDLE": 1
+  },
+  "dependencies_by_status": {
+    "IN_BUNDLE": 2349,
+    "ABSOLUTE_PATH": 35,
+    "REMOTE_OR_SERVICE": 40,
+    "MISSING_IN_SOURCE": 270,
+    "OUTSIDE_BUNDLE": 1
+  },
+  "dependencies_after_migration": {
+    "PRESERVED": 2022,
+    "ALREADY_MACHINE_DEPENDENT": 35,
+    "NOT_A_DRIVE_FILE": 40,
+    "ALREADY_BROKEN_IN_SOURCE": 270,
+    "PROJECT_NOT_COPIED(ARCHIVE_ONLY)": 216,
+    "PROJECT_NOT_COPIED(NEEDS_REVIEW)": 112
+  },
+  "projects_by_migration_effect": {
+    "NO_LINK_BROKEN_BY_MIGRATION": 88,
+    "PROJECT_NOT_COPIED": 12
+  },
+  "live_tests": 6,
+  "live_by_result": {
+    "OPENED_WITH_INVALID_LAYERS": 4,
+    "OPENABLE_ALL_LAYERS_VALID": 2
+  },
+  "qgis_python": "C:\\Program Files\\QGIS 4.2.0\\bin\\python-qgis.bat",
+  "method": "read-only connector downloads (<=10 MB each); static XML datasource resolution against the source inventory; headless QgsProject.read() on fully downloaded bundles; nothing written to Drive"
+}

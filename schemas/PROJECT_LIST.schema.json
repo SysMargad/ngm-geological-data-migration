@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/PROJECT_LIST.schema.json",
+  "title": "NGM PROJECT_LIST (structured multi-project input contract)",
+  "type": "object",
+  "required": [
+    "projects"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "PROJECT_LIST-1.0"
+    },
+    "projects": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/project"
+      }
+    }
+  },
+  "patternProperties": {
+    "^_": {}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nullableString": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "project": {
+      "type": "object",
+      "required": [
+        "enabled"
+      ],
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "project_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "project_key": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z][A-Z0-9_]{1,39}$"
+        },
+        "project_abbr": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z][A-Z0-9]{0,7}$"
+        },
+        "campaigns": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/campaign"
+          }
+        },
+        "source_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Drive folder URL (…/drive/folders/<id>, open?id=<id>) or bare folder ID"
+        },
+        "root_type": {
+          "enum": [
+            "EXPLORATION_STAGE",
+            "GEOLOGICAL_DATA_ACQUISITION",
+            "PROJECT_ROOT",
+            "SHARED_DRIVE_ROOT",
+            "OTHER",
+            null
+          ]
+        },
+        "license_id": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "spatial_scope": {
+          "enum": [
+            "WHOLE_AREA",
+            "MULTI_AREA",
+            "UNRESOLVED_SCOPE",
+            null
+          ]
+        },
+        "whole_area_folder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[^<>:\"/\\|?*\\[\\]]+$"
+        },
+        "subareas": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "$ref": "#/$defs/subarea"
+          }
+        },
+        "excluded_folder_urls": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "$ref": "#/$defs/nullableString"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "enabled": {
+                "const": true
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "project_key",
+              "source_url"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "spatial_scope": {
+                "const": "WHOLE_AREA"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "subareas": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "campaign": {
+      "type": "object",
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "properties": {
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1900,
+          "maximum": 2100
+        },
+        "project_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z][A-Z0-9-]{1,19}$"
+        },
+        "status": {
+          "enum": [
+            "PLANNED",
+            "ACTIVE",
+            "COMPLETED",
+            "HISTORICAL",
+            "SUSPENDED",
+            null
+          ]
+        }
+      }
+    },
+    "subarea": {
+      "type": "object",
+      "patternProperties": {
+        "^_": {}
+      },
+      "additionalProperties": false,
+      "properties": {
+        "area_name": {
+          "$ref": "#/$defs/nullableString"
+        },
+        "area_code": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[A-Z0-9][A-Z0-9-]{0,15}$"
+        },
+        "area_folder": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[^<>:\"/\\|?*\\[\\]]+$"
+        }
+      }
+    }
+  }
+}

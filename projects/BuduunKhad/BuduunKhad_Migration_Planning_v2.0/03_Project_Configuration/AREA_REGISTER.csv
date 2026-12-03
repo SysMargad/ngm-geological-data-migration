@@ -1,0 +1,2 @@
+﻿area_uid,area_code,area_name,area_folder,year,kind,status,source_ref,note
+BUDUUNKHAD::WHOLE_AREA,,Whole Area,Whole Area,2026,WHOLE_AREA_SCOPE,APPROVED,PROJECT_CONFIG.area_model,Project-wide spatial scope (master §03); not a geological subarea; no area code assigned.

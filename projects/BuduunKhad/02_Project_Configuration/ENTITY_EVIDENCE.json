@@ -1,0 +1,932 @@
+{
+  "generated_at": "2026-12-02T08:29:35+00:00",
+  "files_read": [
+    {
+      "id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "path": "7. Project Management/1. Workplan & Schedule/2026/Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "result": "READ",
+      "note": "Official 2026 exploration work plan (OCR text of scanned PDF); title page and budget form read."
+    },
+    {
+      "id": "1FPNHtJwDjF445WoXIbGhDdbmi64mys_5bsxQ4uG64r8",
+      "title": "Folder Structure",
+      "path": "Folder Structure",
+      "result": "READ",
+      "note": "Generic target folder structure (template); no project entities."
+    },
+    {
+      "id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0",
+      "title": "README.md",
+      "path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/BM 12/01 /README.md",
+      "result": "READ",
+      "note": "README of trench plan RUN06R under folder 'BM 12/01 '."
+    },
+    {
+      "id": "15oFD-R3R_puARjWOTzn_S6YwVI_wSefq",
+      "title": "README.md",
+      "path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/PE 11/30/README.md",
+      "result": "READ",
+      "note": "README of trench plan v1.1 under folder 'PE 11/30'."
+    },
+    {
+      "id": "1CgyfjbwGCPh60Ip-LC7UEMTid3sugn28",
+      "title": "README.md",
+      "path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/PE 11/30/Hybrid_Trench_Planning_v1.0/README.md",
+      "result": "READ",
+      "note": "README of Hybrid_Trench_Planning_v1.0 under 'PE 11/30'."
+    },
+    {
+      "id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "path": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.06.09/XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_20260610/XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "result": "READ",
+      "note": "QField sample master register 2026-06-10 (71 rows, 2026-06-08/09)."
+    },
+    {
+      "id": "1oyRRVgzw1uIZhiXIwLUQ-I-Ss1eB5a3B",
+      "title": "README_MN.txt",
+      "path": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_points_and_route/Return/2026.06.09/XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_20260610/README_MN.txt",
+      "result": "READ",
+      "note": "README of QField master package; references 20260608_OB.zip, 20260609_AZ.zip."
+    },
+    {
+      "id": "1Rk_Y3SFxGffpaCV_buAMbmQ-nh_fnd7b",
+      "title": "UB123388.CSV",
+      "path": "1. Geological Data Acquisition/7. Laboratory/Rock chip samples/Lab results/UB123388.CSV",
+      "result": "READ",
+      "note": "Lab result CSV UB123388 (in 7. Laboratory/Rock chip samples/Lab results)."
+    },
+    {
+      "id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "path": "1. Geological Data Acquisition/2. Geophysics/0. Planning/IP planning/Buduun had SE area/BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "result": "READ",
+      "note": "IP survey plan for BT-1A/BT-1B blocks."
+    },
+    {
+      "id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "title": "00_README",
+      "path": "1. Geological Data Acquisition/2. Geophysics/0. Planning/magarrow planning/00_README",
+      "result": "READ",
+      "note": "MagArrow planning README (Google Doc)."
+    },
+    {
+      "id": "1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa",
+      "title": "BKH_XV023222_Trench_Work_List_RUN06R.csv",
+      "path": "1. Geological Data Acquisition/9. Trenching/1. Raw data collection/2026/Whole area/1. Planning/BM 12/01 /Output/03_Trench_Work_List_Execution_Plan/BKH_XV023222_Trench_Work_List_RUN06R.csv",
+      "result": "READ",
+      "note": "Trench work list RUN06R (37 trenches)."
+    },
+    {
+      "id": "1qgY56RJTcJDXVxXo8cnrOzXEXjyG3h8U",
+      "title": "Buduun_Khad_prospective_areas_summary_2026.csv",
+      "path": "1. Geological Data Acquisition/1. Mapping & Sampling/Daily_Weekly_Field_Reports/Field_Geological_Daily_Reports/Buduun_Khad_prospective_areas_summary_2026.csv",
+      "result": "READ",
+      "note": "Prospective areas summary 2026 (P1-P5)."
+    },
+    {
+      "id": "1fgLTwHP4_lb_-0S474SohmujL9ERr-Xv",
+      "title": "BK26_CRM_30pct_QC.xlsx",
+      "path": "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/RawData_Bk26_vantaXRF/BK26_CRM_30pct_QC.xlsx",
+      "result": "READ",
+      "note": "pXRF CRM QC workbook (Vanta vs OREAS CRMs)."
+    },
+    {
+      "id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "title": "chemistry-840502-2026-05-29-21-14-18.csv",
+      "path": "1. Geological Data Acquisition/1. Mapping & Sampling/pXRF_FieldReadings/RawData_Bk26_vantaXRF/Bk-26-001-040/chemistry-840502-2026-05-29-21-14-18.csv",
+      "result": "READ",
+      "note": "Raw Vanta pXRF export (1 reading)."
+    },
+    {
+      "id": "1R-zPcK4KMzz1VO5RniMne572FdyjkzJp",
+      "title": "Бичиглэл.docx",
+      "path": "1. Geological Data Acquisition/8.Pit/Processed data/Бичиглэл.docx",
+      "result": "READ",
+      "note": "Pit (shurf) log descriptions docx in 8.Pit/Processed data."
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "F001",
+      "entity_type": "project_name",
+      "value": "Бүдүүн хад (БҮДҮҮН ХАД)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "\"БҮДҮҮН ХАД\" НЭРТЭЙ ТАЛБАЙД 2026 ОНД БУЮУ 1 ДАХЬ ЖИЛД ГҮЙЦЭТГЭХ ХАЙГУУЛЫН АЖЛЫН ТӨЛӨВЛӨГӨӨ",
+      "note": "Official title of the 2026 exploration work plan (OCR of scanned PDF)."
+    },
+    {
+      "fact_id": "F002",
+      "entity_type": "project_name",
+      "value": "Бүдүүн хад",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0",
+      "evidence_title": "README.md",
+      "evidence_quote": "Төсөл:** Бүдүүн хад хайгуулын тусгай зөвшөөрөл XV-023222 (3,809.718 га)",
+      "note": "Two-word Cyrillic form; markdown bold markers present in source."
+    },
+    {
+      "fact_id": "F003",
+      "entity_type": "project_name",
+      "value": "Бүдүүнхад",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "BT-1A/BT-1B ӨТ (IP) судалгааны төлөвлөгөө — Бүдүүнхад XV-023222",
+      "note": "One-word Cyrillic variant."
+    },
+    {
+      "fact_id": "F004",
+      "entity_type": "project_name",
+      "value": "Buduun_Khad / Buduunkhad / BuduunKhad / BUDUUNKHAD / Buduunhad / Buduun had",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "note": "Latin spellings vary across filenames/folders (e.g. XV023222_Buduunkhad_*, BuduunKhad_L23222_*, BUDUUNKHAD_Master_QGIS_Project_qfield.qgs, folder 'Buduunhad', folder 'Buduun had SE area')."
+    },
+    {
+      "fact_id": "F005",
+      "entity_type": "license_id",
+      "value": "XV-023222",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0",
+      "evidence_title": "README.md",
+      "evidence_quote": "Бүдүүн хад хайгуулын тусгай зөвшөөрөл XV-023222 (3,809.718 га)",
+      "note": "Latin form used in project documents."
+    },
+    {
+      "fact_id": "F006",
+      "entity_type": "license_id",
+      "value": "ХV-023222 (Cyrillic Х in official work plan)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "Тусгай зөвшөөрлийн дугаар: ХѴ-023222 Ашигт малтмалын бүлэг: Алт",
+      "note": "OCR renders the prefix as Cyrillic 'ХѴ'; elsewhere 'Нэт гоулд майнинг ХV-023222'. Canonical ASCII form XV-023222 recommended; check Cyrillic/Latin homoglyphs in IDs."
+    },
+    {
+      "fact_id": "F007",
+      "entity_type": "license_id",
+      "value": "XV023222 (no hyphen)",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "note": "Dominant filename prefix form."
+    },
+    {
+      "fact_id": "F008",
+      "entity_type": "license_id",
+      "value": "L23222",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1MWj4vPFf3vJgu9RdQIVDz5TYl0lyaBYR",
+      "evidence_title": "MN_BuduunKhad_L23222_LicenseBoundary_WGS84_v01_raw.kmz",
+      "evidence_quote": "MN_BuduunKhad_L23222_LicenseBoundary_WGS84_v01_raw.kmz",
+      "note": "Short form used in data-room and licence-boundary filenames; meaning of 'L' prefix not stated in documents read."
+    },
+    {
+      "fact_id": "F009",
+      "entity_type": "other",
+      "value": "Licence area 3,809.57 ha (work plan) vs 3,809.718 ha (trench plan README)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "Талбайн хэмжээ: 3,809.57",
+      "note": "Two slightly different area figures; trench README states 3,809.718 га."
+    },
+    {
+      "fact_id": "F010",
+      "entity_type": "other",
+      "value": "Commodity: gold; stage: prospecting-exploration; year 1 of licence work = 2026",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "Ашигт малтмалын терел: Алт Судалгааны үе шат: Эрэл-хайгуул",
+      "note": "OCR text ('терел' = 'төрөл')."
+    },
+    {
+      "fact_id": "F011",
+      "entity_type": "other",
+      "value": "Location: Govi-Altai aimag",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "BT-1A ба BT-1B зорилтот блок · Бүдүүнхад XV-023222 · Говь-Алтай",
+      "note": ""
+    },
+    {
+      "fact_id": "F012",
+      "entity_type": "other",
+      "value": "Licence holder: Нэт гоулд майнинг ХХК (Net Gold Mining LLC)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "Нэт гоулд майнинг ХХК-ийн",
+      "note": "Company name from the approval block; OCR header also reads 'КЭТ ГОУЛД МАЙНИНГ' and stamp 'НЭТ ГОУЛД МАЙНИНГ'. Line 'Тусгай зөвшөөрөл эзэмшигч' pairs with 'Нэт гоулд майнинг ХV-023222'. Latin spelling not stated."
+    },
+    {
+      "fact_id": "F013",
+      "entity_type": "other",
+      "value": "Organisation abbreviation NGM used on technical documents",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "NGM · BT-1A/BT-1B ӨТ (IP) төлөвлөгөө · Бүдүүнхад XV-023222",
+      "note": "Expansion of NGM is not stated in the documents read; likely Net Gold Mining (INFERRED)."
+    },
+    {
+      "fact_id": "F014",
+      "entity_type": "project_code",
+      "value": "BK",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "project_code ... BK26-224SS,SS,,2026-06-08,AZ,,BK-R-,,BK",
+      "note": "Column 'project_code' in the QField sample master register has value 'BK' for all rows; route_id prefix 'BK-R-'."
+    },
+    {
+      "fact_id": "F015",
+      "entity_type": "project_code",
+      "value": "BK26 (sample-ID prefix = BK + 2026)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "BK26-224SS,SS,,2026-06-08,AZ",
+      "note": "BK26 is the sample-ID prefix used in registers; not explicitly declared as the official project code in any document read."
+    },
+    {
+      "fact_id": "F016",
+      "entity_type": "project_code",
+      "value": "BK26 used as campaign/dataset label",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1fgLTwHP4_lb_-0S474SohmujL9ERr-Xv",
+      "evidence_title": "BK26_CRM_30pct_QC.xlsx",
+      "evidence_quote": "QC Дашборд (30%) BK26 VANTA XRF — CRM Стандарт",
+      "note": "Also in filenames: BK26_Qfield_Raw_data, BK26_lab_strategy_report.docx, BK26_Soil_Lab_QAQC_Report_*.pdf."
+    },
+    {
+      "fact_id": "F017",
+      "entity_type": "project_code",
+      "value": "Bk26 / Bk-26 (case/hyphen variants)",
+      "status": "OBSERVED_IN_FOLDER_NAME",
+      "evidence_file_id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "evidence_title": "chemistry-840502-2026-05-29-21-14-18.csv",
+      "evidence_quote": "RawData_Bk26_vantaXRF/Bk-26-001-040/chemistry-840502-2026-05-29-21-14-18.csv",
+      "note": "Folder-name variants; Vanta test label 'Bk-26-004'. Many photo filenames use 'Bk26-...RC'."
+    },
+    {
+      "fact_id": "F018",
+      "entity_type": "project_code",
+      "value": "BKH",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "evidence_title": "00_README",
+      "evidence_quote": "Нэрийн загвар: XV023222_BKH-MAG_<агуулга>_v_.",
+      "note": "BKH is the abbreviation in trench-planning (BKH_XV023222_*) and MagArrow naming rules (BKH-MAG-01..03)."
+    },
+    {
+      "fact_id": "F019",
+      "entity_type": "project_code",
+      "value": "BH",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "note": "BH used in filenames (BH_field.gpkg, BH_RockChip_*, BH_Refined_Target_Delineation_*, BH_Geophysics_Survey_Plan_*). Not declared in a document."
+    },
+    {
+      "fact_id": "F020",
+      "entity_type": "campaign_year",
+      "value": "2026",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "evidence_title": "Buduun_Khad_XV-023222_Exploration_Work_Plan.pdf",
+      "evidence_quote": "2026 ОНД БУЮУ 1 ДАХЬ ЖИЛД",
+      "note": "Work plan year 2026, licence year 1; budget form 'Телевлегеений он: 2026'. Field data dated 2026-05-25 to 2026-06-14; planning docs to 2026-12-02."
+    },
+    {
+      "fact_id": "F021",
+      "entity_type": "campaign_year",
+      "value": "2025 - no field campaign evidence",
+      "status": "INFERRED_NEEDS_REVIEW",
+      "evidence_file_id": "1x0uCmyN7vA4rdXaQdUSfugI_1qFNfDov",
+      "evidence_title": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044.SAFE.zip",
+      "evidence_quote": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044.SAFE.zip",
+      "note": "2025 appears only in remote-sensing acquisition/processing dates and one zip '20250529DU.zip' located in folder '2026 05 29' (probable typo for 20260529). No 2025 field work found."
+    },
+    {
+      "fact_id": "F022",
+      "entity_type": "area",
+      "value": "Prospects P1-P5",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1qgY56RJTcJDXVxXo8cnrOzXEXjyG3h8U",
+      "evidence_title": "Buduun_Khad_prospective_areas_summary_2026.csv",
+      "evidence_quote": "P1,ӨНДӨР,5,Төвийн Cu–Mo / Cu-сульфидын структурын бүс",
+      "note": "P1 central Cu-Mo; P2 west-central Zn-Pb-Ag; P3 north-central Fe-Co-V/Cu; P4 south-central Cu-Ba soil; P5 western volcanogenic Cu."
+    },
+    {
+      "fact_id": "F023",
+      "entity_type": "area_code",
+      "value": "AJ-01+02, AJ-05, AJ-06 (участик / blocks)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0",
+      "evidence_title": "README.md",
+      "evidence_quote": "Блокоор: AJ-01+02 (LOCKED RUN03T) 14/2,037.1 м · AJ-05 5/436.4 м · AJ-06 4/330.0 м · Участикаас гадна 14/1,445.0 м",
+      "note": "Written without hyphen in data: AJ0102, AJ05, AJ06 (trench work list 'block' column). AJ-03 also mentioned in MagArrow README. Meaning of 'AJ' not stated."
+    },
+    {
+      "fact_id": "F024",
+      "entity_type": "area_code",
+      "value": "BKH-MAG-01 = AJ-01+02; BKH-MAG-02 = AJ-05; BKH-MAG-03 = AJ-06",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "evidence_title": "00_README",
+      "evidence_quote": "BKH-MAG-01 | AJ-01+02 | 746.9 | 93.2 | Хийгдсэн",
+      "note": "README warns RUN01 (v3) used the same BKH-MAG names for different block boundaries."
+    },
+    {
+      "fact_id": "F025",
+      "entity_type": "area_code",
+      "value": "BT-1A, BT-1B (IP target blocks of the 'BT-1 system')",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "BT-1 системийн өрөмдлөгт бэлтгэх зорилготой, SE-ийн хоёр цөм болох BT-1A, BT-1B блокт",
+      "note": "Expansion of 'BT' is NOT stated. BT-1A 0.63 km², lines N–S; BT-1B 0.78 km², lines NE25°."
+    },
+    {
+      "fact_id": "F026",
+      "entity_type": "area",
+      "value": "Buduun had SE area",
+      "status": "OBSERVED_IN_FOLDER_NAME",
+      "evidence_file_id": "1Q3mYqb-BOBZy3cns52nnzaEYJAZAT8dF",
+      "evidence_title": "9.3 Google Maps Imagery",
+      "evidence_quote": "Buduun had SE area",
+      "note": "Folder under 2. Geophysics/0. Planning/IP planning containing the BT-1A/BT-1B plans."
+    },
+    {
+      "fact_id": "F027",
+      "entity_type": "area",
+      "value": "Whole area",
+      "status": "OBSERVED_IN_FOLDER_NAME",
+      "evidence_file_id": "1aREpSD3ro7TUBxatHLPIyNF6rjtT4wDs",
+      "evidence_title": "Whole area",
+      "evidence_quote": "9. Trenching/1. Raw data collection/2026/Whole area",
+      "note": "Trench planning scope = whole licence ('Full_License_Trench_Plan')."
+    },
+    {
+      "fact_id": "F028",
+      "entity_type": "area_code",
+      "value": "MZ-01 ... MZ-15 (zones crossed by trenches)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa",
+      "evidence_title": "BKH_XV023222_Trench_Work_List_RUN06R.csv",
+      "evidence_quote": "MZ_crossed ... MZ-01",
+      "note": "Column 'MZ_crossed' in trench work list; MZ meaning not stated in docs read (likely mineralized zone)."
+    },
+    {
+      "fact_id": "F029",
+      "entity_type": "area_code",
+      "value": "Search area A1 (Эрлийн талбай – A1) / Хайгуулын талбай 01",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1R-zPcK4KMzz1VO5RniMne572FdyjkzJp",
+      "evidence_title": "Бичиглэл.docx",
+      "evidence_quote": "Эрлийн талбай – A1  Хайгуулын талбай 01",
+      "note": "From pit log document."
+    },
+    {
+      "fact_id": "F030",
+      "entity_type": "area_code",
+      "value": "AREA1",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1zbh28bCGVpkKT9EMHS-D4Y-IYYTsWrB0",
+      "evidence_title": "BH_Refined_Target_Delineation_2026_v04_AREA1_PIT_GOLD_UPDATE.pdf",
+      "evidence_quote": "BH_Refined_Target_Delineation_2026_v04_AREA1_PIT_GOLD_UPDATE.pdf",
+      "note": "Relationship of AREA1 to pit search area A1 not confirmed."
+    },
+    {
+      "fact_id": "F031",
+      "entity_type": "other",
+      "value": "'BM 12/01 ' trench-planning folder = plan dated 2026-12-01 (RUN06R)",
+      "status": "INFERRED_NEEDS_REVIEW",
+      "evidence_file_id": "1B4xBiNFB6RTaqQGZ0AkSyQZxJqPr9F6A",
+      "evidence_title": "BM 12/01 ",
+      "evidence_quote": "**Хувилбар:** RUN06R (эрх бүхий эцсийн) · **Огноо:** 2026-12-01",
+      "note": "Folder title (with trailing space) matches README date 2026-12-01; 'BM' meaning NOT stated (possibly initials)."
+    },
+    {
+      "fact_id": "F032",
+      "entity_type": "other",
+      "value": "'PE 11/30' trench-planning folder = plan v1.1 dated 2026-11-30",
+      "status": "INFERRED_NEEDS_REVIEW",
+      "evidence_file_id": "1z3roDvFZKNi1klHbazU9Jm-0WhvhN97V",
+      "evidence_title": "PE 11/30",
+      "evidence_quote": "Бүдүүн хад (XV-023222) — Сувгийн төлөвлөлт v1.1 (SPR-C) · 2026-11-30",
+      "note": "Folder title matches README date 2026-11-30; 'PE' meaning NOT stated (possibly initials)."
+    },
+    {
+      "fact_id": "F033",
+      "entity_type": "trench_id",
+      "value": "BKT-26R{run}-{nn}[R/R2] e.g. BKT-26R3-01 ... BKT-26R6-05 (37 planned trenches)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa",
+      "evidence_title": "BKH_XV023222_Trench_Work_List_RUN06R.csv",
+      "evidence_quote": "BKT-26R3-01,LOCKED_AJ0102_RUN03T,RQ-15",
+      "note": "PLANNED trenches only (status 'SPR-C PROPOSED / IFC-E HOLD'; README: excavation not authorised). No excavated-trench register found."
+    },
+    {
+      "fact_id": "F034",
+      "entity_type": "trench_id",
+      "value": "HP-M01..M20, HP-C01..C18 (PLAN01 Practical); HI-M01..M27, HI-C01..C23 (PLAN02 Ideal)",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1Rv8wPn6MHb0gaiUFFm2ovBMh18hj7bDr",
+      "evidence_title": "BKH_Trench_Atlas_PLAN01_Practical_Mandatory_HP-M01-M10.pdf",
+      "evidence_quote": "BKH_Trench_Atlas_PLAN01_Practical_Mandatory_HP-M01-M10.pdf",
+      "note": "Hybrid plan v1.0 IDs (M = mandatory, C = conditional per atlas names). Counts match Hybrid README (20 + 18; 27 + 23)."
+    },
+    {
+      "fact_id": "F035",
+      "entity_type": "trench_id",
+      "value": "BKT-28CR, BKT-29-1CR, BKT-29-2CR, BKT-30CR, BKТ-27-1CR (CR-type samples)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "BKT-28CR,CR,,2026-06-09,OB",
+      "note": "sample_type 'CR' with 'BKT-' prefix in sample register; relation to trench IDs unclear. 'BKТ-27-1CR' contains a Cyrillic 'Т' (homoglyph)."
+    },
+    {
+      "fact_id": "F036",
+      "entity_type": "pit_id",
+      "value": "BK26 – A1 – <nn|Lnn> – W<nn> e.g. BK26 – A1 – 01 – W00, BK26 – A1 – L5 – W(-01)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1R-zPcK4KMzz1VO5RniMne572FdyjkzJp",
+      "evidence_title": "Бичиглэл.docx",
+      "evidence_quote": "BK26 – A1 – 01 – W00",
+      "note": "Pit/shurf log headers with UTM coordinates; spaces and en-dashes in IDs need normalisation."
+    },
+    {
+      "fact_id": "F037",
+      "entity_type": "pit_id",
+      "value": "shurf_1 ... shurf_8 (GIS files)",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1ttLRMqvLxUvWr_zDg2EcNlILFZZaD_bE",
+      "evidence_title": "shurf_5.gpkg",
+      "evidence_quote": "shurf_5.gpkg",
+      "note": "8.Pit/Processed data project GPKGs; plus '№1shurf_*_ustgah' (to-delete) copies."
+    },
+    {
+      "fact_id": "F038",
+      "entity_type": "drillhole_id",
+      "value": "NOT FOUND",
+      "status": "INFERRED_NEEDS_REVIEW",
+      "evidence_file_id": "1OprVvPHD64ZUxd5Q7KUbNIERXLl1iafX",
+      "evidence_title": "4. Drilling",
+      "evidence_quote": "4. Drilling",
+      "note": "Drilling folder tree exists with no files; IP plan describes drilling as future ('өрөмдлөгт бэлтгэх')."
+    },
+    {
+      "fact_id": "F039",
+      "entity_type": "sample_id_scheme",
+      "value": "BK26-<NNN>[-n]<type suffix>; suffixes SS/Ss/S (soil), RC/Rc (rock chip), CR; lab adds 'sil'",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "BK26-249-1Rc,RC",
+      "note": "Inconsistent case and variants (BK26-230S, BK26-243Sa, 'BK26-280, 280-1SS', BK26-285 without suffix). Highest number seen: BK26-362-1RC (trench work list)."
+    },
+    {
+      "fact_id": "F040",
+      "entity_type": "sample_id_scheme",
+      "value": "Legacy/other forms: BK-22, BK-23, BK-26-23, BK-9, BK-004, BK-005, BK-26-009",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa",
+      "evidence_title": "BKH_XV023222_Trench_Work_List_RUN06R.csv",
+      "evidence_quote": "BK-22;BK-23;BK-26-23;BK26-348-1RC",
+      "note": "Anchor sample IDs in trench work list; may be earlier route samples - needs review."
+    },
+    {
+      "fact_id": "F041",
+      "entity_type": "laboratory",
+      "value": "SGS (Mongolia) - UB job numbers",
+      "status": "OBSERVED_IN_FOLDER_NAME",
+      "evidence_file_id": "1WCG-VOb2jgf5FjHrX54weOqTpYHD_muo",
+      "evidence_title": "SGS-MIN-RockSample-Submission2026.06.17.pdf",
+      "evidence_quote": "SGS-MIN-RockSample-Submission2026.06.17.pdf",
+      "note": "Lab name appears in folder 'SGS_Lab_result', submission filenames and trench column 'SGS_samples_ACTUAL'; the result CSV itself does not name the lab."
+    },
+    {
+      "fact_id": "F042",
+      "entity_type": "lab_certificate",
+      "value": "UB123388 (received 17-Jun-26, reported 21-Jun-26)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1Rk_Y3SFxGffpaCV_buAMbmQ-nh_fnd7b",
+      "evidence_title": "UB123388.CSV",
+      "evidence_quote": "\"UB123388 7 176\"  Received 17-Jun-26,  Reported 21-Jun-26,",
+      "note": "Methods WGH79, SCR34, XRF76V; samples e.g. BK26-144-1sil."
+    },
+    {
+      "fact_id": "F043",
+      "entity_type": "lab_certificate",
+      "value": "UB122895, UB123223, UB123224, UB123225, UB123240, UB123241, UB123242, UB123243, UB123381, UB123382, UB123383, UB123384, UB123388",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1FZb0rDJbT9j6C0vQCk87iiO_iphhmAUv",
+      "evidence_title": "UB122895.CSV",
+      "evidence_quote": "UB122895.CSV",
+      "note": "13 job/certificate numbers (CSV+PDF pairs), duplicated in 3. Geochemistry/1. Raw_Data/SGS_Lab_result and 7. Laboratory."
+    },
+    {
+      "fact_id": "F044",
+      "entity_type": "other",
+      "value": "Lab method codes GEIMS40Q12 (soil, multi-element), FAE303 (gold)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "HOLD_FIX_REQUIRED,FAE303,исэлдсэн сульфидуудтэй. ,Алт болон түүний дагалдах элементүүд",
+      "note": "lab_method column in sample register."
+    },
+    {
+      "fact_id": "F045",
+      "entity_type": "laboratory",
+      "value": "HRRG Mineralogy Laboratory (report MIN26-21)",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1ol2x9fccX8tJoNtooZDRatetj3KOZ2XM",
+      "evidence_title": "20260530_HRRG_Mineralogy_Laboratory_Analysis_Report_MIN26-21.pdf",
+      "evidence_quote": "20260530_HRRG_Mineralogy_Laboratory_Analysis_Report_MIN26-21.pdf",
+      "note": "Not opened."
+    },
+    {
+      "fact_id": "F046",
+      "entity_type": "instrument",
+      "value": "Vanta pXRF, serial 840502, method Geochem(3-Beam)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "evidence_title": "chemistry-840502-2026-05-29-21-14-18.csv",
+      "evidence_quote": "840502,9,2026-05-29,21:14:09,Geochem(3-Beam)",
+      "note": "Header 'Instrument Serial Num'. Manufacturer (Olympus/Evident) NOT stated in files read; 'VANTA XRF' stated in CRM QC workbook."
+    },
+    {
+      "fact_id": "F047",
+      "entity_type": "other",
+      "value": "pXRF CRMs: OREAS 502b, 502d, 600c",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1fgLTwHP4_lb_-0S474SohmujL9ERr-Xv",
+      "evidence_title": "BK26_CRM_30pct_QC.xlsx",
+      "evidence_quote": "502b,Oreos 502d,31,16,15,51.6",
+      "note": "Workbook spells 'Oreos' and labels the 502b row material as 'Oreos 502d' (likely error)."
+    },
+    {
+      "fact_id": "F048",
+      "entity_type": "geophysics_survey",
+      "value": "IP (time-domain) survey, blocks BT-1A (9 lines) and BT-1B (13 lines), 100 m line spacing",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "evidence_title": "BH_BT1AB_IP_Survey_Plan_XV-023222.docx",
+      "evidence_quote": "BT-1A | 9 | 5.9 | ~118 / ~770",
+      "note": "Plan; raw data folders exist."
+    },
+    {
+      "fact_id": "F049",
+      "entity_type": "geophysics_survey",
+      "value": "IP line IDs BT-1A-01..BT-1A-05, BT-1B-01..BT-1B-07",
+      "status": "OBSERVED_IN_FOLDER_NAME",
+      "evidence_file_id": "1GqNt1cdcHDj9AuDD_NvsAdM-7RYBFZek",
+      "evidence_title": "BT-1B",
+      "evidence_quote": "2. Geophysics/1. Raw_Data/IP/BT-1B",
+      "note": "Raw data folders (5 + 7 lines) vs 9 + 13 planned; possibly partial acquisition or different numbering - review."
+    },
+    {
+      "fact_id": "F050",
+      "entity_type": "geophysics_survey",
+      "value": "MagArrow drone magnetic survey BKH-MAG-01/02/03 (planned, 25 flights, 153.0 km)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "evidence_title": "00_README",
+      "evidence_quote": "Шинэчилсэн: 2026-12-02 · Төлөв: Төсөл, батлагдаагүй",
+      "note": "Status: draft, not approved; acquisition folders empty."
+    },
+    {
+      "fact_id": "F051",
+      "entity_type": "geophysics_survey",
+      "value": "IP 3D viewer deliverable 2026-11-18",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "180k3UTUpTaX3h0-ubqi3KVGB7kG8UzDI",
+      "evidence_title": "Buduun_Khad_davhar_3D_20261118.html",
+      "evidence_quote": "Buduun_Khad_davhar_3D_20261118.html",
+      "note": ""
+    },
+    {
+      "fact_id": "F052",
+      "entity_type": "remote_sensing_survey",
+      "value": "Sentinel-2 L2A tile T46TGS, 2025-05-28",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1x0uCmyN7vA4rdXaQdUSfugI_1qFNfDov",
+      "evidence_title": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044.SAFE.zip",
+      "evidence_quote": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044.SAFE.zip",
+      "note": "Derived products named ..._10m_UTM46N_..."
+    },
+    {
+      "fact_id": "F053",
+      "entity_type": "remote_sensing_survey",
+      "value": "ASTER L1B granule 00409052005043503 (2005-09-05) + ASTER GDEM v3 N45E096",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1pIoIyR5ocjU-XKMHUQ9awN8l1QTpxvUQ",
+      "evidence_title": "AST_L1B_00409052005043503_20250520190111.hdf",
+      "evidence_quote": "AST_L1B_00409052005043503_20250520190111.hdf",
+      "note": "Also '2005-09-05_MN_ASTER-L1B_MultispectralImagery_00409052005043503_v01_raw.hdf'."
+    },
+    {
+      "fact_id": "F054",
+      "entity_type": "remote_sensing_survey",
+      "value": "KOMPSAT-2 MSC scene MSC_111127030410_28454_08621344 (L1G) and pan-sharpened RGB 1 m dated 20260521",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1f0jH48CP5IBnk774VlZm8ZM9wd_CsDHM",
+      "evidence_title": "MSC_111127030410_28454_08621344M1N00G_1G.txt",
+      "evidence_quote": "MSC_111127030410_28454_08621344M1N00G_1G.txt",
+      "note": "Pan-sharpened file: KOMPSAT2_RGB_B123_PanSharpened_1m_20260521.tif."
+    },
+    {
+      "fact_id": "F055",
+      "entity_type": "remote_sensing_survey",
+      "value": "Google Maps basemap imagery (0.15 m EPSG3857; 2.4 m WGS84)",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1gkeqPd7d-OXnJcrRcjOt_gg8yRNvfAB4",
+      "evidence_title": "XV023222_Buduunkhad_HighResolution_RGB_SurfaceBasemap_GoogleMaps_EPSG3857_0p15m_Raw_v01.tif",
+      "evidence_quote": "XV023222_Buduunkhad_HighResolution_RGB_SurfaceBasemap_GoogleMaps_EPSG3857_0p15m_Raw_v01.tif",
+      "note": ""
+    },
+    {
+      "fact_id": "F056",
+      "entity_type": "crs",
+      "value": "EPSG:32647 (WGS 84 / UTM zone 47N)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "15oFD-R3R_puARjWOTzn_S6YwVI_wSefq",
+      "evidence_title": "README.md",
+      "evidence_quote": "Аргачлал: Universal Mineral Exploration Trench Planning MASTER SOP v1.1. CRS: EPSG:32647.",
+      "note": "Also stated in BM README, IP plan, MagArrow README and the trench work-list CRS column."
+    },
+    {
+      "fact_id": "F057",
+      "entity_type": "crs",
+      "value": "UTM 46N used for Sentinel-2 derivatives; EPSG:3857 for Google basemap; WGS84 for KMZ boundary",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1x0uCmyN7vA4rdXaQdUSfugI_1qFNfDov",
+      "evidence_title": "S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044.SAFE.zip",
+      "evidence_quote": "XV023222_Buduunkhad_Sentinel2_T46TGS_20250528_..._10m_UTM46N_...",
+      "note": "Non-project CRSs that will need reprojection to EPSG:32647."
+    },
+    {
+      "fact_id": "F058",
+      "entity_type": "operator_code",
+      "value": "AZ, OB (geologist_code column)",
+      "status": "STATED_IN_DOCUMENT",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "evidence_title": "XV023222_Buduunkhad_Sample_Master_Register_20260610_v01.csv",
+      "evidence_quote": "20260609_AZ.zip,BH_field.gpkg,BK26-224SS,SS,,2026-06-08,AZ",
+      "note": "geologist_name column empty in register."
+    },
+    {
+      "fact_id": "F059",
+      "entity_type": "operator_code",
+      "value": "QField zip suffixes OB, AZ, SH (also Sh), DU, SS",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1mThR2RB4AOIReItgtiNZcWB_NfbxbO3b",
+      "evidence_title": "20260613_14DU.zip",
+      "evidence_quote": "20260613_14DU.zip",
+      "note": "Counts: OB 19+, AZ 16+, SH 10+, DU 8, SS 1 (20260525SS.zip in GEO-002). Also variants 'OB shurf', 'AZ shurp', 'SH_Shurf', 'SH1', '-4OB'."
+    },
+    {
+      "fact_id": "F060",
+      "entity_type": "other",
+      "value": "Mapping route team codes GEO-001..GEO-004 / GEO01..GEO04",
+      "status": "OBSERVED_IN_FILENAME",
+      "evidence_file_id": "1eSYI3gQ6dK7LhHEpyRNfgjz0b4A5y2GD",
+      "evidence_title": "Planned_route_GEO01.gpkg",
+      "evidence_quote": "Planned_route_GEO01.gpkg",
+      "note": "Relation between GEO-0x route teams and operator initials not stated."
+    }
+  ],
+  "aliases": [
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "БҮДҮҮН ХАД",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "note": "official work plan, upper case"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Бүдүүн хад",
+      "evidence_file_id": "1DeKcR0QbT-k0KiXcsEotracDIwrEB0o0",
+      "note": ""
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Бүдүүнхад",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "note": ""
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Buduun_Khad",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "note": "filename"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Buduunkhad",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "filename"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "BuduunKhad",
+      "evidence_file_id": "1MWj4vPFf3vJgu9RdQIVDz5TYl0lyaBYR",
+      "note": "filename"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "BUDUUNKHAD",
+      "evidence_file_id": "1_VWLoE9mrLhIN0GI6r76aTzj_48kH6_9",
+      "note": "filename"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Buduunhad",
+      "evidence_file_id": "1_VWLoE9mrLhIN0GI6r76aTzj_48kH6_9",
+      "note": "folder name"
+    },
+    {
+      "entity_type": "project_name",
+      "canonical_candidate": "Buduun Khad (Бүдүүн хад)",
+      "alias": "Buduun had",
+      "evidence_file_id": "1Q3mYqb-BOBZy3cns52nnzaEYJAZAT8dF",
+      "note": "folder 'Buduun had SE area'"
+    },
+    {
+      "entity_type": "license_id",
+      "canonical_candidate": "XV-023222",
+      "alias": "XV023222",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "filename prefix"
+    },
+    {
+      "entity_type": "license_id",
+      "canonical_candidate": "XV-023222",
+      "alias": "ХV-023222",
+      "evidence_file_id": "1InnrpbqjZ2dGSv0aJZ9LbYIK8NKnnRrD",
+      "note": "Cyrillic Х (OCR 'ХѴ-023222')"
+    },
+    {
+      "entity_type": "license_id",
+      "canonical_candidate": "XV-023222",
+      "alias": "L23222",
+      "evidence_file_id": "1MWj4vPFf3vJgu9RdQIVDz5TYl0lyaBYR",
+      "note": "filename"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "BK",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "project_code column"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "BK26",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "sample prefix"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "Bk26",
+      "evidence_file_id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "note": "folder"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "Bk-26",
+      "evidence_file_id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "note": "folder/test label"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "BKH",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "note": "naming rule"
+    },
+    {
+      "entity_type": "project_code",
+      "canonical_candidate": "BK26 (needs confirmation)",
+      "alias": "BH",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "note": "filename prefix"
+    },
+    {
+      "entity_type": "area_code",
+      "canonical_candidate": "AJ-01+02",
+      "alias": "AJ0102",
+      "evidence_file_id": "1tAaqk9D26RXJCS8SGZZsjZBZuURB0HVa",
+      "note": "trench work list block"
+    },
+    {
+      "entity_type": "area_code",
+      "canonical_candidate": "AJ-01+02",
+      "alias": "BKH-MAG-01",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "note": "MagArrow name"
+    },
+    {
+      "entity_type": "area_code",
+      "canonical_candidate": "AJ-05",
+      "alias": "AJ05 / BKH-MAG-02",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "note": ""
+    },
+    {
+      "entity_type": "area_code",
+      "canonical_candidate": "AJ-06",
+      "alias": "AJ06 / BKH-MAG-03",
+      "evidence_file_id": "1USJsFRJNVFVWvXV0bpXIkdCqAepK2kb-jjN-uHxr10w",
+      "note": ""
+    },
+    {
+      "entity_type": "area_code",
+      "canonical_candidate": "BT-1A + BT-1B",
+      "alias": "BT1AB",
+      "evidence_file_id": "14W7fv_eB0DOiLx4Of9VUY0LAejTPf8pl",
+      "note": "filename 'BH_BT1AB_IP_*'"
+    },
+    {
+      "entity_type": "sample_id_scheme",
+      "canonical_candidate": "BK26-###SS",
+      "alias": "BK26-###Ss / BK26-###S / BK26-###Sa",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "soil suffix variants"
+    },
+    {
+      "entity_type": "sample_id_scheme",
+      "canonical_candidate": "BK26-###-#RC",
+      "alias": "BK26-###-#Rc / Bk26-###-#RC",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "rock chip suffix variants"
+    },
+    {
+      "entity_type": "sample_id_scheme",
+      "canonical_candidate": "BKT-##-#CR",
+      "alias": "BKТ-27-1CR (Cyrillic Т)",
+      "evidence_file_id": "1OSA9H7oK5ZJwTnyNX-FrMfG7Fii0rRIz",
+      "note": "homoglyph"
+    },
+    {
+      "entity_type": "instrument",
+      "canonical_candidate": "Vanta pXRF SN 840502",
+      "alias": "VANTA XRF / vantaXRF / chemistry-840502-*",
+      "evidence_file_id": "1r9RSE3XIEKwBqufHWIe5onlpkjeidyok",
+      "note": ""
+    },
+    {
+      "entity_type": "operator_code",
+      "canonical_candidate": "SH",
+      "alias": "Sh",
+      "evidence_file_id": "1b-E-RmsQ7Aps6toUsFTOEV9JdludlhAK",
+      "note": "case variant in 20260608Sh.zip"
+    },
+    {
+      "entity_type": "other",
+      "canonical_candidate": "OREAS 502b/502d/600c",
+      "alias": "Oreos 502d / Oreos 600c",
+      "evidence_file_id": "1fgLTwHP4_lb_-0S474SohmujL9ERr-Xv",
+      "note": "misspelling in CRM QC workbook"
+    }
+  ],
+  "open_questions": [
+    "Which code is official for the migration: BK26 (sample prefix), BK (register project_code), BKH (planning/MagArrow) or BH (filenames)? No document declares one as the official project code.",
+    "Meaning of 'BM' and 'PE' in trench-planning folders 'BM 12/01 ' and 'PE 11/30' (dates match README dates 2026-12-01 and 2026-11-30; letters possibly planner initials).",
+    "Meaning of 'BT' in BT-1A/BT-1B and 'AJ' in AJ-01..AJ-06 blocks; meaning of 'MZ' zones; relation of AREA1 to pit search area A1.",
+    "Which trench plan is authoritative: RUN06R (37 trenches, BKT-26R*) vs Hybrid v1.0 (HP-/HI- IDs) vs v1.1 (17 trenches)? All are plans; no excavated trench register found.",
+    "Are BKT-27..30 'CR' samples (2026-06-09) channel/trench samples, and how do they relate to BKT-26R* planned trench IDs?",
+    "Licence area: 3,809.57 ha (work plan) vs 3,809.718 ha (trench README).",
+    "Licence holder Latin name and whether 'NGM' stands for Net Gold Mining (not stated in documents read).",
+    "Vanta manufacturer/model (Olympus vs Evident) not stated in files read; only serial 840502.",
+    "IP raw data has BT-1A-01..05 and BT-1B-01..07 vs 9 and 13 planned lines - partial survey or renumbering?",
+    "'20250529DU.zip' in folder '2026 05 29' - probable year typo; confirm no 2025 field campaign.",
+    "Operator code 'SS' (single zip 20260525SS.zip) - operator or soil-sample suffix? Also 'DU' and 'SH' expansions (initials) not stated.",
+    "Sentinel-2 derivatives are in UTM 46N; confirm reprojection policy to EPSG:32647.",
+    "Normalisation of sample IDs (case variants Ss/SS/S/Sa, Rc/RC, combined IDs like 'BK26-280, 280-1SS', duplicate BK26-285 rows, Cyrillic homoglyphs)."
+  ]
+}

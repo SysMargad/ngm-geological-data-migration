@@ -1,0 +1,31 @@
+﻿issue_id,input_field,scope_uid,source_ref,severity,status,required_action
+II-001,project_key,PROJECT,ENTITY_EVIDENCE:F001;ENTITY_EVIDENCE:F004,BLOCKER,OPEN,"Approve project_key (candidate 'BUDUUNKHAD', evidence PROPOSED_FROM_PROJECT_NAME)."
+II-002,project_name,PROJECT,ENTITY_EVIDENCE:F001;ENTITY_EVIDENCE:F002,BLOCKER,OPEN,"Approve project_name (candidate 'Buduun Khad (Бүдүүн хад)', evidence STATED_IN_DOCUMENT)."
+II-003,project_abbr,PROJECT,ENTITY_EVIDENCE:F014;ENTITY_EVIDENCE:F018;ENTITY_EVIDENCE:F019,BLOCKER,OPEN,"Approve project_abbr (candidate 'BK', evidence STATED_IN_DOCUMENT_CONFLICTING_ALIASES_BKH_BH)."
+II-004,license_id,PROJECT,ENTITY_EVIDENCE:F005;ENTITY_EVIDENCE:F006,BLOCKER,OPEN,"Approve license_id (candidate 'XV-023222', evidence STATED_IN_DOCUMENT)."
+II-005,campaigns[0].year,PROJECT,ENTITY_EVIDENCE:F020,BLOCKER,OPEN,"Approve campaign year (candidate '2026', evidence STATED_IN_DOCUMENT)."
+II-006,area_model,PROJECT,PROJECT_CONFIG.area_model,INFO,OPEN,WHOLE_AREA mode approved: [AREA_FOLDER] resolves to 'Whole Area' only where the master template requires it; subarea register CONFIRMED_EMPTY; no artificial area code assigned; existing entity IDs preserved.
+II-007,historical_surveys,PROJECT,,HIGH,OPEN,Register HIST_SURVEY_IDs for legacy maps/reports (SP07).
+II-008,remote_surveys,PROJECT,,HIGH,OPEN,"Register remote-sensing SURVEY_IDs (ASTER, Sentinel-2, Google imagery, KOMPSAT-2)."
+II-009,geophysics_surveys,PROJECT,,HIGH,OPEN,Register IP and MagArrow SURVEY_IDs and the IP INSTRUMENT_FOLDER.
+II-010,submissions,PROJECT,,HIGH,OPEN,"Register laboratory SUBMISSION_IDs (UB job numbers are lab IDs, not submission IDs)."
+II-011,pit_register,PROJECT,,HIGH,OPEN,"Provide approved PIT_ID / LINE_ID register for shurf data (WHOLE_AREA: no subarea; existing pit IDs preserved, AREA_ID only via adapter NA-WA-02)."
+II-012,trench_register,PROJECT,,HIGH,OPEN,Trenches observed only as plans (not excavated); confirm authoritative plan and trench IDs.
+II-013,field_returns,PROJECT,,HIGH,OPEN,"Register QField return packages (date, operator code)."
+II-014,laboratories[].lab_folder,PROJECT,,HIGH,OPEN,"Approve LAB_FOLDER/LAB_CODE for: SGS, HRRG."
+II-015,source.source_root_name,PROJECT,,INFO,OPEN,Drive root title is '1. Exploration Stage ' (trailing space) vs expected '1. Exploration Stage'. Not renamed (no production change authorised); executor resolves root by ID.
+II-016,checksums,PROJECT,,MEDIUM,OPEN,Drive connector metadata exposes no md5/sha256; duplicates are UNVERIFIED and post-copy byte verification needs Drive API md5Checksum.
+II-017,capabilities,PROJECT,,HIGH,OPEN,Connector reports canMoveItemWithinDrive=false/canEdit=false for the session identity; archive relocation and copy capability must be verified with the executing identity before approval.
+II-018,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,"Which code is official for the migration: BK26 (sample prefix), BK (register project_code), BKH (planning/MagArrow) or BH (filenames)? No document declares one as the official project code."
+II-019,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Meaning of 'BM' and 'PE' in trench-planning folders 'BM 12/01 ' and 'PE 11/30' (dates match README dates 2026-12-01 and 2026-11-30; letters possibly planner initials).
+II-020,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Meaning of 'BT' in BT-1A/BT-1B and 'AJ' in AJ-01..AJ-06 blocks; meaning of 'MZ' zones; relation of AREA1 to pit search area A1.
+II-021,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,"Which trench plan is authoritative: RUN06R (37 trenches, BKT-26R*) vs Hybrid v1.0 (HP-/HI- IDs) vs v1.1 (17 trenches)? All are plans; no excavated trench register found."
+II-022,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,"Are BKT-27..30 'CR' samples (2026-06-09) channel/trench samples, and how do they relate to BKT-26R* planned trench IDs?"
+II-023,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,"Licence area: 3,809.57 ha (work plan) vs 3,809.718 ha (trench README)."
+II-024,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Licence holder Latin name and whether 'NGM' stands for Net Gold Mining (not stated in documents read).
+II-025,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Vanta manufacturer/model (Olympus vs Evident) not stated in files read; only serial 840502.
+II-026,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,IP raw data has BT-1A-01..05 and BT-1B-01..07 vs 9 and 13 planned lines - partial survey or renumbering?
+II-027,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,'20250529DU.zip' in folder '2026 05 29' - probable year typo; confirm no 2025 field campaign.
+II-028,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Operator code 'SS' (single zip 20260525SS.zip) - operator or soil-sample suffix? Also 'DU' and 'SH' expansions (initials) not stated.
+II-029,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,Sentinel-2 derivatives are in UTM 46N; confirm reprojection policy to EPSG:32647.
+II-030,open_question,PROJECT,ENTITY_EVIDENCE.json,MEDIUM,OPEN,"Normalisation of sample IDs (case variants Ss/SS/S/Sa, Rc/RC, combined IDs like 'BK26-280, 280-1SS', duplicate BK26-285 rows, Cyrillic homoglyphs)."

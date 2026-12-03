@@ -1,0 +1,8 @@
+# Runtime
+openpyxl>=3.1
+# Live Google Drive access (read-only scan; approved execution only)
+google-api-python-client>=2.100
+google-auth>=2.20
+google-auth-oauthlib>=1.0
+# Tests
+pytest>=8.0

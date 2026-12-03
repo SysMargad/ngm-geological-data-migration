@@ -1,0 +1,35 @@
+{
+ "checked_at": "2026-12-03",
+ "identity_kind": "CONNECTOR_IDENTITY_NOT_EXECUTOR",
+ "executor_identity_configured": false,
+ "objects": [
+  {
+   "object": "source_root",
+   "id": "1J7dSPgkwnTANiZugTwUvgk-s4djaqeqo",
+   "title": "1. Exploration Stage ",
+   "canAddChildren": true,
+   "canEdit": false,
+   "canMoveItemWithinDrive": false,
+   "canTrash": false,
+   "canCopy": "NOT_REPORTED"
+  },
+  {
+   "object": "gda_branch",
+   "id": "1VkmSiGmSLy--liEbOLywC69RcTY4sdMI",
+   "title": "1. Geological Data Acquisition",
+   "canAddChildren": true,
+   "canEdit": false,
+   "canMoveItemWithinDrive": false,
+   "canTrash": false,
+   "canCopy": "NOT_REPORTED"
+  }
+ ],
+ "recheck": {
+  "checked_at": "2026-12-03",
+  "via": "get_file_metadata (read-only), connector identity",
+  "result": "unchanged: source_root and gda_branch canAddChildren=true, canEdit=false, canMoveItemWithinDrive=false, canTrash=false; the 5 files changed after the scan also report canEdit/canMoveItemWithinDrive/canTrash=false",
+  "conclusion": "The connector identity cannot move or edit source objects. The executing identity is still not configured, so executor capabilities remain UNVERIFIED."
+ },
+ "status": "FAIL",
+ "reason": "The executing identity is not configured; the connector identity reports canMoveItemWithinDrive=false and canEdit=false on the source root and GDA branch, so it could not perform the archive moves. Capabilities stay UNVERIFIED."
+}

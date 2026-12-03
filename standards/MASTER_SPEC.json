@@ -1,0 +1,545 @@
+{
+  "spec_version": "MASTER_SPEC_1.0",
+  "master_version": "GDA_v1.1",
+  "naming_standard_version": "GDA_NAMES_v1.1",
+  "source_refs": [
+    {
+      "file": "Geological_Data_Acquisition_Master_Folder_Standard_v1.1.txt",
+      "sha256": "0629c6cc516afdeb399c6c614a32cbc165225d619ba9a1bef701896fb189e4b6",
+      "drive_url": "https://drive.google.com/file/d/1kdazSa5bstQ2xz1jQk5461DclM8AryEL/view"
+    }
+  ],
+  "generated_at": "2026-12-02T08:28:23+00:00",
+  "gda_root": "1. Geological Data Acquisition",
+  "domain_codes": {
+    "0": "0_GOVERNANCE",
+    "1": "1_GEOSPATIAL",
+    "2": "2_REMOTE_SENSING",
+    "3": "3_FIELD_GEOLOGY",
+    "4": "4_GEOCHEMISTRY",
+    "5": "5_GEOPHYSICS",
+    "6": "6_MINERALOGY",
+    "7": "7_TRENCHING",
+    "8": "8_PITTING",
+    "9": "9_DRILLING"
+  },
+  "counts": {
+    "folders": 882,
+    "static_folders": 202,
+    "catalog": 309,
+    "class_M": 128,
+    "class_S": 123,
+    "class_C": 58,
+    "cat_rules": 309,
+    "n_rules": 86,
+    "acceptance_tests": 35
+  },
+  "claimed_counts": {
+    "cat_rules": 309,
+    "n_rules": 86,
+    "base_rules": 395,
+    "catalog": 309,
+    "M": 128,
+    "S": 123,
+    "C": 58,
+    "folders": 882
+  },
+  "path_manifest": "folder_manifest.json",
+  "catalog": "file_catalog.json",
+  "naming_rules": "naming_rules.json",
+  "data_dictionary": "data_dictionary.json",
+  "bundle_rules": "bundle_rules.json",
+  "mappings": [
+    {
+      "table": "PATH_ADAPTER",
+      "source": "5. Trenching",
+      "target": "7. Trenching",
+      "decision": "Parent GDA numbering, old root is alias only"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "08. Pitting",
+      "target": "8. Pitting",
+      "decision": "Parent GDA numbering, old root is alias only"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "9. Drilling",
+      "target": "9. Drilling",
+      "decision": "Keep"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching/Pitting 01. Raw Data Collection",
+      "target": "01. Field Data Acquisition",
+      "decision": "GDA parent exact"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching 02. Processing & QA/QC; Pitting 02. Processing & QA-QC",
+      "target": "02. Processing & QA／QC",
+      "decision": "Portable literal slash, one component"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching WORK/[WORK_AREA_NAME]/[TR_ID]",
+      "target": "7. Trenching/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[TR_ID]",
+      "decision": "Year partition per parent"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching WORK/00. SOP, Methodology & Templates",
+      "target": "7. Trenching/02. Processing & QA／QC/00. SOP, Methodology & Templates",
+      "decision": "Controlled references across years; not annual duplicate"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching WORK/99. Archive",
+      "target": "7. Trenching/02. Processing & QA／QC/99. Archive",
+      "decision": "Global legacy archive; preserve audit"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching 03. Validated Data & Deliverables/00. Validation Index",
+      "target": "7. Trenching/03. Validated Data & Deliverables/[YEAR]/00. Validation Index",
+      "decision": "Annual release index"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching Validated/[WORK_AREA_NAME]/[TR_ID]",
+      "target": "7. Trenching/03. Validated Data & Deliverables/[YEAR]/[AREA_FOLDER]/[TR_ID]",
+      "decision": "Annual release storage"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Trenching RAW/[YEAR]/[RAW_AREA_NAME]",
+      "target": "7. Trenching/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]",
+      "decision": "One approved area name in all lifecycles"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Pitting path [A]",
+      "target": "[AREA_FOLDER]",
+      "decision": "Exact approved spatial folder; filename [A] remains [AREA_ID]"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Pitting [Y]/[L]/[W]/[P] tokens",
+      "target": "[YEAR]/[LINE_ID]/[PIT_ID]/[PROJECT_CODE]",
+      "decision": "Token translation only, not new identity"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Pitting [A]_QField",
+      "target": "[AREA_ID]_QField",
+      "decision": "ID in container name, not area folder name"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Drilling [TARGET_ROUTE]",
+      "target": "omitted by default DIRECT_HOLE",
+      "decision": "Optional TARGET_GROUPED with approved primary target only; one physical home"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Drilling validated [Year]/[Spatial Scope]/[Target ID]/[Drillhole ID]",
+      "target": "[YEAR]/[AREA_FOLDER]/[HOLE_ID] (or approved target grouping)",
+      "decision": "Never create literal placeholders"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Lab validated assays in 7/8/9",
+      "target": "4.2 Laboratory Geochemistry/03. Validated Analytical Results/...",
+      "decision": "Domain result references only"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Validated pXRF in 3/7/8/9",
+      "target": "4.1 Validated pXRF Geochemistry/Validated pXRF Results/[YEAR]/...",
+      "decision": "Authoritative elemental output in 4"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Fixed instrument analyses in source domain",
+      "target": "6. Mineralogy, Petrography & Spectral Analysis/...",
+      "decision": "Source sample links, not duplicate authority"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Domain data copied into Master GIS",
+      "target": "1.2 Master GIS & Data Coverage/01. Working Master GIS",
+      "decision": "Reference/index only; derived products get new ID"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Source raw planning/logs/working products",
+      "target": "Acquisition workspace",
+      "decision": "Distinguish immutable originals and FIELD_WORKING"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Domain local SOP/Code Dictionary",
+      "target": "0.6 SOPs & Controlled Templates / 0.4 Data Dictionary & Code Lists",
+      "decision": "Local references/scoped mapping; governance authoritative"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Annex source manifest and QA register",
+      "target": "scoped domain register plus G04/G05/G12/G13",
+      "decision": "Domain detail source; global index links/derived rollup"
+    },
+    {
+      "table": "PATH_ADAPTER",
+      "source": "Annex template package or generator",
+      "target": "_HANDOVER/TEMPLATES/[DOMAIN_CODE]",
+      "decision": "Single integrated package; no scripts/dependencies"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Project/area/CRS rules",
+      "target": "governance/SP01/SP02",
+      "decision": "0.2/0.4 and 1.1 reference geometry"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Satellite/UAV original",
+      "target": "2 respective sensor Raw",
+      "decision": "original intact, validated derivatives 2 respective sensor"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Geophysical original",
+      "target": "5 respective instrument Raw",
+      "decision": "original intact, validated measurements/grid 5 respective instrument"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Surface observations/tracks",
+      "target": "3 QField returns and office master",
+      "decision": "3 validated factual dataset"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Surface sample/custody",
+      "target": "3 master annual workbook",
+      "decision": "3 operational register; 3 validated snapshot read-only"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Trench sample/geometry/log/imagery",
+      "target": "7",
+      "decision": "7 approved factual datasets and physical register"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Pit sample/wash/concentrate/closure",
+      "target": "8",
+      "decision": "8 approved factual datasets and physical register"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Drillhole shift/collar/survey/log/geotech/sample",
+      "target": "9",
+      "decision": "9 controlled drillhole dataset; raw shift operational source remains"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "pXRF acquisition logs/exports",
+      "target": "3/7/8/9 Raw, QA in source Processing",
+      "decision": "4.1 accepted elemental results only"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Lab submissions/certificates/assay",
+      "target": "4.2 input/processing",
+      "decision": "4.2 validated assays; source custody references"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "OreXpress/Nikon/TM4000 measurement",
+      "target": "6 Raw/Processing",
+      "decision": "6 validated measurements"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Current geological map",
+      "target": "1.3 compilation/QA",
+      "decision": "1.3 current validated geological map"
+    },
+    {
+      "table": "AUTHORITY",
+      "source": "Cross-domain integrated interpretation",
+      "target": "relevant working/release scope",
+      "decision": "derived new dataset with parent version links"
+    }
+  ],
+  "acceptance_tests": [
+    {
+      "test_id": "A01",
+      "text": "Root exact 1. Geological Data Acquisition and fixed 0–9 branches; no 5. Trenching root."
+    },
+    {
+      "test_id": "A02",
+      "text": "All static path rows included for every confirmed scope; no Lazy Folder Creation."
+    },
+    {
+      "test_id": "A03",
+      "text": "No bracket placeholders, fabricated entity/survey/rig/return/release or source IDs."
+    },
+    {
+      "test_id": "A04",
+      "text": "Exact approved area_folder for every applicable lifecycle, code distinct from folder."
+    },
+    {
+      "test_id": "A05",
+      "text": "Trench official TR_ID and one [TR_ID]_QField container; source batch unchanged."
+    },
+    {
+      "test_id": "A06",
+      "text": "Pit AREA/LINE/PIT hierarchy, approved L0/W0 allowed, unresolved aliases not merged."
+    },
+    {
+      "test_id": "A07",
+      "text": "Drillhole official ID, home year, one storage home, DIRECT_HOLE default; optional target approved."
+    },
+    {
+      "test_id": "A08",
+      "text": "Fullwidth QA／QC root literal, safe paths, no traversal/case/Unicode collision."
+    },
+    {
+      "test_id": "A09",
+      "text": "All M files exist and valid real CSV/XLSX, header order and keys checked."
+    },
+    {
+      "test_id": "A10",
+      "text": "All catalog templates (M/S/C) exist once per type, header only, no false measurements."
+    },
+    {
+      "test_id": "A11",
+      "text": "S/C live scientific result created only when actual data/stage and release approval exist."
+    },
+    {
+      "test_id": "A12",
+      "text": "No empty fake PDF/GPKG/TIF/JPG, no executable script/dependency as deliverable."
+    },
+    {
+      "test_id": "A13",
+      "text": "Central governance IDs and global manifest/lineage/QA links valid; no duplicate editable master."
+    },
+    {
+      "test_id": "A14",
+      "text": "QField/GPKG/sidecar/shapefile and original photos retained intact if ingested; hash verified when accessible."
+    },
+    {
+      "test_id": "A15",
+      "text": "Laboratory/pXRF results authoritative in domain 4, fixed-instrument analytical products domain 6."
+    },
+    {
+      "test_id": "A16",
+      "text": "GIS links to authoritative data; derived outputs separate version/lineage."
+    },
+    {
+      "test_id": "A17",
+      "text": "QA thresholds from approved SOP; unresolved critical/applicable issues HOLD release."
+    },
+    {
+      "test_id": "A18",
+      "text": "No claimed validation without approval/actual output, release manifest and checksum."
+    },
+    {
+      "test_id": "A19",
+      "text": "Unknown, null, zero and N/A preserved separately; all units and time/CRS metadata retained."
+    },
+    {
+      "test_id": "A20",
+      "text": "Actual ZIP integrity, empty folders, file counts, TREE.txt exactly agree with ZIP entries."
+    },
+    {
+      "test_id": "A21",
+      "text": "Input issues/partial status and missing source disclosed; not fabricated test evidence."
+    },
+    {
+      "test_id": "A22",
+      "text": "No Drive production changes without explicit authorization and actual verification."
+    },
+    {
+      "test_id": "A23",
+      "text": "Map all domain stages to output and next decision; role assignments not fictional personnel."
+    },
+    {
+      "test_id": "A24",
+      "text": "Annex A/B/C schema paths adapted per Section 10, all catalog IDs present and unique."
+    },
+    {
+      "test_id": "A25",
+      "text": "Compare actual source-to-target maps against source inventory, preserve original and rollback path."
+    },
+    {
+      "test_id": "A26",
+      "text": "Every actual generated file (incl. fixed handover and templates) has exactly one naming validation row, rule ID, actual path/name, disposition; 100% generated name coverage/pass required."
+    },
+    {
+      "test_id": "A27",
+      "text": "Every enumerated incoming item/accessible archive member has source naming row; source physical name, logical controlled label and actual name distinct; coverage incomplete reported."
+    },
+    {
+      "test_id": "A28",
+      "text": "Exact 309 catalog patterns/parent/format and 86 base profiles; specific Annex overrides recorded; no unapproved generic product, version, ID or fabricated token."
+    },
+    {
+      "test_id": "A29",
+      "text": "Vendor/QField/certificate/photo/GIS bundle preserved; source exception approval, sidecar/compound ext and reference integrity; exception not counted physical canonical PASS."
+    },
+    {
+      "test_id": "A30",
+      "text": "Calendar/date/time/depth/unit/box and asset/sample/area consistency verified against source, unknown -> REVIEW, not invented."
+    },
+    {
+      "test_id": "A31",
+      "text": "Detect case/NFC collision, repeated extension, unsafe component and old vague suffix; existing originals preserved, no overwrite/delete."
+    },
+    {
+      "test_id": "A32",
+      "text": "Native Google title/format and original source IDs verified; exported file format actually valid; no misleading extension."
+    },
+    {
+      "test_id": "A33",
+      "text": "FILE_NAMING_RULES, FILE_NAMING_VALIDATION, FILE_RENAME_PLAN, FILE_BUNDLE_MANIFEST present with exact headers; MASTER_SPEC/config fields included."
+    },
+    {
+      "test_id": "A34",
+      "text": "Actual name audit and proposed rename plan separated; no Drive write in PLAN_ONLY, no fake EXECUTED status. No source data -> input audit NOT_RUN."
+    },
+    {
+      "test_id": "A35",
+      "text": "QA_REPORT counts source exceptions separately, no unclassified generated file, no false source compliance or scientific validation."
+    }
+  ],
+  "config_template": {
+    "master_version": "GDA_v1.1",
+    "naming_standard_version": "GDA_NAMES_v1.1",
+    "mode": "PLAN_ONLY",
+    "allow_production_write": false,
+    "project_key": null,
+    "project_name": null,
+    "project_abbr": null,
+    "license_id": null,
+    "campaigns": [
+      {
+        "year": null,
+        "project_code": null,
+        "area_input_status": "NOT_PROVIDED",
+        "areas": []
+      }
+    ],
+    "whole_area_approved": false,
+    "timezone": null,
+    "crs_refs": [],
+    "vertical_datum": null,
+    "historical_surveys": [],
+    "remote_surveys": [],
+    "field_returns": [],
+    "geophysics_surveys": [],
+    "instrument_sessions": [],
+    "laboratories": [],
+    "submissions": [],
+    "approved_instruments": [],
+    "trench_register": [],
+    "pit_line_register": [],
+    "pit_register": [],
+    "drillhole_register": [],
+    "rig_register": [],
+    "crew_register": [],
+    "target_register": [],
+    "source_refs": [],
+    "approved_id_aliases": [],
+    "approved_sop_refs": [],
+    "qa_thresholds": {},
+    "naming_policy": "PRESERVE_ORIGINALS",
+    "approved_source_profiles": [],
+    "approved_naming_exceptions": [],
+    "approved_product_codes": [],
+    "approved_name_overrides": [],
+    "validated_hole_routing": "DIRECT_HOLE",
+    "production_root": null,
+    "approved_by": null,
+    "approval_ref": null
+  },
+  "fixed_control_names": [
+    "README_GDA.txt",
+    "MASTER_SPEC.json",
+    "PROJECT_CONFIG.json",
+    "TREE.txt",
+    "CREATE_PLAN.csv",
+    "CREATE_LOG.csv",
+    "QA_REPORT.txt",
+    "INPUT_ISSUES.csv",
+    "INPUT_REQUIRED.txt",
+    "FOLDER_MAPPING.csv",
+    "FILE_MAPPING.csv",
+    "ACTIVITY_WORKFLOW_MAPPING.csv",
+    "CROSS_DOMAIN_ROUTING.csv",
+    "SOURCE_TRACEABILITY.csv",
+    "NAMING_CONFLICTS.csv",
+    "COMPLIANCE_MATRIX.csv",
+    "P0_P9_MAPPING.csv",
+    "README_HANDOVER.txt",
+    "FILE_NAMING_RULES.csv",
+    "FILE_NAMING_VALIDATION.csv",
+    "FILE_RENAME_PLAN.csv",
+    "FILE_BUNDLE_MANIFEST.csv"
+  ],
+  "source_exception_profiles": [
+    {
+      "profile_id": "P01",
+      "name": "Vendor scene/product",
+      "text": "ASTER HDF, Sentinel SAFE/JP2, ALOS vendor product, GE image, XML metadata and related manifest; source directory/ZIP intact. Use scene ID verified from provider metadata (not just filename), exact acquisition date and sensor."
+    },
+    {
+      "profile_id": "P02",
+      "name": "QField/QGIS",
+      "text": "source .qgz/.qgs, .gpkg, photos, basemaps, relative paths, attachments, .wal/.shm/-wal/-shm retained with consistent snapshot; copy after safe closed DB or approved SQLite backup; don't rename inner package individually. Use canonical batch wrapper [BATCH_ID] approved in registry; one source package per actual event. Validate QGIS/QField open and attachments; old `<date>-TR<Index>_CH_<Interval>` is raw token, not proven length/unit. One trench QField container as Section 10, pit shared/area once."
+    },
+    {
+      "profile_id": "P03",
+      "name": "GIS linked bundle",
+      "text": "same stem .shp,.shx,.dbf + .prj where CRS known, .cpg, .sbn/.sbx and other original companions; controlled shapefile export shares one base name, no separate suffix/version on each. Missing required components REVIEW/HOLD. Raster .tif + .tfw/.tifw/.wld/.prj where applicable, .tif.aux.xml, .tif.ovr, .tif.msk; GeoTIFF metadata and CRS verified. GPKG companion -wal/-shm (suffix not extension), QGIS .qml/.sld style linked to correct layer/version; .qgz references validate. LAS/LAZ, trajectory, calibration, .prj/metadata or vendor components held together. Bundle manifest group_id, component_role, required/optional, actual members, hash; only approved atomic whole-bundle rename/relink on derived copy. Never strip .aux.xml or delete sidecar on extension mismatch. ZIP contents compare against manifest."
+    },
+    {
+      "profile_id": "P04",
+      "name": "Instrument export/backup",
+      "text": "Bruker/Vanta, MagArrow, Medusa, OreXpress, Nikon/TM4000, source native format and vendor timestamps retained. Filename date may be wrong; verify instrument metadata, actual session date/asset/mode. Unknown date REVIEW, no infer 2006 from backup filename or correct it to 2026 by guessing."
+    },
+    {
+      "profile_id": "P05",
+      "name": "Laboratory signed certificate/CSV/XLS/PDF",
+      "text": "exact vendor certificate ID, source byte, signature, original revision, lab metadata retained. Companion result and certificate linked to one certificate UID; laboratory ID and submission ID not interchangeable."
+    },
+    {
+      "profile_id": "P06",
+      "name": "Photo/video/audio",
+      "text": "CR2/CR3/DNG/JPG/JPEG/PNG/TIF/MP4/MOV/WAV/native file original byte + EXIF retained; controlled derivative or standalone acquisition name only if approved and no broken link. QField-linked photo exception. Same source one original; image crop/strip has new derived dataset+hash; do not rename box photo by guessed depth."
+    },
+    {
+      "profile_id": "P07",
+      "name": "Scanned signed/operational evidence",
+      "text": "original report/scan/page; preserve original file and page number; controlled scan copy name requires verified date/ID/rig/shift. Multi-page scans may have multiple shifts; one source + extracted files/page refs."
+    },
+    {
+      "profile_id": "P08",
+      "name": "Native document/shortcut/ZIP/project file",
+      "text": "preserve actual native object identity, source title, revision and target; package members independently classified when accessible; no nested archive extraction path traversal, zip bomb or executable run."
+    }
+  ],
+  "naming_precedence": [
+    "Section 08 exact catalog (CAT-*)",
+    "Annex explicit derived profile (ANN-*)",
+    "04A.5 family rule (N001–N086)",
+    "N081 approved new profile",
+    "N005 REVIEW"
+  ],
+  "naming_qa_contract": "GDA_v1.1 §04A.7 N0–N7; dispositions PASS_CANONICAL, PASS_FIXED_CONTROL, PASS_NATIVE_TITLE, ACCEPTED_SOURCE_EXCEPTION, REVIEW, FAIL_NAME, CONFLICT, NOT_INSPECTED",
+  "parse_issue_counts": {
+    "INFO": 14
+  }
+}

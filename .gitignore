@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+# credentials / tokens - never commit
+credentials*.json
+token*.json
+*.pem
+.env
+# local runtime state (large / regenerated)
+data/*.db
+data/*.db-journal
+data/projects/
+data/pytest_junit.xml
+projects/*/05_Migration_Plan/_PLAN_STATE.json
+projects/*/07_Execution/_register_templates/
+projects/_BATCH/
+logs/*.log
+*.partial

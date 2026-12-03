@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ngm/classification_rule.schema.json",
+  "title": "Classification rule",
+  "type": "object",
+  "required": [
+    "rule_id",
+    "version",
+    "tier",
+    "priority",
+    "conditions",
+    "action",
+    "approval_status"
+  ],
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9-]+$"
+    },
+    "tier": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 8
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "conditions": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "path_prefix": {
+          "type": [
+            "array",
+            "string"
+          ]
+        },
+        "path_regex": {
+          "type": "string"
+        },
+        "name_regex": {
+          "type": "string"
+        },
+        "ext_in": {
+          "type": "array"
+        },
+        "mime_in_any": {
+          "type": "array"
+        },
+        "is_shortcut": {
+          "type": "boolean"
+        },
+        "is_native": {
+          "type": "boolean"
+        },
+        "depth_eq": {
+          "type": "integer"
+        },
+        "mime_prefix": {
+          "type": "array"
+        },
+        "file_id_in": {
+          "type": "array"
+        }
+      }
+    },
+    "action": {
+      "enum": [
+        "COPY_RENAME",
+        "COPY_KEEP_ORIGINAL",
+        "COPY_BUNDLE",
+        "REFERENCE_ONLY",
+        "ARCHIVE_ONLY",
+        "EXCLUDE",
+        "NEEDS_REVIEW"
+      ]
+    },
+    "approval_status": {
+      "enum": [
+        "PROPOSED",
+        "APPROVED",
+        "REJECTED",
+        "AI_PROPOSED_NOT_APPROVED"
+      ]
+    }
+  }
+}

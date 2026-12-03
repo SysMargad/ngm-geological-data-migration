@@ -1,0 +1,849 @@
+PLANNED FOLDER STRUCTURE AFTER MIGRATION (not executed; plan not approved)
+
+1. Exploration Stage/
+    1. Geological Data Acquisition/
+        0. Data Governance & Control/
+            0.1 README & Folder Structure/
+            0.10 Change, Migration & Audit Log/
+                01. Change Records/
+                02. Migration Plans/
+                03. Audit Evidence/
+                04. Duplicate Quarantine/
+                05. Needs Review/
+            0.2 Project & Subarea Register/
+            0.3 Dataset Manifest & Inventory/
+                XV023222_L23222_Buduunkhad_Exploration_DataRoom_v01/
+            0.4 Data Dictionary & Code Lists/
+            0.5 Naming, Versioning & Status Rules/
+            0.6 SOPs & Controlled Templates/
+                01. Approved SOPs/
+                02. Draft SOPs/
+                03. Controlled Templates/
+                99. Superseded/
+            0.7 QA／QC Standards/
+                01. Acceptance Criteria/
+                02. QA-QC Decisions/
+                03. Release Gates/
+            0.8 Access & Permission Register/
+            0.9 File Routing & Data Promotion Rules/
+        1. Geospatial Framework & Historical Data/
+            1.1 Project Spatial Reference/
+                Licence & Project Boundaries/
+                Project CRS & Datum/
+                Standard Project Buffers & Grids/
+                Subarea Boundaries/
+            1.2 Master GIS & Data Coverage/
+                01. Working Master GIS/
+                    01. Project & Layer References/
+                    02. Working GIS Projects/
+                02. Coverage & Data Quality Control/
+                    01. Coverage Index/
+                    02. Spatial QA-QC/
+                03. Validated Reference Layers/
+            1.3 Current Geological Map/
+                01. Working Compilation/
+                    01. Source References/
+                    02. Working Geological Layers/
+                    03. Map Layouts/
+                02. QA／QC & Integration/
+                    01. Topology & Attribute Checks/
+                    02. Review & Change Records/
+                03. Current Validated Geological Map/
+            1.4 Historical & Legacy Data/
+                01. Source Materials/
+                    AMS-2017/
+                        01. Original Maps & Documents/
+                    MUGZ500-GEOMED2013/
+                        01. Original Maps & Documents/
+                    REPORT-4186/
+                        01. Original Maps & Documents/
+                    REPORT-7255/
+                        01. Original Maps & Documents/
+                    TUMURTOGOO-2017/
+                        01. Original Maps & Documents/
+                02. Georeferencing, Digitization & QA／QC/
+                03. Validated Digital Outputs/
+        2. Remote Sensing/
+            2.1 Satellite Imagery/
+                2.1.1 ASTER/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                ASTGTMV003_N45E096/
+                                    01. Source Scenes & Metadata/
+                                AST_L1B_00409052005043503/
+                                    01. Source Scenes & Metadata/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                                AST_L1B_00409052005043503/
+                                    02. Corrections & Processing/
+                                        01_raw/
+                                        02_bands_geotiff/
+                                        03_resampled/
+                                        04_composites/
+                                        05_indices/
+                                        06_threshold/
+                                        07_clip_license/
+                                        08_layout_maps/
+                                        09_interpretation/
+                                        XV-023222_Buduunkhad_QGIS402_Openable_Package_v03/
+                                            styles/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.1.2 Sentinel-2/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044/
+                                    01. Source Scenes & Metadata/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                                S2B_MSIL2A_20250528T043659_N0511_R033_T46TGS_20250528T065044/
+                                    03. Derived Products/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.1.3 ALOS PALSAR/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                ALOS-PALSAR_DEM_12p5m/
+                                    01. Source Scenes & Metadata/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                                ALOS-PALSAR_DEM_12p5m/
+                                    03. Derived Products/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.1.4 Google Earth Reference Imagery/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                GoogleMaps_RGB_0p15m/
+                                    01. Source Scenes & Metadata/
+                                GoogleMaps_RGB_2p4m/
+                                    01. Source Scenes & Metadata/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.1.9 Other Imagery/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                MSC_111127030410_28454/
+                                    01. Source Scenes & Metadata/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                                MSC_111127030410_28454/
+                                    03. Derived Products/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+            2.2 UAV Surveys/
+                2.2.1 RGB Photogrammetry — Zenmuse P1/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.2.2 LiDAR — Zenmuse L2/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.2.3 LiDAR — Zenmuse L3/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+                2.2.4 Multi-Sensor 3D Integration/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+        3. Field Geology & Surface Sampling/
+            01. Raw Data Collection/
+                2026/
+                    00. Field Operations, Reporting & Camp Records/
+                        01. Field Work Plans/
+                        02. Camp Documents/
+                    01. QField Source Packages/
+                        01. Field Plans/
+                            Buduunhad/
+                            QGIS_QField/
+                                Field_generic_template/
+                                    Field_Generic_v2/
+                                QGIS brief package/
+                                    QGIS_package/
+                                        QGIS_package/
+                                            QGIS_package/
+                                                QGIS_package/
+                                                    QGIS_package/
+                                                        QGIS_package/
+                                                            QGIS_package/
+                                                                QGIS_package/
+                                                                    QGIS_package/
+                                                                        QGIS_package/
+                                                                            QGIS_package/
+                                                                                QGIS_package/
+                                                                                    QGIS_package/
+                                Qfield_new_template_v2/
+                                Qfield_shurf_template/
+                                    Shurf_v5/
+                                        New folder/
+                                Qfield_template_v1/
+                                Qfield_template_v4/
+                                Qfield_template_v5/
+                                    v5/
+                                Qfield_template_v6/
+                            Whole Area/
+                        02. Field Returns/
+                            Whole Area/
+                                2026-05-25/
+                                    2026.05.25/
+                                        GEO-002/
+                                            QGIS brief package/
+                                                QGIS brief package/
+                                                    QGIS_package/
+                                                        QGIS_package/
+                                                            QGIS_package/
+                                                                QGIS_package/
+                                                                    QGIS_package/
+                                                                        QGIS_package/
+                                                                            QGIS_package/
+                                                                                QGIS_package/
+                                                                                    QGIS_package/
+                                        GEO-003/
+                                            QGIS brief package/
+                                                QGIS_package/
+                                                    QGIS_package/
+                                                        QGIS_package/
+                                                            QGIS_package/
+                                                                QGIS_package/
+                                                                    QGIS_package/
+                                                                        QGIS_package/
+                                                                            QGIS_package/
+                                                                                QGIS_package/
+                                                                                    QGIS_package/
+                                2026-05-26/
+                                    2026.05.26/
+                                        20260526DU/
+                                            Documents/
+                                                DCIM/
+                                                files/
+                                2026-05-27/
+                                    2026.05.27/
+                                2026-05-28/
+                                    2026.05.28/
+                                2026-05-29/
+                                    2026 05 29/
+                                2026-05-31/
+                                    2026.05.31/
+                                2026-06-01/
+                                    2026.06.01/
+                                2026-06-02/
+                                    2026.06.02/
+                                2026-06-06/
+                                    20260606_07/
+                                2026-06-08/
+                                    2026.06.08/
+                                    20260608_09/
+                                2026-06-09/
+                                    2026.06.09/
+                                2026-06-10/
+                                    2026 06 10/
+                                    2026.06.10/
+                                    20260610_11/
+                                2026-06-11/
+                                    2026.06.11/
+                                2026-06-12/
+                                    20260612_13_14/
+                    02. Geological Observation Notes/
+                    03. Master Sample Register & Chain of Custody/
+                        Supporting Custody Documents/
+                            XV023222_Buduunkhad_Sample_Transport_Movement/
+                                01_Sample_Register/
+                                05_QAQC_Samples/
+                                06_Photos/
+                                    20260614_RC_soil_other/
+                                    RC_photos/
+                                    Soil_photos/
+                                ustgah/
+                    04. Sample Photo Library/
+                        Daily_Vanta_data/
+                            RC_Photo/
+                                20260608 RC photo/
+                                20260609 RC photo/
+                                20260610 RC photo/
+                                RC 1-226 photo/
+                        RawData_Bk26_vantaXRF/
+                            RC_Vanta_scanned/
+                                Photo/
+                    05. Field pXRF Data/
+                        01. Instrument Exports/
+                            BK26-131-184/
+                            Bk-26-001-040/
+                            Bk-26-041-093/
+                            Bk26-094-130/
+                            Bk26-185-226/
+                        02. Measurement Log/
+                            Daily_Vanta_data/
+                                RC_Vanta_Scanned/
+                                Soil_Vanta_Scanned/
+                            RawData_Bk26_vantaXRF/
+                                RC_Vanta_scanned/
+                    06. Field-Team Working Products/
+                        01. Working Geological Maps/
+                        02. Working Mineralization & Alteration Maps/
+                        03. Sampling & pXRF Working Analysis/
+                        04. Other Field Working Products/
+            02. Processing & QA／QC/
+                00. Processing Work Plan & Tracking/
+                    2026/
+                01. QField Data Intake & QA／QC/
+                    01. Package Inventory & Completeness/
+                    02. Geometry & Attribute Validation/
+                    03. Attachment & Media Validation/
+                    04. Source Issue Log/
+                    2026/
+                        XV023222_Buduunkhad_QField_Complete_AllOutputs_MasterPackage_20260610/
+                            00_Package_Metadata/
+                            01_Input_Raw_ZIP/
+                            02_QAQC_Outputs/
+                                CSV_Registers/
+                                GIS_GPKG/
+                                Maps/
+                                QAQC_Issues_and_Fix_List/
+                                Register_XLSX/
+                            03_Reports/
+                                Detailed_Report/
+                                OnePage_Report/
+                            04_Media/
+                                Media_QAQC/
+                                Original_Media_Index/
+                                Renamed_Media/
+                                    Photos/
+                            05_Final_ZIP_Backups/
+                02. Consolidated Geological Observation Register/
+                    2026/
+                03. Consolidated Field Track Register/
+                    2026/
+                04. Sample Register QA／QC & Reconciliation/
+                    2026/
+                05. pXRF QA／QC & Validation/
+                    01. Data Validation/
+                    02. QA／QC Review/
+                    03. Working Results/
+                    2026/
+                06. Integrated Field GIS & Working Products/
+                    2026/
+            03. Validated Data & Deliverables/
+                01. Validated Geological Observation Dataset/
+                    2026/
+                02. Validated Field Track Dataset/
+                    2026/
+                03. Controlled Master Sample Register/
+                    2026/
+                04. Validated Field Geodatabase/
+                    2026/
+                05. Released Field Geology Products/
+                    2026/
+        4. Geochemistry/
+            4.1 Validated pXRF Geochemistry/
+                Validated pXRF Results/
+                    2026/
+                        01. Validated Reading Dataset/
+                        02. QC & Method References/
+                        03. Release Records/
+            4.2 Laboratory Geochemistry/
+                01. Inputs & Submissions/
+                    01. Assay Selection & Submission Planning/
+                        2026/
+                            Rock_chip/
+                                Lab Recommendation/
+                            Soil/
+                                Lab Recommendation/
+                    02. Laboratory Submission Packages/
+                        SGS/
+                            2026/
+                    03. Original Laboratory Results & Certificates/
+                        SGS/
+                            2026/
+                                260613/
+                                260613-1/
+                                260613-2/
+                                260613-3/
+                                260617/
+                                260617-1/
+                                260617-2/
+                                260617-3/
+                                260717-4/
+                                381519/
+                                381619/
+                                381619-1/
+                                381619-2/
+                02. Processing, QA／QC & Validation/
+                    SGS/
+                        02. QA／QC Review — CRM, Blank & Duplicate/
+                            2026/
+                        03. Analytical Data Processing/
+                            2026/
+                                Rock geochemistry/
+                        04. Validation Workspace/
+                            2026/
+                                Output/
+                                Rock chip geochemistry/
+                                Rock geochemistry/
+                                Soil geochemistry/
+                03. Validated Analytical Results/
+        5. Geophysics/
+            5.1 Magnetics/
+                5.1.1 MagArrow II/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                BKH-MAG/
+                                    01. Survey Plan & Readiness/
+                                        01_Report/
+                                        02_Flight_Area_GIS/
+                                        03_Flight_Plan/
+                                        04_Maps/
+                                        99_Archive/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+            5.2 IP & Resistivity/
+                00. Method & Instrument Register/
+                Elrec Pro/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                                BH_BT1AB_IP/
+                                    01. Survey Plan & Readiness/
+                                    03. Positioning & Field Logs/
+                                        BT-1A/
+                                            BT-1A-01/
+                                                BT-1A-01_point-shapefile/
+                                            BT-1A-02/
+                                                BT-1A-02_point-shapefile/
+                                            BT-1A-03/
+                                                BT-1A-03/
+                                                    BT-1A-03_point-shapefile/
+                                            BT-1A-04/
+                                                BT-1A-04_point-shapefile/
+                                            BT-1A-05/
+                                                BT-1A-05_point-shapefile/
+                                        BT-1B/
+                                            BT-1B-01/
+                                                BT-1B-01_point-shapefile/
+                                            BT-1B-02/
+                                                BT-1B-02_point-shapefile/
+                                                BT-1B-06/
+                                            BT-1B-03/
+                                                BT-1B-03/
+                                                    BT-1B-03_point-shapefile/
+                                            BT-1B-04/
+                                                BT-1B-04_point-shapefile/
+                                            BT-1B-05/
+                                                BT-1B-05_point-shapefile/
+                                            BT-1B-06/
+                                                BT-1B-06_point-shapefile/
+                                            BT-1B-07/
+                                                BT-1B-07_point-shapefile/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                                BH_BT1AB_IP/
+                                    03. Gridding & Interpretation/
+                                        IP_3D_viewer_2026/
+                                        IP_3D_viewer_2026-11-27/
+            5.3 Gamma Radiometrics/
+                5.3.1 Medusa MS-700/
+                    01. Raw Data Collection/
+                        2026/
+                            Whole Area/
+                    02. Processing & QA／QC/
+                        2026/
+                            Whole Area/
+                    03. Validated Data & Deliverables/
+                        2026/
+                            Whole Area/
+            5.9 Other Geophysics/
+                00. Method & Instrument Register/
+        6. Mineralogy, Petrography & Spectral Analysis/
+            6.1 OreXpress — VNIR–SWIR Spectroscopy/
+                01. Raw Data Collection/
+                    2026/
+                        Whole Area/
+                02. Processing & QA／QC/
+                    2026/
+                        Whole Area/
+                03. Validated Data & Deliverables/
+                    2026/
+                        Whole Area/
+            6.2 Nikon Eclipse — Optical Petrography/
+                01. Raw Data Collection/
+                    2026/
+                        Whole Area/
+                02. Processing & QA／QC/
+                    2026/
+                        Whole Area/
+                03. Validated Data & Deliverables/
+                    2026/
+                        Whole Area/
+            6.3 TM4000 — SEM Microanalysis/
+                01. Raw Data Collection/
+                    2026/
+                        Whole Area/
+                02. Processing & QA／QC/
+                    2026/
+                        Whole Area/
+                03. Validated Data & Deliverables/
+                    2026/
+                        Whole Area/
+        7. Trenching/
+            01. Field Data Acquisition/
+                2026/
+                    Whole Area/
+                        01. Planning/
+                            BM 12-01/
+                                Input/
+                                    SOP/
+                                Output/
+                                    01_Final_Report/
+                                    02_Master_Excel/
+                                    03_Trench_Work_List_Execution_Plan/
+                                    04_Map_Atlas/
+                                    05_GIS_QGIS_Project/
+                                        raster/
+                                    06_GIS_Shapefile/
+                                    07_Final_Registers/
+                                    08_Release_Record/
+                                    10_Terrain_Excavator_Access_Reassessment_v1.0/
+                                    11_Independent_Trench_Plan_Comparison_A_vs_B/
+                                        BKH_XV023222_Independent_Trench_Planning_Comparison/
+                                            01_Comparative_Review_Report/
+                                            02_Master_Comparison_Excel/
+                                            03_GIS_Comparison/
+                                            04_Interactive_HTML/
+                                            05_Map_Atlas/
+                                            06_Proposed_Revisions/
+                                            07_QAQC_and_Validation/
+                                Processed/
+                                    S01_Source_Data_Control_B1-B6/
+                                    S02_Evidence_Systems_Questions_B7/
+                                    S03_Orientation_B9/
+                                    S04_Candidates_Gates_Terrain_B10-B11/
+                                    S05_Selection_Program_Cost_B12-B13/
+                                    S06_Validation_GEV_Sensitivity_B14-B16/
+                                    S07_Products_Build_Scripts/
+                                        RUN04R2/
+                                    S08_Terrain_Access_Reassessment_v1.0/
+                            PE 11-30/
+                                Hybrid_Trench_Planning_v1.0/
+                                    Input/
+                                    Output/
+                                        01_Report/
+                                        02_Master_Excel/
+                                        03_Excavator_Feasibility/
+                                        04_PLAN01_Practical/
+                                        05_PLAN02_Ideal/
+                                        06_Plan_Comparison/
+                                        07_GIS_Package/
+                                            raster/
+                                    Processed/
+                                        S1_Excavator_Zoning/
+                                        S2_Evidence_Soil_IP_Rock/
+                                        S3_Requirements_and_Candidates/
+                                        S4_Selection_PLAN01_PLAN02/
+                                Input/
+                                    SOP/
+                                Output/
+                                    01_Final_Report/
+                                    02_Master_Excel/
+                                    03_Trench_Work_List_Execution_Plan/
+                                    05_GIS_QGIS_Project/
+                                        raster/
+                                    06_GIS_Shapefile/
+                                    07_Final_Registers/
+                                    08_Release_Record/
+                                    10_Terrain_Excavator_Access_Reassessment_v1.0/
+                                    11_Independent_Trench_Plan_Comparison_A_vs_B/
+                                Processed/
+                                    S01_Source_Data_Control_B1-B6/
+                                    S02_Evidence_Systems_Questions_B7/
+                                    S03_Orientation_B9/
+                                    S04_Candidates_Gates_Terrain_B10-B11/
+                                    S05_Selection_Program_Cost_B12-B13/
+                                    S06_Validation_GEV_Sensitivity_B14-B16/
+                                    S07_Products_Build_Scripts/
+                                    S08_Terrain_Access_Reassessment_v1.0/
+                        02. Trench Execution & Field Returns/
+                            00. QField Deployment Package/
+                            01. QField Returns/
+                            02. Field pXRF/
+                            03. Supporting Field Imagery/
+                            04. DJI OSMO Mobile 8/
+                            05. DJI Neo 2/
+                            06. Hand Mapping/
+            02. Processing & QA／QC/
+                00. SOP, Methodology & Templates/
+                    01. SOP/
+                    02. Methodology/
+                    03. Naming & Data Standards/
+                    04. Templates/
+                        BK26_QAQC_Register_Templates/
+                        BK26_QAQC_Scripts/
+                        TWIS_Rev2.1_Ledger_Templates/
+                    05. 3D Modeling Python Script/
+                    99. Superseded/
+                2026/
+                    Whole Area/
+                        00. Area Registers/
+                99. Archive/
+            03. Validated Data & Deliverables/
+                2026/
+                    00. Validation Index/
+                    Whole Area/
+            99. Pre-Migration Archive & Audit/
+                00. Archive/
+                    0. Trench Planning/
+                    02. Processing/
+                    03. QAQC/
+                    04. Validated Data & Deliverables/
+                01. Legacy Snapshot/
+                    0. Trench Planning/
+                    01. Field Data Acquisition/
+                    02. Processing/
+                    03. QAQC/
+                    04. Validated Data & Deliverables/
+                02. Migration Records/
+                03. Migration Duplicate Quarantine/
+        8. Pitting/
+            01. Field Data Acquisition/
+                2026/
+                    00. Shared Field Data/
+                        01. Base Maps & Reference/
+                        02. Shared Planning & Survey/
+                        03. Shared QField Returns/
+                            BK26_QField/
+                                XV023222_Buduunkhad_QField_FieldData_Archive_Structure_20260608/
+                                    00_Incoming_Raw_ZIP/
+                                    01_Unzipped_QField_Packages/
+                                        20260606SH_Shurf/
+                                            20260606SH_Shurf/
+                                        20260607AZ shurp/
+                                            20260607AZ shurp/
+                                                DCIM/
+                                                Shurf_20260606_2_attachments/
+                                        20260607OB shurf/
+                                            20260607OB shurf/
+                                                DCIM/
+                                                video/
+                                    02_QAQC_Check/
+                                    03_Media_Photo_Video/
+                                        media/
+                                            photos/
+                                                20260607AZ shurp/
+                                                20260607OB shurf/
+                                            video/
+                                                20260607OB shurf/
+                                    04_Master_Import_Staging/
+                                    05_Master_GIS_Database/
+                                        media/
+                                            photos/
+                                                20260606_AZ/
+                                                20260606_OB/
+                                                20260607_AZ/
+                                                20260607_OB/
+                                            videos/
+                                                20260607_OB/
+                                    07_Register/
+                        99. Needs Review/
+                    Whole Area/
+                        01. Planning/
+                            Access - HSE - Environmental Readiness/
+                            Approval - Readiness Record/
+                            Approved Pit Plan & Layout/
+                            Excavation & Rehabilitation Plan/
+                        02. QField Deployment Package/
+                        03. QField Returns/
+                            BK26_QField/
+                        BK26-A1-01/
+                        BK26-A1-02/
+                        BK26-A1-03/
+                        BK26-A1-L5/
+                        BK26-A1-L6/
+                        BK26-A1-L7/
+            02. Processing & QA／QC/
+                00. SOP, Methodology & Templates/
+                    01. SOP/
+                    02. Methodology/
+                    03. Naming & Data Standards/
+                    04. Templates/
+                        CSV Templates/
+                        Excel Templates/
+                    99. Superseded/
+                2026/
+                    00. Project Registers/
+                    Whole Area/
+                        00. Area Registers/
+                        Shurf_project_Javzandulam/
+            03. Validated Data & Deliverables/
+                2026/
+                    00. Validation Index/
+                    01. Consolidated Deliverables/
+                    Whole Area/
+            99. Pre-Migration Archive & Audit/
+                01. Legacy Snapshot/
+                02. Migration Records/
+                03. Migration Duplicate Quarantine/
+        9. Drilling/
+            01. Field Data Acquisition/
+                2026/
+                    00. Shared Field Data/
+                        01. Planning & Design References/
+                        02. Controlled Forms & SOP References/
+                        03. Rig & Crew Records/
+                        04. Shared Sample & Custody Records/
+                    00. Unassigned Shift Reports - Rig and Hole Unknown/
+                        00. Rig Operations - No Hole Assigned/
+                        01. Pending Identification/
+                    Whole Area/
+                        00. Area Planning/
+                            01. Target & Design/
+                            02. Approved Plans & Revisions/
+                            03. Spatial & Survey References/
+            02. Processing & QA／QC/
+                2026/
+                    00. Annual Registers & QA-QC/
+                        01. Source & Intake/
+                        02. ID & Depth Reconciliation/
+                        03. Shift & Rig Reconciliation/
+                        04. Cross-Domain Routing/
+                        05. QA-QC & Release Tracking/
+                        06. Templates & SOP References/
+                    Whole Area/
+                        00. Area Registers/
+                            01. Planning & Progress/
+                            02. QA-QC & Coverage/
+            03. Validated Data & Deliverables/
+                2026/
+                    00. Validation Index/
+                    01. Consolidated Deliverables/
+                    Whole Area/
+                        00. Area Deliverables/
+            99. Pre-Migration Archive & Audit/
+                01. Legacy Snapshot/
+                02. Migration Records/
+                03. Duplicate Quarantine/
+                04. Needs Review/
+    2. Geological Data Management/
+        1. Database_Exports_Backups/
+        2. Data_Imports_Validation_Log/
+        3. QAQC_Results/
+            1. Blanks & Duplicates/
+            2. Standards Checks/
+            3. Precision_Accuracy_Plots/
+            4. QAQC_Summary/
+        4. GIS_Project_Data/
+    3. Geological Interpretation & Modeling/
+        1. Targeting/
+            2026.08.25/
+        2. Maps & Sections/
+            2026.11.12_XV023222_GEO-STR-ALT-MIN_v01/
+                00_SOP/
+                01_Report_D09/
+                02_Maps_D08_M01-M10/
+                03_GIS_D01_D02/
+                    raster/
+                04_Registers_D03-D07_D11-D12/
+                05_QA_SignOff_D10/
+                06_Step_Outputs_S00-S15/
+                07_Scripts/
+        3. 3D_Model/
+            1. Inputs/
+            2. Working_Models/
+            3. Released_Models/
+            4. Deprecated/
+    4. Resource Definition/
+        1. Estimation/
+        2. Classification/
+        3. CP_Reviews/
+    5. Metallurgy - Geotech - Hydro/
+        1. Metallurgy/
+        2. Geotech/
+        3. Hydro/
+    6. Exploration Reporting/
+        1. Monthly/
+            1. Working/
+            2. Review/
+            3. Approved_PDF/
+        2. Quarterly/
+        3. Annual/
+    7. Project Management/
+        1. Workplan & Schedule/
+            2026/
+        2. Meetings & Minutes/
+        3. Actions_Issues_Risks/
+            1. Action_Register/
+            2. Risk_Register/
+            3. Issue_Log/
+            4. Decisions/
+    99. Archive/
+        01. Legacy Folder Structure/
+            [ACTUAL_MIGRATION_DATE]/
+                1. Geological Data Acquisition/
+                    0. BuduunKhad_Exploration_Work_Flow/  [moved intact: contents not inspected]
+                    0. Raw Data/  [moved intact: 93 files]
+                    0.1. Processed data/  [moved intact: 164 files]
+                    1. Mapping & Sampling/  [moved intact: 2411 files]
+                    2. Geophysics/  [moved intact: 261 files]
+                    3. Geochemistry/  [moved intact: 83 files]
+                    4. Drilling/  [moved intact: 0 files]
+                    6. HSE & ESG Operations/  [moved intact: 4 files]
+                    7. Laboratory/  [moved intact: 32 files]
+                    8.Pit/  [moved intact: 34 files]
+                    9. Trenching/  [moved intact: 585 files]
+                2. Geological Data Management/  [moved intact: 0 files]
+                3. Geological Interpretation & Modeling/  [moved intact: 55 files]
+                4. Resource Definition/  [moved intact: 0 files]
+                5. Metallurgy - Geotech - Hydro/  [moved intact: 0 files]
+                6. Exploration Reporting/  [moved intact: 0 files]
+                7. Project Management/  [moved intact: 2 files]
+                Folder Structure  [file moved intact]
+                Folder Structure (3).docx  [file moved intact]
+        02. Migration Records/
+        03. Duplicate Quarantine/
+        04. Needs Review/

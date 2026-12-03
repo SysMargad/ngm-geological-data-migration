@@ -1,0 +1,14 @@
+{
+  "mode": "MIGRATION_PLAN",
+  "allow_production_write": false,
+  "allow_production_delete": false,
+  "allow_overwrite": false,
+  "ai_during_execution": false,
+  "archive_policy": "FULL_ORIGINAL_PRESERVATION",
+  "migration_policy": "ARCHIVE_AND_COPY",
+  "max_concurrency": 4,
+  "max_retries": 5,
+  "backoff_base_seconds": 1.0,
+  "backoff_max_seconds": 64.0,
+  "policy_version": "EP-1.0"
+}

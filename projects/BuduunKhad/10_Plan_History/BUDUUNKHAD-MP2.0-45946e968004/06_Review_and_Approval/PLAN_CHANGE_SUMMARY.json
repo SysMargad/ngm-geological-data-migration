@@ -1,0 +1,74 @@
+{
+  "old": {
+    "plan_version": "BUDUUNKHAD-MP2.0-72913705e195",
+    "plan_hash": "72913705e195eee34d3ef34409138fd4a8fb61cdd7beecec8f45410cdd6e60f7",
+    "actions": 4392,
+    "executable_actions": 0,
+    "target_folders": 826,
+    "migration_action": {
+      "ARCHIVE_ONLY": 259,
+      "COPY_BUNDLE": 1839,
+      "COPY_KEEP_ORIGINAL": 1599,
+      "COPY_RENAME": 17,
+      "NEEDS_REVIEW": 12
+    },
+    "review_status": {
+      "NEEDS_REVIEW": 12,
+      "PENDING_INPUT_APPROVAL": 3535,
+      "PENDING_PLAN_APPROVAL": 179
+    },
+    "naming_disposition": {
+      "NOT_APPLICABLE_NO_ACTIVE_COPY": 259,
+      "NOT_APPLICABLE_OUT_OF_GDA_SCOPE": 59,
+      "REVIEW": 3408
+    }
+  },
+  "new": {
+    "plan_version": "BUDUUNKHAD-MP2.0-45946e968004",
+    "plan_hash": "45946e9680047bc0c5d4df0eb2c10bbcc2d07bf8dc3435be7d7ae6603e5a88bc",
+    "actions": 4357,
+    "executable_actions": 0,
+    "target_folders": 826,
+    "migration_action": {
+      "ARCHIVE_ONLY": 255,
+      "COPY_BUNDLE": 1804,
+      "COPY_KEEP_ORIGINAL": 1599,
+      "COPY_RENAME": 17,
+      "NEEDS_REVIEW": 51
+    },
+    "review_status": {
+      "NEEDS_REVIEW": 51,
+      "PENDING_INPUT_APPROVAL": 3495,
+      "PENDING_PLAN_APPROVAL": 180
+    },
+    "naming_disposition": {
+      "NOT_APPLICABLE_NO_ACTIVE_COPY": 255,
+      "NOT_APPLICABLE_OUT_OF_GDA_SCOPE": 59,
+      "REVIEW": 3412
+    },
+    "naming_category": {
+      "B": 17,
+      "C": 2978,
+      "D": 366,
+      "NOT_APPLICABLE": 306,
+      "X": 59
+    }
+  },
+  "files_changed": 579,
+  "field_changes": {
+    "controlled_logical_filename": 573,
+    "migration_action": 45,
+    "target_folder_path": 39,
+    "proposed_physical_filename": 39,
+    "review_status": 45,
+    "naming_disposition": 6
+  },
+  "action_transitions": {
+    "COPY_KEEP_ORIGINAL -> COPY_KEEP_ORIGINAL": 423,
+    "COPY_BUNDLE -> COPY_BUNDLE": 111,
+    "COPY_BUNDLE -> NEEDS_REVIEW": 37,
+    "ARCHIVE_ONLY -> NEEDS_REVIEW": 5,
+    "NEEDS_REVIEW -> COPY_BUNDLE": 2,
+    "NEEDS_REVIEW -> ARCHIVE_ONLY": 1
+  }
+}

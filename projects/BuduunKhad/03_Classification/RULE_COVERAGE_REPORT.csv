@@ -1,0 +1,98 @@
+﻿rule_id,tier,priority,domain,action,folder_template,approval_status,files_matched_as_winner,description
+BK-SAFE-001,1,5,ARCHIVE,ARCHIVE_ONLY,,PROPOSED,11,"Legacy folders marked delete/deletw: preserve in archive, do not copy."
+BK-SAFE-002,1,6,ARCHIVE,ARCHIVE_ONLY,,PROPOSED,14,Files whose name carries a delete marker (delete / ustgah = 'to delete').
+BK-SAFE-003,1,7,ARCHIVE,ARCHIVE_ONLY,,PROPOSED,1,"The RC_Photos Drive shortcut: archived as an object, target not followed."
+G-SAFE-001,1,10,*,NEEDS_REVIEW,,PROPOSED,0,"Shortcut objects are recorded, never followed (exclusion-bypass protection)."
+G-SAFE-002,1,20,*,NEEDS_REVIEW,,PROPOSED,0,Legacy deletion/staging markers require a human decision.
+G-SAFE-003,1,21,*,NEEDS_REVIEW,,PROPOSED,0,Filename carries a legacy delete marker.
+BK-TR-002,1,29,7,COPY_KEEP_ORIGINAL,7. Trenching/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/01. Planning,PROPOSED,51,Shapefile components (.shp/.shx/.dbf) in trench planning runs whose Drive MIME looks executable.
+G-SAFE-004,1,30,*,ARCHIVE_ONLY,,PROPOSED,0,Compiled/executable binaries are preserved in the archive only.
+G-SAFE-005,1,31,*,ARCHIVE_ONLY,,PROPOSED,119,"Source scripts are registered as evidence and preserved in the archive (not executed, not copied)."
+G-SAFE-006,1,32,*,ARCHIVE_ONLY,,PROPOSED,0,Office/application lock files.
+BK-SCOPE-001,1,40,NON_GDA,REFERENCE_ONLY,,PROPOSED,57,Exploration Stage domains 2–7 keep their existing structure (not forced into GDA).
+BK-SCOPE-002,1,41,NON_GDA,REFERENCE_ONLY,,PROPOSED,2,Loose files at the Exploration Stage root.
+BK-MS-014,4,60,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis,PROPOSED,1,AI interpretation note of pXRF results (not raw instrument data).
+BK-MS-032,4,61,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody,PROPOSED,2,Master sample journal and sample lists (mapping root).
+BK-MS-033,4,62,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody/Supporting Custody Documents,PROPOSED,3,Sample handover acts and office receipt register (custody evidence).
+BK-MS-034,4,63,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis,PROPOSED,1,Processed pXRF soil table joined with coordinates.
+BK-MS-035,4,64,3,COPY_KEEP_ORIGINAL,"3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",PROPOSED,1,Phase I field progress report.
+BK-GOV-001,4,65,0,COPY_KEEP_ORIGINAL,0. Data Governance & Control/0.1 README & Folder Structure,PROPOSED,2,Legacy folder-structure readme notes.
+BK-RAW-018,4,66,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/01. Working Geological Maps,PROPOSED,1,"Company hand-interpreted 1:25 000 geology map scan (working product, not legacy survey)."
+BK-RAW-019,4,67,1,NEEDS_REVIEW,,PROPOSED,2,Tectonic reference images whose source publication is not identified.
+BK-RAW-020,4,68,1,ARCHIVE_ONLY,,PROPOSED,1,Exact duplicate of the 2013 metallogenic scheme scan (also filed under 05_Regional_Metallogeny).
+BK-RS-005,4,70,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,1,Sentinel-2 T46TGS raster misfiled under 9.1 Aster raw data.
+BK-RS-006,4,71,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products,PROPOSED,2,Sentinel-2 derived interpretation rasters (received).
+BK-RS-011,4,72,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,2,ASTER GDEM v3 tile (DEM sensor verified).
+BK-RS-012,4,73,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.3 ALOS PALSAR/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,4,ALOS PALSAR 12.5 m DEM raw raster + sidecars.
+BK-RS-013,4,74,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.3 ALOS PALSAR/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products,PROPOSED,8,"ALOS PALSAR derived terrain products (hillshade, slope)."
+BK-PRC-005,4,76,2,NEEDS_REVIEW,,PROPOSED,1,Fused raster with unknown source scenes.
+BK-GC-008,4,80,4,ARCHIVE_ONLY,,PROPOSED,2,Google-native conversions of SGS certificate files (duplicates of PDF/CSV originals).
+BK-GC-009,4,81,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/01. Working Geological Maps,PROPOSED,1,Digitised lithology polygons (working geological layer).
+BK-GC-010,4,82,4,COPY_KEEP_ORIGINAL,4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/01. Assay Selection & Submission Planning/[YEAR],PROPOSED,2,Rock-chip lab selection/recommendation and rock sample list.
+BK-GC-011,4,83,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/04. Sample Photo Library,PROPOSED,1,Representative rock sample photograph.
+BK-LAB-005,4,84,4,ARCHIVE_ONLY,,PROPOSED,1,Duplicate copy of the 2026-08-17 heavy-mineral concentrate result.
+BK-HSE-002,4,85,0,COPY_KEEP_ORIGINAL,0. Data Governance & Control/0.6 SOPs & Controlled Templates/01. Approved SOPs,PROPOSED,2,Field HSE procedure v2.6 and field team roles SOP.
+BK-HSE-003,4,86,0,COPY_KEEP_ORIGINAL,0. Data Governance & Control/0.6 SOPs & Controlled Templates/02. Draft SOPs,PROPOSED,1,Camp HSE rules package v1.0.
+BK-HSE-004,4,87,0,COPY_KEEP_ORIGINAL,0. Data Governance & Control/0.6 SOPs & Controlled Templates/03. Controlled Templates,PROPOSED,1,Blank visitor registration / induction form.
+BK-PIT-003,4,90,8,COPY_KEEP_ORIGINAL,8. Pitting/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/[LINE_ID],PROPOSED,7,Scanned handwritten pit log sheets with identified pit line.
+BK-PIT-004,4,91,8,COPY_KEEP_ORIGINAL,8. Pitting/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/00. Area Registers,PROPOSED,1,Typed transcription of all pit logs.
+BK-MS-004,4,205,3,COPY_BUNDLE,3. Field Geology & Surface Sampling/02. Processing & QA／QC/01. QField Data Intake & QA／QC/[YEAR],PROPOSED,482,Consolidated QField QA master package (derived processing outputs).
+BK-MS-005,4,206,8,COPY_KEEP_ORIGINAL,8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/03. Shared QField Returns/[PROJECT_CODE]_QField,PROPOSED,261,Pit (shurf) QField returns and pit field-data archive package.
+BK-MS-006,4,207,3,ARCHIVE_ONLY,,PROPOSED,7,"AI/report prompt text files (tooling, not geological data)."
+BK-RAW-001,5,100,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.1 Project Spatial Reference/Licence & Project Boundaries,PROPOSED,1,Licence boundary source.
+BK-RAW-010,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,2,Historical/legacy source materials (02_Regional_Geology_1_200K).
+BK-RAW-011,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,2,Historical/legacy source materials (03_Detialed_Geology_1_50K).
+BK-RAW-012,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,7,Historical/legacy source materials (04_Mineral_Occurrences_and_Resources).
+BK-RAW-013,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,5,Historical/legacy source materials (05_Regional_Metallogeny).
+BK-RAW-014,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,4,Historical/legacy source materials (06_Geochemistry_and_Heavy_Mineral_Sampling).
+BK-RAW-015,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,4,Historical/legacy source materials (07_Metallogeny_and_Prospectivity).
+BK-RAW-016,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,2,Historical/legacy source materials (08_Field_Observation_and_Routes).
+BK-RAW-017,5,110,1,COPY_KEEP_ORIGINAL,1. Geospatial Framework & Historical Data/1.4 Historical & Legacy Data/01. Source Materials/[HIST_SURVEY_ID]/01. Original Maps & Documents,PROPOSED,5,Historical/legacy source materials (11_Tectonic_and_Terrane_Framework).
+BK-RS-001,5,120,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,1,Satellite source scenes (9.1 Aster raw data).
+BK-RS-002,5,120,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.2 Sentinel-2/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,1,Satellite source scenes (9.2 Sentinal-2 data).
+BK-RS-003,5,120,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.4 Google Earth Reference Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,2,Satellite source scenes (9.3 Google Maps Imagery).
+BK-RS-004,5,120,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Source Scenes & Metadata,PROPOSED,23,Satellite source scenes (9.4 Kompsat2).
+BK-RS-010,5,125,2,NEEDS_REVIEW,2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID],PROPOSED,0,DEM/topography products – sensor not verified.
+BK-RAW-030,5,130,1,COPY_KEEP_ORIGINAL,0. Data Governance & Control/0.3 Dataset Manifest & Inventory,PROPOSED,12,Licence data-room package (mixed content).
+BK-PRC-001,5,140,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/02. Corrections & Processing,PROPOSED,2,ASTER project raw copy inside processing project.
+BK-PRC-002,5,141,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.1 ASTER/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/02. Corrections & Processing,PROPOSED,156,ASTER processing products.
+BK-PRC-003,5,142,2,COPY_KEEP_ORIGINAL,2. Remote Sensing/2.1 Satellite Imagery/2.1.9 Other Imagery/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Derived Products,PROPOSED,4,KOMPSAT-2 processed products.
+BK-MS-001,5,200,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/02. Field Returns/[AREA_FOLDER]/[DATE],PROPOSED,33,QField raw return packages (BK26_Qfield_Raw_data).
+BK-MS-002,5,201,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,11,Daily route/point plans (QField deployment).
+BK-MS-003,5,210,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/02. Field Returns/[AREA_FOLDER]/[DATE],PROPOSED,589,Daily route/point QField returns.
+BK-MS-010,5,220,3,COPY_KEEP_ORIGINAL,"3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",PROPOSED,15,Field geological daily reports.
+BK-MS-011,5,221,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/06. Field-Team Working Products/03. Sampling & pXRF Working Analysis,PROPOSED,26,Field pXRF and AI processing maps (field-team working products).
+BK-MS-012,5,222,3,COPY_KEEP_ORIGINAL,"3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",PROPOSED,1,Daily/weekly field reports (folder root).
+BK-MS-013,5,223,3,COPY_KEEP_ORIGINAL,"3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/00. Field Operations, Reporting & Camp Records",PROPOSED,17,Daily field team reports (2026/MM/DD).
+BK-MS-020,5,230,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody/Supporting Custody Documents,PROPOSED,71,Sample transport/custody evidence.
+BK-MS-021,5,231,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/03. Master Sample Register & Chain of Custody,PROPOSED,1,Sampling folder root files.
+BK-PX-001,5,240,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/05. Field pXRF Data/01. Instrument Exports,PROPOSED,268,Vanta pXRF instrument CSV exports (chemistry-<serial>-<datetime>.csv).
+BK-PX-002,5,241,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/02. Processing & QA／QC/05. pXRF QA／QC & Validation/[YEAR],PROPOSED,3,pXRF CRM QA/QC workbooks.
+BK-PX-003,5,242,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/04. Sample Photo Library,PROPOSED,281,Sample/RC photos taken with pXRF readings.
+BK-PX-004,5,243,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/05. Field pXRF Data/02. Measurement Log,PROPOSED,16,pXRF compiled measurement logs (xlsx).
+BK-QG-001,5,250,3,COPY_BUNDLE,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,253,QGIS/QField brief package (deployment).
+BK-QG-002,5,251,0,COPY_BUNDLE,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,13,QField form templates (controlled templates).
+BK-QG-003,5,252,8,COPY_BUNDLE,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,11,Pit (shurf) QField template.
+BK-QG-004,5,253,3,COPY_BUNDLE,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,8,QGIS_QField folder root files.
+BK-MS-030,5,260,3,COPY_KEEP_ORIGINAL,3. Field Geology & Surface Sampling/01. Raw Data Collection/[YEAR]/01. QField Source Packages/01. Field Plans,PROPOSED,19,'Buduunhad' folder – unknown content family.
+BK-MS-031,5,261,3,NEEDS_REVIEW,,PROPOSED,0,Mapping & Sampling root files.
+BK-GP-001,5,300,5,COPY_KEEP_ORIGINAL,5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness,PROPOSED,9,IP survey planning.
+BK-GP-002,5,301,5,COPY_KEEP_ORIGINAL,5. Geophysics/5.1 Magnetics/5.1.1 MagArrow II/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness,PROPOSED,9,MagArrow survey planning.
+BK-GP-003,5,302,5,COPY_KEEP_ORIGINAL,5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Positioning & Field Logs,PROPOSED,239,IP raw line data (BT-1A/BT-1B).
+BK-GP-004,5,303,5,COPY_KEEP_ORIGINAL,5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/01. Raw Data Collection/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/01. Survey Plan & Readiness,PROPOSED,2,IP processed data.
+BK-GP-005,5,304,5,COPY_KEEP_ORIGINAL,5. Geophysics/5.2 IP & Resistivity/[INSTRUMENT_FOLDER]/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER]/[SURVEY_ID]/03. Gridding & Interpretation,PROPOSED,2,Geophysics deliverables (3D viewers) – release not approved.
+BK-GC-001,5,400,4,COPY_KEEP_ORIGINAL,4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID],PROPOSED,26,SGS laboratory results/certificates.
+BK-GC-002,5,401,4,NEEDS_REVIEW,4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/03. Original Laboratory Results & Certificates/[LAB_FOLDER]/[YEAR]/[SUBMISSION_ID],PROPOSED,0,Rock geochemistry raw data – lab/source unverified.
+BK-GC-003,5,402,4,COPY_KEEP_ORIGINAL,"4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/03. Analytical Data Processing/[YEAR]",PROPOSED,7,Geochemistry processed data.
+BK-GC-004,5,403,4,COPY_KEEP_ORIGINAL,"4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/04. Validation Workspace/[YEAR]",PROPOSED,23,Geochemistry deliverables – release not approved.
+BK-GC-005,5,404,4,COPY_KEEP_ORIGINAL,4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/01. Assay Selection & Submission Planning/[YEAR],PROPOSED,16,Laboratory recommendations (assay selection & submission planning).
+BK-GC-006,5,405,6,NEEDS_REVIEW,,PROPOSED,4,External mineralogy/petrography lab reports.
+BK-GC-007,5,406,4,COPY_KEEP_ORIGINAL,"4. Geochemistry/4.2 Laboratory Geochemistry/02. Processing, QA／QC & Validation/[LAB_FOLDER]/02. QA／QC Review — CRM, Blank & Duplicate/[YEAR]",PROPOSED,1,Geochemistry root files.
+BK-HSE-001,5,500,NON_GDA,NEEDS_REVIEW,,PROPOSED,0,HSE & ESG operations records.
+BK-LAB-001,5,600,4,ARCHIVE_ONLY,,PROPOSED,24,Laboratory result files (rock chip / soil).
+BK-LAB-002,5,601,4,COPY_KEEP_ORIGINAL,4. Geochemistry/4.2 Laboratory Geochemistry/01. Inputs & Submissions/02. Laboratory Submission Packages/[LAB_FOLDER]/[YEAR],PROPOSED,6,Laboratory submission records.
+BK-LAB-003,5,602,6,NEEDS_REVIEW,,PROPOSED,1,Mineralogy laboratory files.
+BK-PIT-001,5,700,8,NEEDS_REVIEW,8. Pitting/01. Field Data Acquisition/[YEAR]/00. Shared Field Data/99. Needs Review,PROPOSED,1,Pit field photos/data – pit IDs not approved.
+BK-PIT-002,5,701,8,COPY_KEEP_ORIGINAL,8. Pitting/02. Processing & QA／QC/[YEAR]/[AREA_FOLDER],PROPOSED,16,Pit processed data – pit IDs not approved.
+BK-TR-001,5,800,7,COPY_KEEP_ORIGINAL,7. Trenching/01. Field Data Acquisition/[YEAR]/[AREA_FOLDER]/01. Planning,PROPOSED,415,"Trench planning runs (planned, not excavated)."
+G-FALLBACK,8,999,*,NEEDS_REVIEW,,PROPOSED,0,No deterministic rule matched.

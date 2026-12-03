@@ -1,0 +1,449 @@
+{
+  "plan_version": "BUDUUNKHAD-MP2.0-01e1fe118cc1",
+  "plan_hash": "01e1fe118cc162bf1b2b7875b92057586a5d22f3546fcc303699ebfda927ab1b",
+  "gates": [
+    {
+      "gate": "PLAN_STRUCTURALLY_VALID",
+      "status": "PASS",
+      "detail": "validation_status=PLAN_VALID; failing checks=none; warnings=1",
+      "evidence": {}
+    },
+    {
+      "gate": "NAMING_COMPLIANT",
+      "status": "FAIL",
+      "detail": "GDA copies=2878: A=0 B=0 C=2512 D(hold)=366; X(non-GDA, out of 04A scope)=59; approved A/B/C=0; logical status of A/B/C={'PROPOSED': 2223, 'ALLOCATION_PROPOSED': 289}; consistency errors=0. Syntactic safety alone is not compliance.",
+      "evidence": {
+        "categories": {
+          "C": 2512,
+          "D": 366,
+          "X": 59
+        },
+        "logical_status": {
+          "PROPOSED": 2223,
+          "ALLOCATION_PROPOSED": 289
+        },
+        "consistency_errors": 0
+      }
+    },
+    {
+      "gate": "CONFIGURATION_RESOLVED",
+      "status": "FAIL",
+      "detail": "64 unapproved configuration items ({'PROJECT_IDENTITY': 5, 'TOKEN_ASSIGNMENT': 37, 'PATH_ALIAS': 2, 'NAMING_FAMILY': 15, 'POLICY': 2, 'ARCHIVE_DECISION': 1, 'LABORATORY': 2}); 2918 copies depend on candidate tokens; 2937 copies use unapproved classification rules",
+      "evidence": {
+        "unapproved_items": [
+          {
+            "kind": "PROJECT_IDENTITY",
+            "item": "project_key",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "PROJECT_IDENTITY",
+            "item": "project_name",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "PROJECT_IDENTITY",
+            "item": "project_abbr",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "PROJECT_IDENTITY",
+            "item": "license_id",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "PROJECT_IDENTITY",
+            "item": "campaign.year",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:DATE",
+            "item": "TA-DATE-001",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:DATE",
+            "item": "TA-DATE-002",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB122895",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123223",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123224",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123225",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123240",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123241",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123242",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123243",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123381",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123382",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123383",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123384",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SUBMISSION_ID",
+            "item": "TA-SUB-UB123388",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-ASTER-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-S2-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-K2-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-GOOGLE-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-GOOGLE-02",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-GDEM-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-ALOS-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-IP-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:SURVEY_ID",
+            "item": "TA-SID-MAG-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:HIST_SURVEY_ID",
+            "item": "TA-HIST-4186",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:HIST_SURVEY_ID",
+            "item": "TA-HIST-7255",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:HIST_SURVEY_ID",
+            "item": "TA-HIST-AMS2017",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:HIST_SURVEY_ID",
+            "item": "TA-HIST-MUGZ500",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:HIST_SURVEY_ID",
+            "item": "TA-HIST-TUM2017",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1zRrMPvF",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-10A0BCMd",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1-Dyayfj",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1RLSGu4G",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1zpNEzLA",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1DiAdVbU",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:LINE_ID",
+            "item": "TA-LINE-1Kgl0l9e",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "TOKEN_ASSIGNMENT:INSTRUMENT_FOLDER",
+            "item": "TA-INST-IP-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "PATH_ALIAS",
+            "item": "PA-001",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "PATH_ALIAS",
+            "item": "PA-002",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-01",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-02",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-03",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-04",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-05",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-06",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-07",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-08",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-09",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-10",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-11",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-12",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-13",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-14",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "NAMING_FAMILY",
+            "item": "NF-15",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "POLICY",
+            "item": "naming_allocation_policy",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "POLICY",
+            "item": "duplicate_resolution",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "ARCHIVE_DECISION",
+            "item": "D-ARCH-03",
+            "status": "PROPOSED"
+          },
+          {
+            "kind": "LABORATORY",
+            "item": "SGS",
+            "status": "NOT_APPROVED"
+          },
+          {
+            "kind": "LABORATORY",
+            "item": "HRRG",
+            "status": "NOT_APPROVED"
+          }
+        ]
+      }
+    },
+    {
+      "gate": "BUNDLE_VALIDATED",
+      "status": "FAIL",
+      "detail": "120 bundles copied whole; structural problems=36; project link check 2026-12-03: 100 QGIS/QField projects, links preserved=2022, broken by migration=0, already broken in source=270, machine-dependent=35; live open tests=6 ({'OPENED_WITH_INVALID_LAYERS': 4, 'OPENABLE_ALL_LAYERS_VALID': 2}); 94 projects checked statically only",
+      "evidence": {
+        "bundle_link_check": {
+          "checked_at": "2026-12-03",
+          "projects_total": 100,
+          "projects_by_status": {
+            "BROKEN_IN_SOURCE": 45,
+            "DEPENDENCIES_RESOLVE": 54,
+            "AT_RISK_OUTSIDE_BUNDLE": 1
+          },
+          "dependencies_after_migration": {
+            "PRESERVED": 2022,
+            "ALREADY_MACHINE_DEPENDENT": 35,
+            "NOT_A_DRIVE_FILE": 40,
+            "ALREADY_BROKEN_IN_SOURCE": 270,
+            "PROJECT_NOT_COPIED(ARCHIVE_ONLY)": 216,
+            "PROJECT_NOT_COPIED(NEEDS_REVIEW)": 112
+          },
+          "projects_by_migration_effect": {
+            "NO_LINK_BROKEN_BY_MIGRATION": 88,
+            "PROJECT_NOT_COPIED": 12
+          },
+          "live_tests": 6,
+          "live_by_result": {
+            "OPENED_WITH_INVALID_LAYERS": 4,
+            "OPENABLE_ALL_LAYERS_VALID": 2
+          },
+          "method": "read-only connector downloads (<=10 MB each); static XML datasource resolution against the source inventory; headless QgsProject.read() on fully downloaded bundles; nothing written to Drive",
+          "source": "06_Review_and_Approval/PRE_EXECUTION_VALIDATION/QGIS_CHECK_SUMMARY.json (tools/qgis_dependency_check.py)"
+        }
+      }
+    },
+    {
+      "gate": "CAPABILITIES_VERIFIED",
+      "status": "FAIL",
+      "detail": "executor identity configured=False; 2947 actions carry CAPABILITY_UNVERIFIED; connector observation (not executor): source_root: canAddChildren=True canMoveItemWithinDrive=False canEdit=False canCopy=NOT_REPORTED; gda_branch: canAddChildren=True canMoveItemWithinDrive=False canEdit=False canCopy=NOT_REPORTED; source drift: Incremental refresh (modifiedTime/createdTime > previous scan, read-only search): 5 files changed (content), 0 new, 1 trashed object outside the inventory. Deletions/moves out of the tree are not detectable incrementally; a full re-scan is required immediately before an approved snapshot. Register: 06_Review_and_Approval/PRE_EXECUTION_VALIDATION/SOURCE_CHANGE_REGISTER.csv",
+      "evidence": {}
+    },
+    {
+      "gate": "ARCHIVE_PRESERVATION_PREPARED",
+      "status": "PASS",
+      "detail": "PRE_ARCHIVE_MANIFEST baseline 4258 objects bound by sha256 2bb851fee4c073f8…; problems=none; ARCHIVE_INTEGRITY = NOT_EVALUATED until execution (PASS required before S4/S5/S6, otherwise STOP); planning permission baseline: 10/10 observed objects (source root + 9 top-level objects to be archived) show exactly the source-root principal set (31 principals {'fileOrganizer': 7, 'organizer': 2, 'reader': 1, 'writer': 21}); no item-level extra principal observed. The connector does not return the inherited flag, so direct vs inherited grants are UNVERIFIED at planning; the executor re-captures permissions with permissionDetails at PRE_ARCHIVE_SNAPSHOT and compares after relocation.",
+      "evidence": {
+        "baseline_objects": 4258,
+        "permission_baseline": {
+          "objects": 10,
+          "identical_to_root": 10,
+          "principals_per_object": [
+            31
+          ],
+          "roles": {
+            "fileOrganizer": 7,
+            "organizer": 2,
+            "reader": 1,
+            "writer": 21
+          },
+          "note": "10/10 observed objects (source root + 9 top-level objects to be archived) show exactly the source-root principal set (31 principals {'fileOrganizer': 7, 'organizer': 2, 'reader': 1, 'writer': 21}); no item-level extra principal observed. The connector does not return the inherited flag, so direct vs inherited grants are UNVERIFIED at planning; the executor re-captures permissions with permissionDetails at PRE_ARCHIVE_SNAPSHOT and compares after relocation.",
+          "file": "PERMISSION_BASELINE_OBSERVATIONS.json",
+          "captured_at": "2026-12-03"
+        }
+      }
+    },
+    {
+      "gate": "EDMS_LIFECYCLE_RESOLVED",
+      "status": "FAIL",
+      "detail": "lifecycle holds=466 by rule {'LR-01': 466}; copies with undetermined lifecycle=0; held files have no active copy until the owner decision (originals preserved in the archive)",
+      "evidence": {}
+    },
+    {
+      "gate": "EDMS_RAW_IMMUTABILITY",
+      "status": "PARTIAL",
+      "detail": "RAW COPY_RENAME=0; RAW files held for a portability adapter decision=17",
+      "evidence": {}
+    },
+    {
+      "gate": "READY_FOR_APPROVAL",
+      "status": "FALSE",
+      "detail": "Not ready: NAMING_COMPLIANT, CONFIGURATION_RESOLVED, BUNDLE_VALIDATED, CAPABILITIES_VERIFIED, EDMS_LIFECYCLE_RESOLVED, EDMS_RAW_IMMUTABILITY",
+      "evidence": {}
+    },
+    {
+      "gate": "APPROVED_FOR_EXECUTION",
+      "status": "FALSE",
+      "detail": "No approved execution snapshot exists; approval is given only by the project owner (approve-snapshot), never by this system.",
+      "evidence": {}
+    }
+  ],
+  "production_execution": "NOT_AUTHORIZED",
+  "ai_during_execution": false
+}

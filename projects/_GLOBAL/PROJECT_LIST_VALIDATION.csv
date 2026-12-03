@@ -1,0 +1,3 @@
+﻿record_index,project_key,check,status,severity,field,message
+0,EXAMPLEWA,DISABLED_RECORD,PASS,INFO,enabled,"Disabled record: not scanned, planned or migrated"
+1,EXAMPLEMA,DISABLED_RECORD,PASS,INFO,enabled,"Disabled record: not scanned, planned or migrated"
